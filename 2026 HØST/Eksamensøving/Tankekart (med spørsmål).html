@@ -19,7 +19,7 @@ svg{display:block;margin:0 auto;max-width:none}
 .n{cursor:pointer}.n rect{fill:var(--bg2);stroke:var(--cc);stroke-width:2}
 .n text{fill:var(--fg);font:11.5px system-ui,sans-serif;text-anchor:middle}
 .n.hub rect{fill:var(--cc)}.n.hub text{fill:#fff;font-weight:700;font-size:13px}
-.n.done rect{fill:var(--ok)}.n.done text{fill:#111}
+.n.done rect{fill:var(--cc)}.n.done text{fill:#111}
 .n.nb rect{stroke:var(--hl);stroke-width:3.5}
 .n.me rect{stroke:var(--fg);stroke-width:4}.n.me.done rect{fill:color-mix(in srgb,var(--bg2) 45%,var(--ok))}
 .n.dim{opacity:.22}
@@ -35,7 +35,7 @@ svg{display:block;margin:0 auto;max-width:none}
 </style></head><body>
 <header><h1>Tankekart: Exphil (EXPH0600)</h1>
 <p>Fem deler pluss kompendiet. Tynne linjer = hører til en del. Buede linjer = sammenhenger på tvers; trykk på et begrep for å se dem med forklaring. Kryss av «Gjennomført» i panelet (eller trykk mellomrom). Trykk på bakgrunnen for å fjerne markeringen. Hvert begrep har tre øvingsoppgaver, og drøftingsoppgavene vises under begrepene de gjelder. Svarene står i <a href="https://claude.ai/artifact/3GbGSXJAwgXKaLoeNtxR63" target="_blank" rel="noopener" style="color:var(--up)">dokumentet</a>.</p></header>
-<div id="zb"><button data-z="out" title="Zoom ut">−</button><button data-z="in" title="Zoom inn">+</button><button data-z="fit" title="Tilpass bredden">Tilpass</button><button data-z="reset" class="rs" title="Tilbakestill zoom">Reset</button></div>
+<div id="zb"><button data-z="out" title="Zoom ut">-</button><button data-z="in" title="Zoom inn">+</button><button data-z="fit" title="Tilpass bredden">Tilpass</button><button data-z="reset" class="rs" title="Tilbakestill zoom">Reset</button></div>
 <div class="w"><svg id="g"></svg></div>
 <div id="p"></div>
 <script>
@@ -51,7 +51,7 @@ v1|Epistemologi og metode|Læren om kunnskap. Vitenskap trenger metoder for å b
 v2|Hypotetisk-deduktiv metode|Hypotese, deduser prediksjon, test, bekreft eller avkreft.
 v3|Falsifikasjonisme (Popper)|Teorier kan ikke bevises, bare avkreftes. Kritisk testing driver fremskritt.
 v4|Demarkasjon og pseudovitenskap|Poppers kriterium: vitenskapelig = falsifiserbart. Astrologi er pseudovitenskap.
-v5|Quine–Duhem-tesen|Hypoteser testes sammen med hjelpeantakelser, så en avkreftelse peker ikke ut én skyldig.
+v5|Quine-Duhem-tesen|Hypoteser testes sammen med hjelpeantakelser, så en avkreftelse peker ikke ut én skyldig.
 v6|Bekreftelse og overraskelse|Overraskende observasjoner bekrefter mer. Ta hensyn til base rate og tidligere støtte.
 v7|Bekreftelsestendens|Vi søker og tolker data slik at de støtter det vi allerede tror.
 v8|Verdier i vitenskapen|Verdier påvirker tema, metode, evidenskrav og bruk. Utfordrer objektiviteten.
@@ -77,11 +77,11 @@ k1|Aktivt og passivt ansvar|Ansvar for framtidige handlinger mot klander i etter
 k2|Teknokrati og separatisme|Eksperter styrer, og fakta skilles fra verdier. Innvending: verdivalg er ikke bare fakta.
 k3|Bærekraft: sterk og svak|Svak: naturkapital kan erstattes. Sterk: den kan ikke erstattes.
 k4|Triple bunnlinje og føre-var|Elkington: miljø, samfunn, økonomi. Føre-var: handle selv ved usikker kunnskap om skade.
-k5|Miljøetikk|Usynlig hånd, allmenningens tragedie, techno-think mot grønn filosofi, ikke-menneskesentrerte rammer.
+k5|Miljøetikk|Usynlig hånd, allmenningens tragedie, techno-think mot grønn filosofi, ikke-menneskesentrerte ramm|er.
 k6|Fjelland: vitenskap i samfunnet|Den grønne revolusjon, teknologiens disiplinerende effekt, Elluls teknologiske system.
 k7|Nytte-kostnadsanalyse og nåverdi|Utilitaristisk verktøy. Nåverdiprinsippet kan stride mot bærekraft.
 k8|Kan datamaskiner tenke? (Bøhn)|Om maskiner kan tenke. Leses sammen med Turing-test og Searle.
-e1|Er–bør-problemet|Humes guillotin: «bør» følger ikke logisk av «er». Innvendinger mot det skarpe skillet.
+e1|Er-bør-problemet|Humes guillotin: «bør» følger ikke logisk av «er». Innvendinger mot det skarpe skillet.
 e2|Metaetikk|Hva moral er (status, kunnskap), mot normativ etikk (hva vi bør gjøre).
 e3|Nihilisme og kulturrelativisme|Ingen moralske sannheter, eller moral er relativ til kultur. Styrker og svakheter.
 e4|Utilitarisme: nytteprinsippet|Riktig handling maksimerer nytte. Bentham (mengde), Mill (kvalitet).
@@ -106,7 +106,7 @@ a4|v8|normative påstander og verdier i vitenskap
 a5|v2|prediksjoner deduseres
 a6|v6|induksjon gir bare sannsynlighet
 v2|v3|Popper tester hypotesene hardt
-v3|v5|Quine–Duhem utfordrer Popper
+v3|v5|Quine-Duhem utfordrer Popper
 v3|v11|ulikt syn på fremskritt
 v3|v4|kriterium for vitenskap
 v5|v12|hjelpeantakelser og teori
@@ -169,7 +169,7 @@ v1|Hva er epistemologi?|Hvorfor trenger vitenskapen metoder?|Nevn to epistemolog
 v2|Hva er stegene i HD-metoden?|Gi et eksempel.|Hva er en svakhet ved metoden?
 v3|Hva går falsifikasjonismen ut på?|Hva er asymmetrien mellom bekreftelse og avkreftelse?|Hvordan gjør vitenskapen fremskritt ifølge Popper?
 v4|Hva er Poppers demarkasjonskriterium?|Gi et eksempel på pseudovitenskap.|Nevn en utfordring ved kriteriet.
-v5|Hva sier Quine–Duhem-tesen?|Gi et eksempel.|Hvorfor er tesen en utfordring for Popper?
+v5|Hva sier Quine-Duhem-tesen?|Gi et eksempel.|Hvorfor er tesen en utfordring for Popper?
 v6|Hva avgjør hvor mye en observasjon bekrefter?|Gi et eksempel.|Hva er base rate, og hvorfor spiller den inn?
 v7|Hva er bekreftelsestendens?|Gi et eksempel.|Hvordan motvirkes den i vitenskapen?
 v8|Hvordan påvirker verdier vitenskapelig arbeid?|Hvilke typer verdipåvirkning utfordrer objektiviteten mest?|Gi et eksempel fra KUDOS-casen.
@@ -222,7 +222,7 @@ p10|Argumenter for demokrati?|Argumenter for epistokrati?|Nevn innvendinger mot 
 const Q={};QS.split("\n").forEach(r=>{const[a,...b]=r.split("|");Q[a]=b});
 const DS=`D1|Er og bør|a4,e1,v8|Forklar skillet mellom deskriptive og normative påstander, og drøft om det er skarpt.
 D2|Deduksjon, induksjon og HD-metoden|a5,a6,v2,v6|Hvordan inngår deduksjon og induksjon i den hypotetisk-deduktive metoden?
-D3|Fra HD-metoden til Popper og Quine–Duhem|v2,v3,v4,v5|Hvordan motiverer problemene med bekreftelse falsifikasjonismen, og hvilken utfordring står Popper overfor?
+D3|Fra HD-metoden til Popper og Quine-Duhem|v2,v3,v4,v5|Hvordan motiverer problemene med bekreftelse falsifikasjonismen, og hvilken utfordring står Popper overfor?
 D4|Popper mot Kuhn|v3,v11|Sammenlign Poppers og Kuhns syn på vitenskapens utvikling.
 D5|Teoriavhengighet, inkommensurabilitet og relativisme|v10,v11,v12,v13|Kan Kuhns teori motivere relativisme, og hva er innvendingene?
 D6|Verdier, KUDOS og situert kunnskap|v8,v9,v10|Kan vitenskapen være objektiv når verdier påvirker den?

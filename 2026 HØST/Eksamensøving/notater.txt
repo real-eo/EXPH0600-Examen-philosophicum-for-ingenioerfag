@@ -1,0 +1,667 @@
+[EXAMEN PHILOSOPHICUM FOR INGENIØRFAG]
+
+[1] ARGUMENTASJON
+
+[1.1] DEBATTNORMER
+hva er et argument                                              (...)
+hva er argumentasjon                                            (...)
+hva er offentlig debatt                                         (...)
+hvorfor har vi offentlig debatt                                 (...)
+hva menes med søken etter kunnskap som formål med debatt        (...)
+hva menes med demokratisk legitimitet                           (...)
+hva kjennetegner akademisk debatt                               (...)
+hva menes med saklighet i en debatt                             (...)
+hva er debattnormer                                             (...)
+hva er de ulike debattnormene                                   (Det finnes tre ulike debattnormer: begrunnelsesnormen, riktighetsnormen, relevansnormen)
+hva sier begrunnelsesnormen                                     (Begrunnelsesnormen sier at man skal være forberedt på å gi grunner for oppfatningene dine ved hjelp av fakta, bevis, eksempler, eller logikk)
+hva sier riktighetsnormen                                       (Riktighetsnormen sier at man skal bidra med riktig informasjon ved å gjøre et genuint forsøk på å snakke sant og unngå villedende påstander)
+hva sier relevansnormen                                         (Relevansnormen sier at man skal bidra med relevant informasjon som faktisk taler for eller mot det aktuelle standpunktet)
+hvorfor gjelder debattnormene                                   (...)
+hva skjer med debatten hvis normene brytes systematisk          (...)
+hva er en logisk feilslutning                                   (...)
+hva er en bias                                                  (...)
+hva er motivert resonnering                                     (...)
+hvorfor er det vanskelig å vurdere argumenter objektivt         (...)
+hva er usaklighet i debatt                                      (...)
+hvilke to former for usaklighet legger boka vekt på             (...)
+hva er et personargument                                        (...)
+hva er personargumentasjon                                      (...)
+hva er funksjonen til et personargument                         (...)
+hvordan gjenkjenner man usaklig personargumentasjon             (...)
+hvilke debattnormer bryter personargumentasjon                  (...)
+når er en påstand om en person relevant for argumentasjonen     (...)
+hva er en stråmann                                              (...)
+hva er stråmannsargumentasjon                                   (...)
+hvordan er stråmannsargumentasjon ulikt genuin fra kritikk      (...)
+hvilke debattnormer bryter stråmannsargumentasjon               (...)
+hva er et skråplansargument                                     (...)
+hva er appell til det naturlige                                 (...)
+hvorfor er appell til det naturlige et svakt argument           (...)
+kom med et eksempel på et personargument                        (...)
+kom med et eksempel på et stråmannsargument                     (...)
+kom med et eksempel på et klart brudd på debattnormene          (...)
+kom med et eksempel på brudd på hver av de tre debattnormene    (...)
+hvordan bør man svare på usaklig argumentasjon                  (...)
+
+[1.2] LOGISK OG RETORISK FUNKSJON
+hva menes med retorikk i allmennspråket                         (...)
+hva menes med retorikk i argumentasjonsanalyse                  (...)
+hva er et arguments retoriske funksjon                          (...)
+hva er et arguments logiske funksjon                            (...)
+hva er forskjellen på logisk og retorisk funksjon               (...)
+kan et argument ha retorisk effekt uten logisk støtte           (...)
+kom med et argument m/ sterk retorisk, men svak logisk funksjon (...)
+hvorfor er skillet viktig i argumentasjonsanalyse               (...)
+
+[1.3] ARGUMENTASJONSSTRUKTUR
+hva er argumentasjonsstruktur                                   (...)
+hva er en påstand                                               (...)
+hva er et standpunkt                                            (...)
+hvordan finner man standpunktet i en tekst                      (...)
+hva er et standpunktargument                                    (...)
+hvordan finner man standpunktargumenter                         (...)
+hva er et indirekte argument                                    (...)
+hva er en argumentasjonskjede                                   (...)
+hva er et sammensatt argument                                   (...)
+kom med et eksempel på et sammensatt argument                   (...)
+hva er skillen på sammensatt argument og flere uavh. argumenter (...)
+hva er en implisitt påstand                                     (...)
+hvordan finner man implisitte påstander                         (...)
+gi et eksempel på implisitt postand                             (...)
+hva er motargumentasjon                                         (...)
+på hvilke nivåer kan motargumenter forekomme                    (...)
+hva er språkavklaring                                           (...)
+hva er ekvivokering                                             (...)
+hva er fagspråk og hvorfor spiller definisjoner inn             (...)
+hvordan representerer man argumentasjonsstruktur i et diagram   (...)
+
+[1.4] DESKRIPTIV OG NORMATIV
+hva er en deskriptiv påstand                                    (...)
+hva er en normativ påstand                                      (...)
+hva er forskjellen på deskriptive og normative påstander        (...)
+kom med eksempler på deskriptive og normative påstander         (...)
+klassifiser "kjernekraft tar ti år å bygge"                     (...)
+klassifiser "vi bør satse på kjernekraft"                       (...)
+hvorfor er skillet vanskelig å definere vanntett                (...)
+hvorfor må vi skille mellom dem i argumentasjonsanalyse         (...)
+hva er normativ argumentasjon                                   (...)
+hvilken rolle har et normativt premiss i en normativ konklusjon (...)
+hvordan vurderer man normative argumenter                       (...)
+hva er et konsekvensargument                                    (...)
+hvordan fungerer deduksjon og induksjon i normative argumenter  (...)
+
+[1.5] DEDUKSJON
+hva er forskjellen på deduksjon og induksjon                    (...)
+hva er deduksjon (deduktiv argumentasjon)                       (...)
+hva menes med deduktiv følge                                    (...)
+hva menes med logisk form                                       (...)
+hva kjennetegner et deduktivt gyldig argument                   (...)
+hvordan vurderer man et deduktivt argument                      (...)
+kom med et deduktivt argument & forklar hva som gjør det gyldig (...)
+hva er utfordringen med deduktiv argumentasjon                  (...)
+kan et deduktivt gyldig argument ha en falsk konklusjon         (...)
+hvilke typer fag bruker deduktive argumenter mest               (...)
+
+[1.6] INDUKSJON 
+hva er induksjon (induktiv argumentasjon)                       (...)
+hva er et induktivt argument                                    (...)
+hvordan vurderer man et induktivt argument                      (...)
+hva er en induktiv generalisering                               (...)
+hva er strukturen i en induktiv generalisering                  (...)
+hva svekker en induktiv generalisering                          (...)
+hva er en induktiv syllogisme                                   (...)
+hva er et analogiargument                                       (...)
+hvordan vurderer man et analogiargument                         (...)
+hva er et abduktivt argument (slutning til beste forklaring)    (...)
+hvordan vurderer man en slutning til beste forklaring           (...)
+hva er induksjonsproblemet                                      (...)
+
+[1.7] RIKTIGHET OG RELEVANS 
+hva går vurdering av argumenter ut på                           (...)
+hva menes med at et argument er riktig                          (...)
+hva menes med at et argument er relevant                        (...)
+hva er forskjellen på riktighet og relevans                     (...)
+hvordan vurderer man et arguments relevans                      (...)
+hvordan vurderer man et arguments riktighet                     (...)
+kom med et eksempel på et riktig, men irrelevant argument       (...)
+kom med et eksempel på et relevant, men uriktig argument        (...)
+hvordan vurderes relevans for ulike typer argumenter            (...)
+
+[2] VITENSKAPSFILOSOFI  
+[2.1] EPISTEMOLOGI OG METODE    
+hva er epistemologi                                             (...)
+hva menes med evidens                                           (...)
+hvorfor er det vanskelig å finne ut ting                        (...)
+hva undersøker vitenskapen                                      (...)
+hva skiller vitenskapelig fra dagligdags kunnskap               (...)
+hvorfor trenger vitenskapelig arbeid metoder                    (...)
+hvilken rolle spiller observasjoner i vitenskapelig arbeid      (...)
+hva er en teori                                                 (...)
+hva er en modell                                                (...)
+hva er epistemologiske normer                                   (...)
+hva er fagfellevurdering                                        (...)
+hva er replikerbarhet og hvorfor er den viktig                  (...)
+hva er forskjellen på oppdagelse- og begrunnelseskontekst       (...)
+hva er scientisme                                               (...)
+hva er de sentrale epistemologiske spm. i vitenskapsfilosofien  (...)
+
+[2.2] HYPOTETISK-DEDUKTIV METODE
+hva er hypotetisk-deduktiv metode (HD-metoden)                  (...)
+hva er en hypotese                                              (...)
+hva er de fire stegene i HD-metoden                             (...)
+hva skjer i steg 1 (formulere hypotese)                         (...)
+hva er en prediksjon                                            (...)
+hva skjer i steg 2 (utlede observasjon)                         (...)
+hva er en tilleggshypotese (hjelpehypotese)                     (...)
+hva skjer i steg 3 (testing)                                    (...)
+hva skjer i steg 4 (vurdering)                                  (...)
+hva er asymmetrien mellom bekreftelse og avkreftelse            (...)
+hva er en 0-hypotese og hvorfor tester man den                  (...)
+hva betyr transparens og replikerbarhet i HD-metoden            (...)
+hvordan brukes hypotesetesting i ulike vitenskapelige fag       (...)
+kom med et eksempel på HD-metoden                               (...)
+hva er svakheter ved HD-metoden                                 (...)
+
+[2.3] FALSIFIKASJONISME (POPPER)    
+hva er falsifikasjonisme                                        (...)
+hva menes med at en hypotese er falsifiserbar                   (...)
+hva er motivasjonen for falsifikasjonisme                       (...)
+hvilket bilde av vitenskapelig praksis gir Popper               (...)
+hvorfor mener Popper at teorier ikke kan bekreftes              (...)
+hvordan forklarer Popper vitenskapelige fremskritt              (...)
+hva er asymmetrien mellom verifikasjon og falsifikasjon         (...)
+hva er innvendinger mot falsifikasjonismen                      (...)
+hvordan skiller Poppers ideal seg fra vitenskapelig praksis     (...)
+
+[2.4] DEMARKASJON OG PSEUDOVITENSKAP
+hva er et demarkasjonskriterium                                 (...)
+hva er pseudovitenskap                                          (...)
+hva er Poppers demarkasjonskriterium                            (...)
+kom med et eksempel på pseudovitenskap                          (...)
+hvorfor brukte Popper psykoanalysen som eksempel                (...)
+hva er en ad hoc-hypotese                                       (...)
+hva er utfordringer for demarkasjonskriteriet                   (...)
+
+[2.5] QUINE–DUHEM-TESEN
+hva er Quine–Duhem-tesen                                        (...)
+hvorfor testes hypoteser aldri i isolasjon                      (...)
+hva er en tilleggshypotese (hjelpehypotese)                     (...)
+kom med et eksempel på Quine–Duhem-problemet                    (...)
+hvilken utfordring er Quine–Duhem for falsifikasjonismen        (...)
+hva er underdeterminering av teorier                            (...)
+hvordan kan man håndtere Quine–Duhem-problemet                  (...)
+hva er neo-popperianernes svar (Mayo)                           (...)
+
+[2.6] BEKREFTELSE OG OVERRASKELSE
+hva menes med vitenskapelig bekreftelse                         (...)
+hva er sammenhengen mellom bekreftelse og overraskelse          (...)
+kom med en observasjon som bekrefter mye og en lite             (...)
+hva er base rate                                                (...)
+hva er base rate-problematikken                                 (...)
+kom med et eksempel på base rate-problemet                      (...)
+hvorfor spiller tilliten man allerede har til en hypotese inn   (...)
+hva er bakgrunnskunnskap                                        (...)
+hvorfor kan det være lurt å lytte til eksperter                 (...)
+hva er Bayes' teorem og hva brukes det til                      (...)
+hvilken rolle spiller aktørene i bekreftelse                    (...)
+hva er Ockhams barberkniv                                       (...)
+
+[2.7] BEKREFTELSESTENDENS   
+hva er bekreftelsestendens (confirmation bias)                  (...)
+hva er forskjellen på bias og bekreftelsestendens               (...)
+kom med et eksempel på bekreftelsestendens                      (...)
+hvorfor er bekreftelsestendens et problem for vitenskapen       (...)
+hvordan motvirkes bekreftelsestendens i vitenskapen             (...)
+hva er likt mellom bekreftelsestendens og motivert resonnering  (...)
+
+[2.8] VERDIER I VITENSKAPEN
+hva menes med at vitenskapen er verdiladet                      (...)
+på hvilke måter kan verdier påvirke vitenskapelig arbeid        (...)
+hvordan påvirker verdier valg av tema og finansiering           (...)
+hvordan påvirker verdier valg av metode og evidenskrav          (...)
+hvordan påvirker verdier tolkning og sortering av data          (...)
+hva er p-hacking                                                (...)
+hvordan kan kategorier som «art» være verdiladet                (...)
+hvilke typer verdipåvirkning utfordrer objektiviteten mest      (...)
+hvordan styrer interesser forskning, bruk eks. fra KUDOS-caset  (...)
+hva er politisk kontroll av vitenskap                           (...)
+hvordan forholder vitenskap seg til demokratisk debatt          (...)
+
+[2.9] KUDOS-NORMENE
+hva er epistemologiske normer                                   (...)
+hva er sosiale normer i vitenskapen                             (...)
+hva er Robert Mertons KUDOS-normer                              (...)
+hva står bokstavene i KUDOS for                                 (...)
+hva sier kommunalismen                                          (...)
+hva sier universalismen                                         (...)
+hva sier uegennyttighet                                         (...)
+hva sier organisert skeptisisme                                 (...)
+hva er funksjonen til KUDOS-normene                             (...)
+bruk KUDOS-normene på gruppen der selskapet godtok resultatene  (...)
+hvordan komplementerer KUDOS de epistemologiske normene         (...)
+
+[2.10] SITUERT KUNNSKAP OG STANDPUNKTEPISTEMOLOGI
+hva menes med at kunnskap er situert                            (...)
+hva er standpunktepistemologi                                   (...)
+hva er sterk objektivitet (Harding)                             (...)
+hva er styrker og svakheter ved standpunktepistemologi          (...)
+hvordan kan situert kunnskap problematisere KUDOS               (...)
+
+[2.11] KUHN: PARADIGME OG REVOLUSJON
+hva er et paradigme                                             (...)
+hva er normalvitenskap                                          (...)
+hva er mønstereksempler                                         (...)
+hva er en vitenskapelig revolusjon                              (...)
+hvordan skjer en vitenskapelig revolusjon                       (...)
+hva er fremskrittsskepsis                                       (...)
+hva er underdogmyten                                            (...)
+hvorfor er vitenskapshistorien kompleks                         (...)
+hvilke misforståelser finnes om Kuhn                            (...)
+hvordan skiller Kuhn og Popper seg                              (...)
+
+[2.12] TEORIAVHENGIGE OBSERVASJONER
+hva menes med at observasjoner er teoriavhengige                (...)
+kom med et eksempel på teoriavhengig observasjon                (...)
+hva er inkommensurabilitet                                      (...)
+finnes det paradigmenøytrale måter å vurdere teorier på         (...)
+hvordan henger teoriavhengighet og inkommensurabilitet sammen   (...)
+
+[2.13] REALISME, RELATIVISME, KONSTRUKTIVISME
+hva er vitenskapelig realisme                                   (...)
+hva er vitenskapelig relativisme                                (...)
+hva er konstruktivisme                                          (...)
+hva er kart-og-terreng-metaforen                                (...)
+hva menes med å finne ut eller å finne opp                      (...)
+hva er innvendinger mot relativisme                             (...)
+
+[2.14] ENHET OG PLURALISME
+hva er enhetsvitenskap                                          (...)
+hva er reduksjonisme                                            (...)
+hva menes med at X er reduserbar til Y                          (...)
+hva er forskjellen på enhet i teori og enhet i metode           (...)
+hva er argumenter for enhetsvitenskap                           (...)
+hva er pluralisme                                               (...)
+hva er argumenter for pluralisme                                (...)
+finnes det noe som forener ulike vitenskaper                    (...)
+
+
+[3] NATUR, MENNESKE, TEKNOLOGI
+
+[3.1] TELEOLOGISK NATURSYN
+hva er et natursyn                                              (...)
+hva menes med antropocen                                        (...)
+hva er forskjellen på naturlige og kunstige ting                (...)
+hva er en organisme                                             (...)
+hva er teleologi                                                (...)
+hva er det teleologiske natursynet (TN)                         (...)
+hva er formålsårsak hos Aristoteles                             (...)
+hva er en årsaksforklaring                                      (...)
+hvordan forstår det teleologiske natursynet levende ting        (...)
+hvordan forstår det TN menneskets plass i naturen               (...)
+kom med et eksempel på en teleologisk forklaring                (...)
+
+[3.2] MEKANISTISK NATURSYN
+hva er en mekanisme                                             (...)
+hva er det mekanistiske natursynet (MN)                         (...)
+hva er forskjellen på primære og sekundære egenskaper           (...)
+hva er naturlover                                               (...)
+hva er atomisme (fysisk)                                        (...)
+hvordan bidro Newton til at det TN ble forlatt                  (...)
+bør alt forklares mekanistisk                                   (...)
+hva sier evolusjonsteorien om liv og forholdet mellom arter     (...)
+hvordan utfordrer relativitetsteorien det MN                    (...)
+hvordan utfordrer kvantemekanikken det mekanistiske natursynet  (...)
+har natursyn noe med etikk å gjøre                              (...)
+hvordan henger det MN sammen med enhetsvitenskap                (...)
+
+
+[3.3] KROPP/SINN-PROBLEMET
+hva er sinnsfilosofi                                            (...)
+hva er kropp/sinn-problemet                                     (...)
+hvilke hovedposisjoner finnes                                   (...)
+hva er førstepersonsperspektivet                                (...)
+hva er forklaringsgapet                                         (...)
+hva er det vanskelige bevissthetsproblemet                      (...)
+hvorfor er kropp/sinn-problemet vanskelig                       (...)
+hva menes med fri vilje                                         (...)
+hva er determinisme                                             (...)
+hva er kompatibilisme                                           (...)
+hva er inkompatibilisme                                         (...)
+hva er libertarianisme (om fri vilje)                           (...)
+hva er hard determinisme                                        (...)
+hvilke konsekvenser har hard determinisme for moralsk ansvar    (...)
+hva er Hobbes' syn på fri vilje                                 (...)
+
+[3.4] SUBSTANSDUALISME
+hva er dualisme                                                 (...)
+hva er substansdualisme                                         (...)
+hva er et argument for substansdualisme                         (...)
+hva er kropp/sinn-samspillet som problem for substansdualismen  (...)
+hva er Elisabeths innvending mot substansdualismen              (...)
+hvor problematisk er innvendingen                               (...)
+
+[3.5] FYSIKALISME OG IDENTITETSTEORI
+hva er fysikalisme                                              (...)
+hva er reduktiv fysikalisme                                     (...)
+hva er identitetsteori                                          (...)
+hva er argumenter for fysikalisme                               (...)
+hvilke empiriske argumenter gir nevrovitenskap og BCI           (...)
+hva er nevroplastisitet                                         (...)
+hvorfor er nevroplastisitet en innvending mot identitetsteori   (...)
+hva er Jacksons kunnskapsargument                               (...)
+
+[3.6] FUNKSJONALISME OG UTVIDET SINN
+hva er funksjonalisme                                           (...)
+hva er en funksjonell profil                                    (...)
+hva er multippel realisering                                    (...)
+hva er utvidet sinn (extended mind)                             (...)
+hva er funksjonalismens tanke om kunstige sinn                  (...)
+hva er maskinfunksjonalisme                                     (...)
+er tanken om utvidet sinn plausibel                             (...)
+
+[3.7] TURING-TEST OG SEARLE
+hva er Turing-testen                                            (...)
+hva er imitasjonsspillet                                        (...)
+hvordan bunner Turing-testen i funksjonalisme                   (...)
+hva er det kinesiske rommet                                     (...)
+hva er Searles innvending mot funksjonalismen                   (...)
+hva er forskjellen på syntaks og semantikk i dette argumentet   (...)
+
+[3.8] KROPPSLIGGJØRING
+hva er kroppsliggjøring (embodiment)                            (...)
+hva er enaktivisme                                              (...)
+hva er fenomenologi                                             (...)
+hva er kroppslig intensjonalitet                                (...)
+hva er kropp/kropp-problemet                                    (...)
+hva er feministiske tilnærminger til sinn og kropp              (...)
+hvordan varierer subjektive erfaringer med kropp og kontekst    (...)
+hvordan skiller kroppsliggjøring seg fra funksjonalisme         (...)
+hvordan skiller kroppsliggjøring seg fra identitetsteori        (...)
+
+[3.9] TEKNOLOGISK DETERMINISME OG INSTRUMENTALISME
+hva er teknologi og hvorfor gir boka ingen enkel definisjon     (...)
+hva er digitalisering                                           (...)
+hva er teknologisk instrumentalisme                             (...)
+hva er teknologisk determinisme                                 (...)
+hva er forskjellen på dystopisk og utopisk determinisme         (...)
+hva er felles problem for instrumentalisme og determinisme      (...)
+hvordan ville instrumentalisten forstå en datingapp som Tinder  (...)
+hvordan ville deterministen forstå en datingapp som Tinder      (...) 
+hva er en svakhet ved hvert av de to synene                     (...)
+
+[3.10] RELASJONELT TEKNOLOGISYN
+hva er det relasjonelle teknologisynet                          (...)
+hva er menneske-verden-relasjonen                               (...)
+hva er teknologiens tosidighet                                  (...)
+hva er teknologiens verdiladethet                               (...)
+hvorfor er teknologi ikke verdinøytral                          (...)
+hva er teknologisk logikk                                       (...)
+kan en bro være rasistisk                                       (...)
+kom med et eksempel på hvordan teknologi former handling        (...)
+
+[3.11] TEKNOLOGIKRITIKK
+hva var Platons kritikk av skrivekunsten                        (...)
+kom med eksempler på lignende kritikk av andre teknologier      (...)
+hva går Heideggers teknologikritikk ut på                       (...)
+bør vi frykte den teknologiske påvirkningen                     (...)
+hvorfor er det vanskelig å bedømme morgendagens teknologi       (...)
+hva er teknologibevissthet                                      (...)
+
+[3.12] SOSIOTEKNISK NETTVERK OG AI-ETIKK    
+hva er et sosioteknisk nettverk                                 (...)
+hva er kunstig intelligens                                      (...)
+hva er maskinlæring                                             (...)
+hva er dyplæring                                                (...)
+hvilke etiske utfordringer følger med KI                        (...)
+hvordan kan KI diskriminere                                     (...)
+hvilke etiske utfordringer deler KI med andre teknologier       (...)
+hva er samfunnsansvar for teknologiprodusenter                  (...)
+
+
+[4] ETIKK   
+
+[4.1] ER–BØR-PROBLEMET  
+hva er er/bør-problemet                                         (...)
+hva er Humes lov (Humes giljotin)                               (...)
+hva er ulikt mellom normative og deskriptive påstander i etikk  (...)
+kom med et eksempel på en slutning fra «er» til «bør»           (...)
+hva er den naturalistiske feilslutningen ifølge Moore           (...)
+hva er innvendinger mot det skarpe skillet mellom er og bør     (...)
+
+[4.2] METAETIKK 
+hva er metaetikk                                                (...)
+hva er normativ etikk                                           (...)
+klassifiser to eksempelspørsmål som metaetiske eller normative  (...)
+finnes det objektivt riktige svar på moralske spørsmål          (...)
+hva er et objektivistisk syn på moral                           (...)
+hva er et relativistisk syn på moral                            (...)
+hva kan normative etiske teorier bidra med                      (...)
+
+[4.3] NIHILISME OG KULTURRELATIVISME
+hva er moralsk nihilisme                                        (...)
+hva er vanlige begrunnelser for moralsk nihilisme               (...)
+hva er styrker og svakheter ved nihilisme                       (...)
+hva er kulturrelativisme                                        (...)
+hva er forskjellen på metaetisk og normativ kulturrelativisme   (...)
+hva er argumentene for kulturrelativisme                        (...)
+er argumentene for kulturrelativisme holdbare                   (...)
+hva er styrker og svakheter ved kulturrelativisme               (...)
+hva er politisk realisme                                        (...)
+
+[4.4] UTILITARISME: NYTTEPRINSIPPET 
+hva er utilitarisme                                             (...)
+hva er en konsekvensetisk teori                                 (...)
+hva er nytteprinsippet                                          (...)
+hvem er sentrale utilitarister                                  (...)
+hvordan beregner man hvor mye lykke en handling fører til       (...)
+hva er hedonistisk utilitarisme (Bentham)                       (...)
+hva er Mills syn på kvalitet i nytelse                          (...)
+hva er preferanseutilitarisme                                   (...)
+hvilke alternative syn på hva som har verdi finnes              (...)
+hvordan bør goder fordeles ifølge utilitarister                 (...)
+hva er avtakende grensenytte                                    (...)
+hva er styrker ved utilitarismen                                (...)
+hva er innvendinger mot utilitarismen                           (...)
+
+[4.5] MORALSK STATUS    
+hva er moralsk status                                           (...)
+hva er utilitaristers syn på moralsk status                     (...)
+hva er pliktetikeres syn på moralsk status                      (...)
+hva er forskjellen på personer og ting hos Kant                 (...)
+hvem har moralsk status ifølge de ulike teoriene                (...)
+
+[4.6] BESLUTNING OG VURDERING   
+hva er forskjellen på beslutnings- og vurderingssituasjoner     (...)
+hvilke tre grupper av normative etiske teorier finnes           (...)
+hva er en handlingsorientert etisk teori                        (...)
+hva er en aktørorientert etisk teori                            (...)
+hva menes med moralens upartiskhet                              (...)
+hva er handlingsveiledning gjennom allmenne etiske prinsipper   (...)
+hvordan vurderer utilitarister allerede utførte handlinger      (...)
+hvorfor er skillet viktig for utilitarister                     (...)
+
+[4.7] KANTS PLIKTETIKK
+hva er pliktetikk (deontologisk etikk)                          (...)
+hva betyr det at det rette har forrang over det gode            (...)
+hva er etiske aspekter som ikke handler om konsekvenser         (...)
+hva er kantiansk etikk                                          (...)
+hva er det kategoriske imperativ                                (...)
+hva er forskjellen på kategoriske og hypotetiske imperativer    (...)
+hva er sammenhengen mellom fornuft, autonomi og moral hos Kant  (...)
+hva er dulting (nudging) og hvorfor er det problematisk         (...)
+hva er likheter og forskjeller mellom Kant og utilitarisme      (...)
+hva er styrker og svakheter ved kantiansk pliktetikk            (...)
+
+[4.8] UNIVERSALITETS- OG HUMANITETSFORMULERINGEN    
+hva sier universalitetsformuleringen                            (...)
+hva sier humanitetsformuleringen                                (...)
+hvordan anvender man universalitetsformuleringen i praksis      (...)
+hvordan anvender man humanitetsformuleringen i praksis          (...)
+kom med eksempler på brudd på hver av formuleringene            (...)
+hva er det kategoriske imperativ i praksis                      (...)
+
+[4.9] UPERFEKTE PLIKTER
+hva er plikter som kan oppfylles på flere måter                 (...)
+hva er perfekte plikter                                         (...)
+hvilken rolle spiller uperfekte plikter i kantiansk etikk       (...)
+kom med et eksempel på en uperfekt plikt                        (...)
+
+[4.10] DYDSETIKK
+hva er dydsetikk                                                (...)
+hvordan skiller dydsetikk seg fra utilitarisme og pliktetikk    (...)
+hva er kritikken av den moderne moralfilosofien                 (...)
+hva er en dyd                                                   (...)
+hva er en dydig person                                          (...)
+hva er fronesis (praktisk fornuft)                              (...)
+hva er eudaimonia                                               (...)
+hva er det gode liv                                             (...)
+hvilken veiledning kan dydsetikken gi                           (...)
+hvordan brukes dydsetikk i praksis                              (...)
+
+
+[5] POLITISK FILOSOFI   
+
+[5.1] SKADEPRINSIPPET   
+hva er skadeprinsippet                                          (...)
+hvorfor er frihet viktig                                        (...)
+er skadeprinsippet enkelt anvendelig                            (...)
+hvilke handlinger skader bare den som handler                   (...)
+kom med et eget eksempel på anvendelse av skadeprinsippet       (...)
+hvordan kan skadeprinsippet begrunnes utilitaristisk            (...)
+hvordan kan skadeprinsippet problematiseres                     (...)
+
+[5.2] PATERNALISME: MYK OG HARD 
+hva er paternalisme                                             (...)
+hva er myk paternalisme                                         (...)
+hva er hard paternalisme                                        (...)
+er hard paternalisme alltid galt                                (...)
+hva er livsstilfrihet                                           (...)
+hvordan stiller skadeprinsippet seg til paternalisme            (...)
+
+[5.3] YTRINGSFRIHET: INSTRUMENTELT OG STATUS    
+hva er ytringsfrihet ifølge Mill                                (...)
+hva er naturlige (iboende) rettigheter                          (...)
+hva er statusbaserte rettighetsteorier                          (...)
+hva er interessebaserte rettighetsteorier                       (...)
+hvordan begrunnes ytringsfrihet statusbasert og interessebasert (...)
+hva taler for naturlige rettigheter                             (...)
+hva er innvendinger mot naturlige rettigheter                   (...)
+
+[5.4] POSITIV OG NEGATIV FRIHET 
+hva er negativ frihet                                           (...)
+hva er forskjellen på ikke-innblanding og ikke-dominans         (...)
+hva er positiv frihet                                           (...)
+hva er Wollstonecrafts definisjon av frihet                     (...)
+hvordan skiller Mill seg fra Wollstonecraft i synet på frihet   (...)
+hvordan skiller Mill seg fra Kant i synet på frihet             (...)
+kom med et eksempel på forskjellen på positiv og negativ frihet (...)
+
+[5.5] LIBERALFEMINISME
+hva er likestilling                                             (...)
+hva er feminisme                                                (...)
+hva er likhetsfeminisme                                         (...)
+hva er forskjellsfeminisme                                      (...)
+hva er forskjellen på klassisk og egalitær liberalfeminisme     (...)
+tilhører Wollstonecraft likhets- eller forskjellsfeminismen     (...)
+
+[5.6] ATOMISME OG HOLISME (TAYLOR)  
+hva er politisk atomisme                                        (...)
+hva er en holistisk tilnærming                                  (...)
+hva er Taylors kritikk av politisk atomisme                     (...)
+hva er styrker og svakheter ved den holistiske tilnærmingen     (...)
+
+[5.7] FORSKJELLS- OG LIKHETSPOLITIKK    
+hva er likhetspolitikk                                          (...)
+hva er forskjellspolitikk                                       (...)
+hva er anerkjennelse og bevaring av kultur                      (...)
+hva er Quebec-eksempelet                                        (...)
+hva er to problemer med forskjellspolitikk                      (...)
+
+[5.8] KAPABILITETSTILNÆRMINGEN  
+hva er en kapabilitet                                           (...)
+hva er kapabilitetstilnærmingen                                 (...)
+hva er livskvalitet ifølge kapabilitetstilnærmingen             (...)
+hva er forholdet mellom kapabiliteter og rettigheter            (...)
+hvilke plikter har staten overfor borgerne                      (...)
+hvorfor kritiserer Nussbaum utilitarismen                       (...)
+tar kapabilitetstilnærmingen høyde for kulturelt mangfold       (...)
+tar kapabilitetstilnærmingen høyde for verdimessig mangfold     (...) 
+hva er kapabilitetstilnærmingens begrensninger                  (...)
+
+[5.9] MAKTFORDELING OG DEMOKRATI
+hva er demokrati                                                (...)
+hva er forskjellen på direkte og representativt demokrati       (...)
+hva er maktfordelingsprinsippet                                 (...)
+hva er aggregativt demokrati (valg- eller flertallsdemokrati)   (...)
+hva er deliberativt demokrati                                   (...)
+hvilke begrunnelser finnes for demokrati                        (...)
+hva er en iboende begrunnelse for demokrati                     (...)
+hva er en instrumentell begrunnelse for demokrati               (...)
+hva er en epistemisk begrunnelse for demokrati                  (...)
+hvilke grenser har legitime demokratiske beslutninger           (...)
+hvordan forenes maktfordeling med demokrati                     (...)
+
+[5.10] DEMOKRATI OG EPISTOKRATI 
+hva er ekspertstyre (epistokrati eller teknokrati)              (...)
+hvordan definerer Goldman en ekspert                            (...)
+hva er argumenter for epistokrati                               (...)
+hva er argumenter for demokrati                                 (...)
+hva er innvendinger mot ekspertstyre                            (...)
+hvordan kan eksperter og folkestyre kombineres                  (...)
+hva er positive mekanismer for bedre argumentasjon              (...)
+
+
+[6] KOMPENDIUM
+
+[6.1] AKTIVT OG PASSIVT ANSVAR
+hva er aktivt ansvar                                            (...)
+hva er passivt ansvar                                           (...)
+hva er forskjellen på aktivt og passivt ansvar                  (...)
+hva menes med at noen er klanderverdig                          (...)
+hvilke betingelser må være oppfylt for klanderverdighet         (...)
+kom med et eksempel på en ingeniørs ansvar                      (...)
+
+[6.2] TEKNOKRATI OG SEPARATISME 
+hva er teknokrati                                               (...)
+hva er innvendinger mot teknokrati                              (...)
+hva er separatisme                                              (...)
+hva er den trefoldige modellen                                  (...)
+
+[6.3] BÆREKRAFT: STERK OG SVAK  
+hva er bærekraft                                                (...)
+hva er svak bærekraft                                           (...)
+hva er sterk bærekraft                                          (...)
+hva er forskjellen på svak og sterk bærekraft                   (...)
+kom med et eksempel som viser forskjellen                       (...)
+
+[6.4] TRIPLE BUNNLINJE OG FØRE-VAR  
+hva er den triple bunnlinjen (Elkington)                        (...)
+hva er innvendinger mot den triple bunnlinjen                   (...)
+hva er føre-var-prinsippet                                      (...)
+
+[6.5] MILJØETIKK    
+hva er den usynlige hånd                                        (...)
+hva er allmenningens tragedie                                   (...)
+hva er techno-think                                             (...)
+hva er grønn filosofi                                           (...)
+hvilke ikke-menneskesentrerte rammeverk finnes                  (...)
+hva er forskjellen på dyreetikk, biosentrisme og økosentrisme   (...)
+
+[6.6] FJELLAND: VITENSKAP I SAMFUNNET
+hva var den grønne revolusjonen                                 (...)
+hva er teknologiens disiplinerende effekt                       (...)
+hva er Elluls teknologiske system                               (...)
+hvordan skiller Elluls system seg fra et sosioteknisk nettverk  (...)
+
+[6.7] NYTTE-KOSTNADSANALYSE OG NÅVERDI
+hva er en nytte-kostnadsanalyse                                 (...)
+hva er stegene i en nytte-kostnadsanalyse                       (...)
+hva er nåverdi                                                  (...)
+hvorfor kan nåverdi stride mot bærekraft                        (...)
+hvorfor er nytte-kostnadsanalyse utilitaristisk                 (...)
+
+[6.8] KAN DATAMASKINER TENKE? (BØHN)
+hva er spørsmålet i Bøhns tekst                                 (...)
+hva avhenger svaret av                                          (...)
+hvilke posisjoner står mot hverandre                            (...)
+hva er din vurdering                                            (...)
