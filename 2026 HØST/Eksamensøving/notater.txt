@@ -12,7 +12,7 @@ hva menes med demokratisk legitimitet                           : Demokratisk le
 hva kjennetegner akademisk debatt                               : Akademisk debatt kjennetegnes av kunnskapsbaserte og kritiske diskusjoner der argumentasjon, vitenskapelige metoder, dokumentasjon, og etterprøvbarhet står sentralt. Deltakerne skal begrunne påstandene sine, utfordre hverandres argumenter, og være åpne for å revidere egne oppfatninger.
 hva menes med saklighet i en debatt                             : Saklighet i en debatt handler om å diskutere saken, og er å debattere på en korrekt måte, med relevante påstander som er begrunnet av fakta, bevis, eksempler, eller logikk 
 hva er debattnormer                                             : Debattnormer er regler og retningslinjer for hvordan vi bør oppføre oss og argumentere i en debatt. De skal bidra til en saklig og konstruktiv diskusjon, der vi respekterer andres synspunkter, begrunner egne påstander, og tar motargumenter på alvor.
-hva er de ulike debattnormene                                   : Det finnes tre ulike debattnormer: begrunnelsesnormen, riktighetsnormen, relevansnormen
+hva er de ulike debattnormene                                   : Det finnes tre ulike debattnormer: begrunnelsesnormen, riktighetsnormen, relevansnormen. Sammen dekker de at man skal kunne begrunne det man sier, at det er sant, og at det har noe med saken å gjøre.
 hva sier begrunnelsesnormen                                     : Begrunnelsesnormen sier at man skal være forberedt på å gi grunner for oppfatningene dine ved hjelp av fakta, bevis, eksempler, eller logikk
 hva sier riktighetsnormen                                       : Riktighetsnormen sier at man skal bidra med riktig informasjon ved å gjøre et genuint forsøk på å snakke sant og unngå villedende påstander
 hva sier relevansnormen                                         : Relevansnormen sier at man skal bidra med relevant informasjon som faktisk taler for eller mot det aktuelle standpunktet
@@ -23,7 +23,7 @@ hva er en bias                                                  : Bias er en sys
 hva er motivert resonnering                                     : Motivert resonnering er når ønsket om at en bestemt konklusjon skal være riktig, påvirker hvordan vi tolker, vurderer, og bruker informasjon og argumenter
 hvorfor er det vanskelig å vurdere argumenter objektivt         : Det er vanskelig å vurdere argumenter objektivt fordi mennesker påvirkes av bias, personlige interesser, følelser, og tidligere erfaringer. Dette kan føre til motivert resonnering, der vi ubevisst favoriserer argumenter som støtter våre eksisterende oppfatninger, fremfor å vurdere alle argumenter på en nøytral måte.
 hva er usaklighet i debatt                                      : Usaklighet i debatt innebærer at man beveger seg bort fra saken og bryter med debattnormene ved å bruke irrelevante argumenter, personangrep, eller andre former for argumentasjon som ikke bidrar konstruktivt til diskusjonen.
-hvilke to former for usaklighet legger boka vekt på             : Personargument (ad hominem), og stråmannsargument
+hvilke to former for usaklighet legger boka vekt på             : Personargument (ad hominem), og stråmannsargument. Begge flytter fokus bort fra saken: personargumentet angriper personen, mens stråmannsargumentet angriper en forvrengt versjon av argumentet.
 hva er et personargument                                        : Et personargument (ad hominem) er en argumentasjonsfeil der man angriper personen som fremmer et argument, fremfor å imøtegå selve argumentet.
 hva er personargumentasjon                                      : Personargumentasjon er usaklig argumentasjon der man forsøker å svekke troverdigheten (etos) til en person fremfor å imøtegå argumentene personen fremmer.
 hva er funksjonen til et personargument                         : Funksjonen til et personargument er å overbevise mottakeren om å forkaste eller svekke et argument ved å rette oppmerksomheten mot avsenderens troverdighet fremfor argumentets innhold. Personargumenter har gjerne en sterk retorisk funksjon, men mangler normalt logisk relevans og -funksjon.
@@ -37,9 +37,9 @@ hvilke debattnormer bryter stråmannsargumentasjon               : Stråmannsarg
 hva er et skråplansargument                                     : Et skråplansargument er en argumentasjonsfeil der man hevder at en handling eller beslutning vil føre til en kjede av stadig mer uønskede konsekvenser, uten å gi tilstrekkelig grunnlag for at disse konsekvensene vil inntreffe.
 hva er appell til det naturlige                                 : Appell til det naturlige er en argumentasjonsfeil der man hevder at noe er godt eller riktig for det er "naturlig", eller dårlig fordi det er "unaturlig" eller kunstig.
 hvorfor er appell til det naturlige et svakt argument           : Appell til det naturlige er et svakt argument fordi det at noe er naturlig, ikke automatisk betyr at det er bra eller moralsk riktig. Dette er et eksempel på en ugyldig slutning fra er til bør
-kom med et eksempel på et personargument                        : "Du har lite penger, så derfor kan du ikke komme med økonomisk rådgivning.
+kom med et eksempel på et personargument                        : "Du har lite penger, så derfor kan du ikke komme med økonomisk rådgivning. Argumentet angriper personens økonomi i stedet for selve rådet, og er derfor et personargument.
 kom med et eksempel på et stråmannsargument                     : *Gitt motargument: "Alt jeg gjorde var å møte barndomsvenninnen min på piknik i parken"*. "Så du hadde syntes det var greit om jeg sneik ut bak rundt ryggen din, og møtte en tilfeldig kar ute på byen?"
-kom med et eksempel på et klart brudd på debattnormene          : "Vindmøller fungerer ikke, fordi ordet inneholder "vind", og vind er upålitelig." 
+kom med et eksempel på et klart brudd på debattnormene          : "Vindmøller fungerer ikke, fordi ordet inneholder "vind", og vind er upålitelig." Påstanden bryter relevansnormen og riktighetsnormen, siden selve ordet "vind" ikke sier noe om hvorvidt vindmøller fungerer.
 kom med et eksempel på brudd på hver av de tre debattnormene    : *Gitt standpunkt: "redusering av klimagass utslipp"*. Begrunnelsesnormen: "Jeg mener at atomkraftverk er mer skadelig enn vindkraft fordi sånn er det bare". Riktighetsnormen: "Atomkraftverk er mer skadelig enn vindkraft fordi 'ooo neon grønn gugge i ståltønner'". Relevansnormen: "Atomkraftverk er mer skadelig enn vindkraft fordi du er stygg".
 hvordan bør man svare på usaklig argumentasjon                  : Man bør svare på usaklig argumentasjon ved å påpeke hva som er usaklig, begrunne hvorfor det er problematisk, og forsøke å føre diskusjonen tilbake til sakens innhold
 
@@ -49,8 +49,8 @@ hva menes med retorikk i argumentasjonsanalyse                  : I argumentasjo
 hva er et arguments retoriske funksjon                          : Et arguments retoriske funksjon handler om i hvilken grad argumentet klarer å overbevise mottakeren
 hva er et arguments logiske funksjon                            : Et arguments logiske funksjon handler om i hvilken grad argumentet gir logisk støtte til konklusjonen.
 hva er forskjellen på logisk og retorisk funksjon               : Logisk funksjon handler om i hvilken grad et argument gir logisk støtte til konklusjonen, mens retorisk funksjon handler om i hvilken grad argumentet klarer å overbevise mottakeren. Et argument kan derfor ha sterk retorisk effekt uten å ha sterk logisk støtte.
-kan et argument ha retorisk effekt uten logisk støtte           : Ja
-kom med et argument m/ sterk retorisk, men svak logisk funksjon : "Tenk på barna!" eller "Det går til en god sak!"
+kan et argument ha retorisk effekt uten logisk støtte           : Ja. Et argument kan appellere til følelser eller autoritet og dermed overbevise, selv om det ikke gir noen god logisk begrunnelse for konklusjonen.
+kom med et argument m/ sterk retorisk, men svak logisk funksjon : "Tenk på barna!" eller "Det går til en god sak!" Begge appellerer til følelser og får oss til å nikke, men de forklarer ikke hvorfor standpunktet er riktig.
 hvorfor er skillet viktig i argumentasjonsanalyse               : Skillet er viktig i argumentasjonsanalyse fordi det gjør det mulig å vurdere argumentets logiske styrke uavhengig av hvor overbevisende det virker på mottakeren.
 
 [1.3] ARGUMENTASJONSSTRUKTUR
@@ -63,13 +63,13 @@ hvordan finner man standpunktargumenter                         : Standpunktargu
 hva er et indirekte argument                                    : Et indirekte argument er et argument som gir støtte til et standpunktargument.
 hva er en argumentasjonskjede                                   : En argumentasjonskjede er en sammenhengende rekke av argumenter der indirekte argumenter støtter standpunktargumenter, som igjen støtter hovedstandpunktet.
 hva er et sammensatt argument                                   : Et sammensatt argument består av to eller flere premisser som sammen gir støtte til en konklusjon, men som ikke gir tilstrekkelig støtte hver for seg.
-kom med et eksempel på et sammensatt argument                   : "Maya liker fisk. Laks er en fisk. Derfor vil Maya trolig like sushi."
+kom med et eksempel på et sammensatt argument                   : "Maya liker fisk. Laks er en fisk. Derfor vil Maya trolig like sushi." Ingen av premissene støtter konklusjonen alene; først når de kombineres, gir de støtte til at Maya liker sushi.
 hva er skillen på sammensatt argument og flere uavh. argumenter : Forskjellen er at et sammensatt argument består av flere premisser som sammen støtter ett standpunkt, mens flere uavhengige argumenter består av separate argumenter som hver gir selvstendig støtte til det samme standpunktet.
 hva er en implisitt påstand                                     : En implisitt påstand er en påstand som ikke uttrykkes eksplisitt, men som må forstås eller utledes fra sammenhengen i argumentasjonen.
 hvordan finner man implisitte påstander                         : Implisitte påstander finnes ved å undersøke sammenhengen i argumentasjonen og identifisere hvilke underforståtte påstander som må være til stede for at argumentet skal gi mening.
 gi et eksempel på implisitt påstand                             : "Anna fikk lov til å se filmen. Derfør bør jeg også!". Her er den implisitte påstanden at Anna og avsender er i tilsvarende situasjoner, og bør behandles likt.
 hva er motargumentasjon                                         : Motargumentasjon er argumentasjon som fremmer grunner mot et standpunkt eller en påstand.
-på hvilke nivåer kan motargumenter forekomme                    : Motargumentasjon kan komme på alle argumentasjonsnivåer
+på hvilke nivåer kan motargumenter forekomme                    : Motargumentasjon kan komme på alle argumentasjonsnivåer. Man kan dermed motsi standpunktet direkte, et standpunktargument, eller et indirekte argument bak det.
 hva er språkavklaring                                           : Språkavklaring betyr å presisere hva man mener med et ord, et uttrykk eller et utsagn for å unngå misforståelser
 hva er ekvivokering                                             : Ekvivokering er en argumentasjonsfeil der et ord eller uttrykk brukes med ulike betydninger i samme argument.
 hva er fagspråk                                                 : Fagspråk er språk som består av fagspesifikke begreper og uttrykk som ikke nødvendigvis er allmenn kunnskap.
@@ -80,9 +80,9 @@ hvordan representerer man argumentasjonsstruktur i et diagram   : Man represente
 hva er en deskriptiv påstand                                    : En deskriptiv påstand er en påstand som beskriver hvordan noe er, eller hvordan virkeligheten forholder seg
 hva er en normativ påstand                                      : En normativ påstand er en påstand som uttrykker hvordan noe bør være.
 hva er forskjellen på deskriptive og normative påstander        : Deskriptive påstander beskriver hvordan noe er, mens normative påstander uttrykker hvordan noe bør være.
-kom med eksempler på deskriptive og normative påstander         : Deskriptiv: "rådhuset er rødt". Normativ: "rådhuset hadde vært penere som hvitt"
-klassifiser "kjernekraft tar ti år å bygge"                     : Deskriptiv påstand.
-klassifiser "vi bør satse på kjernekraft"                       : Normativ påstand.
+kom med eksempler på deskriptive og normative påstander         : Deskriptiv: "rådhuset er rødt". Normativ: "rådhuset hadde vært penere som hvitt" Den første kan sjekkes mot virkeligheten, mens den andre uttrykker en vurdering av hva som er penest.
+klassifiser "kjernekraft tar ti år å bygge"                     : Deskriptiv påstand. Den beskriver hvordan virkeligheten er, og kan sjekkes som sann eller usann.
+klassifiser "vi bør satse på kjernekraft"                       : Normativ påstand. Den uttrykker hva vi bør gjøre, og kan ikke avgjøres bare ved å sjekke fakta.
 hvorfor er skillet vanskelig å definere vanntett                : Skillet kan være vanskelig å definere vanntett fordi enkelte påstander kan tolkes både deskriptivt og normativt, avhengig av sammenhengen og hva som menes.
 hva er en tvetydig påstand                                      : En påstand som kan tolkes både som deskriptiv og normativ.
 gi et eksempel på en tvetydig påstand                           : "Det er kaldt her." Deskriptivt: En beskrivelse av temperaturen. Normativt (underforstått): En antydning om at noen bør skru opp varmen.
@@ -103,8 +103,8 @@ hva kjennetegner et deduktivt gyldig argument                   : Et deduktivt g
 hvordan vurderer man et deduktivt argument                      : Et deduktivt argument vurderes ut fra om det er logisk gyldig, og om premissene er sanne. Et argument som oppfyller begge kravene, er holdbart.
 kom med et deduktivt argument & forklar hva som gjør det gyldig : "Alle elevene sliter med exphil. Jeg er en elev. Jeg sliter med exphil". Siden jeg er en elev, og alle elever sliter med exphil, så må jeg også slite med exphil. Derfor er argumentet logisk gyldig.
 hva er utfordringen med deduktiv argumentasjon                  : Utfordringen med deduktiv argumentasjon er at den krever at konklusjonen følger med logisk nødvendighet fra premissene. Det kan derfor være vanskelig å finne premisser som er ubestridelige, og som alle er enige om.
-kan et deduktivt gyldig argument ha en falsk konklusjon         : Ja, men det innebærer at minst ett av premissene også er usant.
-hvilke typer fag bruker deduktive argumenter mest               : Matematiske fag.
+kan et deduktivt gyldig argument ha en falsk konklusjon         : Ja, men det innebærer at minst ett av premissene også er usant. Gyldighet betyr bare at konklusjonen følger av premissene, så er konklusjonen falsk, kan ikke alle premissene være sanne.
+hvilke typer fag bruker deduktive argumenter mest               : Matematiske fag. Her kan man starte fra aksiomer og definisjoner og slutte med logisk nødvendighet, som i matematikk og logikk.
 
 [1.6] INDUKSJON 
 hva er induksjon (induktiv argumentasjon)                       : Induksjon er argumentasjon som bruker observasjoner fra et utvalg til å trekke sannsynlige konklusjoner om en større populasjon.
@@ -183,7 +183,7 @@ hvordan skiller Poppers ideal seg fra vitenskapelig praksis     : Poppers ideal 
 hva er et demarkasjonskriterium                                 : Et demarkasjonskriterium er det kriteriumet som skiller vitenskap fra ikke-vitenskap
 hva er pseudovitenskap                                          : Pseudovitenskap er påstander eller teorier som fremstilles som vitenskapelige, men som ikke oppfyller demarkasjonskriteriet, altså kravet om at teorier må være falsifiserbare.
 hva er Poppers demarkasjonskriterium                            : Poppers demarkasjonskriterium er falsifiserbarhet, altså at en vitenskapelig teori i prinsippet må kunne motbevises gjennom observasjoner eller eksperimenter.
-kom med et eksempel på pseudovitenskap                          : Astrologi og frenologi.
+kom med et eksempel på pseudovitenskap                          : Astrologi og frenologi. Begge presenteres som vitenskap, men påstandene er så vage at de ikke kan motbevises.
 hvorfor brukte Popper psykoanalysen som eksempel                : Popper brukte psykoanalysen som eksempel på pseudovitenskap fordi han mente den manglet falsifiserbarhet. Teorien kunne tilpasse forklaringene sine til nesten ethvert utfall, og var dermed immun mot kritikk og motbevisning.
 hva er en ad hoc-hypotese                                       : En ad hoc-hypotese er en tilleggshypotese som blir lagt til kun for å redde en hovedhypotese fra å bli falsifisert. Ad hoc-hypotesen forklarer data som ikke kan forklarer eller motsier den opprinnlige teorien.
 hva er utfordringer for demarkasjonskriteriet                   : Hovedutfordringen med demarkasjonskriteriet er at det har vist seg vanskelig å finne én enkel regel som skiller all vitenskap fra all ikke-vitenskap uten å feilklassifisere enkelte teorier eller fagområder. Poppers falsifiserbarhetskriterium kan for eksempel være for strengt og utelukke enkelte etablerte vitenskapelige teorier. I tillegg kan det være vanskelig å avgjøre om en motstridende observasjon skyldes hovedteorien, hjelpehypoteser eller målemetoder. Ulike vitenskapsområder bruker dessuten ulike metoder, noe som gjør det vanskelig å finne ett universelt demarkasjonskriterium.
@@ -237,7 +237,7 @@ hvordan forholder vitenskap seg til demokratisk debatt          : Vitenskapen gi
 hva er epistemologiske normer                                   : Epistemologiske normer er regler for hvordan vi bør danne, vurdere og endre oppfatninger for å oppnå kunnskap. De innebærer blant annet krav om evidens, logisk konsistens, etterprøvbarhet og objektivitet.
 hva er sosiale normer i vitenskapen                             : Sosiale normer er regler for hvordan forskere bør opptre overfor hverandre og samfunnet, slik at forskningsfellesskapet fungerer og produserer pålitelig kunnskap.
 hva er Robert Mertons KUDOS-normer                              : Sosiologen Robert Merton formulerte fire sosiale normer som beskriver idealet for det vitenskapelige fellesskapet: kommunalisme, universalisme, uegennyttighet og organisert skeptisisme.
-hva står bokstavene i KUDOS for                                 : K: kommunalisme, U: universalisme, D: uegennyttighet (disinterestedness), OS: organisert skeptisisme.
+hva står bokstavene i KUDOS for                                 : K: kommunalisme, U: universalisme, D: uegennyttighet (disinterestedness), OS: organisert skeptisisme. Forkortelsen kommer fra Robert Mertons fire sosiale normer for det vitenskapelige fellesskapet.
 hva sier kommunalismen                                          : Vitenskapelig kunnskap tilhører fellesskapet. Resultater og metoder skal deles åpent og ikke eies privat.
 hva sier universalismen                                         : Påstander skal vurderes ut fra evidens og logikk, uavhengig av hvem som fremmer dem (kjønn, nasjonalitet, status).
 hva sier uegennyttighet                                         : Forskere skal søke kunnskap, ikke personlig vinning. Resultater skal ikke tilpasses egne eller andres interesser.
@@ -304,7 +304,7 @@ hva er formålsårsak hos Aristoteles                             : Aristoteles 
 hva er en årsaksforklaring                                      : En forklaring på hvorfor noe skjer ved å vise til hva som forårsaker det. I det teleologiske natursynet regnes formål som en årsak, i det mekanistiske natursynet bare mekaniske (virkende) årsaker.
 hvordan forstår det teleologiske natursynet levende ting        : Levende ting har indre formål (vokse, formere seg, leve godt som sin art), og organismer forstås ut fra hva de er til for og hvilken funksjon delene har.
 hvordan forstår det TN menneskets plass i naturen               : Mennesket er en del av naturen med et eget formål (å bruke fornuften), ofte øverst i en rangordnet naturorden der alt har sin plass.
-kom med et eksempel på en teleologisk forklaring                : "Hjertet banker for å pumpe blod rundt i kroppen." Eller: "Regnet faller for at plantene skal vokse."
+kom med et eksempel på en teleologisk forklaring                : "Hjertet banker for å pumpe blod rundt i kroppen." Eller: "Regnet faller for at plantene skal vokse." Begge forklarer noe ved hva det er til for, ikke bare ved hva som forårsaket det.
 
 [3.2] MEKANISTISK NATURSYN
 hva er en mekanisme                                             : En mekanisme er et system av deler der delenes bevegelse og påvirkning av hverandre forklarer hvordan helheten oppfører seg, som i en klokke.
@@ -402,7 +402,7 @@ hva er teknologiens verdiladethet                               : Teknologi inne
 hvorfor er teknologi ikke verdinøytral                          : Fordi design innebærer valg som fremmer noen handlinger og verdier fremfor andre, og dermed former hvordan vi handler.
 hva er teknologisk logikk                                       : At teknologi har en indre logikk (som effektivitet og kontroll) som trekker bruken i bestemte retninger når den først er tatt i bruk.
 kan en bro være rasistisk                                       : I den forstand at design kan legge til rette for diskriminerende bruk: Moses' lave broer på Long Island skal ha hindret busser (brukt av fattige og svarte) i å nå strendene. Broen er ikke ond selv, men verdiladet.
-kom med et eksempel på hvordan teknologi former handling        : Fartshumper får oss til å senke farten. Mobilvarsler former hva vi retter oppmerksomheten mot.
+kom med et eksempel på hvordan teknologi former handling        : Fartshumper får oss til å senke farten. Mobilvarsler former hva vi retter oppmerksomheten mot. Teknologien påvirker dermed hva vi gjør og legger merke til, uten å tvinge oss.
 
 [3.11] TEKNOLOGIKRITIKK
 hva var Platons kritikk av skrivekunsten                        : I Faidros (via Sokrates) kritiseres skriften: den svekker hukommelsen, gir en illusjon av visdom (informasjon uten forståelse) og kan ikke svare på spørsmål.
@@ -437,7 +437,7 @@ hva er innvendinger mot det skarpe skillet mellom er og bør     : [1] Noen begr
 hva er metaetikk                                                : Studiet av moralens natur: hva moralske påstander betyr, om de kan være sanne, og om moral er objektiv.
 hva er normativ etikk                                           : Studiet av hva som er riktig og galt og hvordan vi bør handle (teorier som utilitarisme og Kants etikk).
 klassifiser to eksempelspørsmål som metaetiske eller normative  : "Finnes det objektivt riktige moralske svar?": metaetisk. "Er det riktig å lyve for å redde et liv?": normativ.
-finnes det objektivt riktige svar på moralske spørsmål          : Det er et metaetisk stridsspørsmål. Objektivister sier ja, relativister og nihilister sier nei.
+finnes det objektivt riktige svar på moralske spørsmål          : Det er et metaetisk stridsspørsmål. Objektivister sier ja, relativister og nihilister sier nei. Objektivister mener moralske påstander kan være sanne uavhengig av meninger, mens relativister og nihilister mener at ingen slik sannhet finnes.
 hva er et objektivistisk syn på moral                           : Moralske påstander er sanne eller falske uavhengig av hva noen mener, og gjelder universelt.
 hva er et relativistisk syn på moral                            : Hva som er moralsk riktig avhenger av kultur, gruppe eller individ. Det finnes ingen universelle moralske sannheter.
 hva kan normative etiske teorier bidra med                      : De gir prinsipper og begrunnelser for å vurdere handlinger, strukturerer resonnementet vårt og viser hva som teller, selv om de ikke løser metaetiske spørsmål.
@@ -457,12 +457,12 @@ hva er politisk realisme                                        : Synet at polit
 hva er utilitarisme                                             : Konsekvensetisk teori: den riktige handlingen er den som gir mest mulig samlet nytte (lykke) for alle berørte.
 hva er en konsekvensetisk teori                                 : En teori der handlingers moralske verdi vurderes bare ut fra konsekvensene.
 hva er nytteprinsippet                                          : Handle slik at det gir størst mulig samlet nytte (lykke) for flest mulig.
-hvem er sentrale utilitarister                                  : Jeremy Bentham, John Stuart Mill og Peter Singer.
+hvem er sentrale utilitarister                                  : Jeremy Bentham, John Stuart Mill og Peter Singer. Bentham grunnla utilitarismen, Mill utviklet den videre med kvalitet i nytelse, og Singer anvender den blant annet på dyr og global fattigdom.
 hvordan beregner man hvor mye lykke en handling fører til       : Man summerer lykke og ulykke for alle berørte (ved f.eks. intensitet, varighet, sannsynlighet og antall personer) og velger handlingen med høyest netto.
 hva er hedonistisk utilitarisme (Bentham)                       : Hedonisme er synet at bare lykke (nytelse og fravær av smerte) har verdi. Bentham: alle nytelser teller likt, bare mengden betyr noe.
 hva er Mills syn på kvalitet i nytelse                          : Nytelser har ulik kvalitet: høyere nytelser (intellektuelle, estetiske) er verdt mer enn lavere (kroppslige). "Bedre å være en misfornøyd Sokrates enn en fornøyd gris."
 hva er preferanseutilitarisme                                   : Det som har verdi, er at folks preferanser (ønsker) blir oppfylt. Man bør maksimere oppfylte preferanser.
-hvilke alternative syn på hva som har verdi finnes              : [1] Lykke (hedonisme), [2] oppfylte preferanser, [3] objektive goder (f.eks. kunnskap, vennskap, helse).
+hvilke alternative syn på hva som har verdi finnes              : [1] Lykke (hedonisme), [2] oppfylte preferanser, [3] objektive goder (f.eks. kunnskap, vennskap, helse). Utilitarister er altså uenige om hva som skal maksimeres: følelsen av lykke, at ønsker oppfylles, eller at objektive goder realiseres.
 hvordan bør goder fordeles ifølge utilitarister                 : Fordeling har ingen egenverdi, bare totalen teller. På grunn av avtakende grensenytte vil likevel en jevnere fordeling ofte gi mer total nytte.
 hva er avtakende grensenytte                                    : Hver ekstra enhet av et gode gir mindre nytte enn den forrige (en krone betyr mer for en fattig enn en rik). Derfor kan omfordeling fra rik til fattig øke totalnytten.
 hva er styrker ved utilitarismen                                : [1] Ett enkelt og tydelig prinsipp, [2] upartisk: alles lykke teller likt, [3] fokus på velferd og konsekvenser, [4] praktisk anvendbar (politikk, nytte-kostnadsanalyse).
@@ -477,7 +477,7 @@ hvem har moralsk status ifølge de ulike teoriene                : Utilitarisme:
 
 [4.6] BESLUTNING OG VURDERING
 hva er forskjellen på beslutnings- og vurderingssituasjoner     : Beslutningssituasjon: vi skal velge hva vi bør gjøre (før handlingen, framoverskuende). Vurderingssituasjon: vi vurderer en handling som allerede er utført (bakoverskuende).
-hvilke tre grupper av normative etiske teorier finnes           : Konsekvensetiske teorier (utilitarisme), pliktetiske teorier (Kant) og dydsetiske teorier.
+hvilke tre grupper av normative etiske teorier finnes           : Konsekvensetiske teorier (utilitarisme), pliktetiske teorier (Kant) og dydsetiske teorier. Gruppene svarer ulikt på hva som gjør en handling riktig: konsekvensene, pliktene eller karakteren.
 hva er en handlingsorientert etisk teori                        : En teori som fokuserer på hva som gjør en handling riktig (konsekvenser eller regler) og spør "hva bør jeg gjøre?". Utilitarisme og pliktetikk.
 hva er en aktørorientert etisk teori                            : En teori som fokuserer på hva slags person man bør være (karakter, dyder) og spør "hvordan bør jeg være?". Dydsetikk.
 hva menes med moralens upartiskhet                              : Alle personers interesser teller likt, ingen skal favoriseres fordi de er meg eller mine, og like tilfeller skal behandles likt.
@@ -488,7 +488,7 @@ hvorfor er skillet viktig for utilitarister                     : I en beslutnin
 [4.7] KANTS PLIKTETIKK
 hva er pliktetikk (deontologisk etikk)                          : Teorier der handlinger er riktige eller gale i kraft av plikter og regler, uavhengig av konsekvensene.
 hva betyr det at det rette har forrang over det gode            : Det rette (det vi har plikt til) setter grenser for hva vi kan gjøre for å fremme det gode (f.eks. lykke). Vi kan ikke gjøre noe galt selv om det gir gode resultater.
-hva er etiske aspekter som ikke handler om konsekvenser         : Hensikt og motiv, løfter, rettigheter, rettferdighet, ærlighet og respekt for personer.
+hva er etiske aspekter som ikke handler om konsekvenser         : Hensikt og motiv, løfter, rettigheter, rettferdighet, ærlighet og respekt for personer. Pliktetikk og dydsetikk legger vekt på slike forhold, mens utilitarismen ser bort fra dem hvis konsekvensene er like.
 hva er kantiansk etikk                                          : Kant: en handlings moralske verdi ligger i viljen (å handle av plikt) og i om handlingens prinsipp kan begrunnes som en lov for alle (det kategoriske imperativ).
 hva er det kategoriske imperativ                                : Et ubetinget moralsk bud som gjelder uavhengig av hva vi ønsker. Det har to hovedformuleringer: universalitetsformuleringen og humanitetsformuleringen.
 hva er forskjellen på kategoriske og hypotetiske imperativer    : Hypotetisk imperativ: "Hvis du vil X, gjør Y" (betinget av et ønske). Kategorisk imperativ: "Gjør Y" uavhengig av ønsker (moralen).
@@ -599,7 +599,7 @@ hva er forskjellen på direkte og representativt demokrati       : Direkte: borg
 hva er maktfordelingsprinsippet                                 : Makten deles mellom uavhengige organer (lovgivende, utøvende, dømmende) slik at de kontrollerer hverandre og maktmisbruk hindres (Montesquieu).
 hva er aggregativt demokrati (valg- eller flertallsdemokrati)   : Demokrati som sammenstilling (aggregering) av individers preferanser gjennom avstemning, der flertallet avgjør. Fokus på stemmegivningen.
 hva er deliberativt demokrati                                   : Demokrati der beslutningene er resultat av rasjonell samtale og argumentasjon mellom borgerne, som kan endre oppfatninger underveis. Fokus på debatten.
-hvilke begrunnelser finnes for demokrati                        : [1] Iboende, [2] instrumentell, [3] epistemisk.
+hvilke begrunnelser finnes for demokrati                        : [1] Iboende, [2] instrumentell, [3] epistemisk. Iboende: verdifullt i seg selv. Instrumentell: et middel til gode resultater. Epistemisk: gir bedre beslutninger ved at kunnskap og perspektiver samles.
 hva er en iboende begrunnelse for demokrati                     : Demokrati er verdifullt i seg selv: det respekterer alle som frie og likeverdige og gir selvstyre, uavhengig av resultatene.
 hva er en instrumentell begrunnelse for demokrati               : Demokrati er et middel til gode resultater (fred, velstand, rettigheter, vern mot maktmisbruk).
 hva er en epistemisk begrunnelse for demokrati                  : Demokrati gir bedre beslutninger fordi mange perspektiver og mye informasjon samles, og feil oppdages gjennom debatt.
@@ -621,7 +621,7 @@ hva er positive mekanismer for bedre argumentasjon              : Åpenhet, krav
 hva er aktivt ansvar                                            : Ansvar for å handle for å oppnå eller sikre noe (framoverskuende): plikten til å gjøre noe, f.eks. at ingeniøren sikrer at broen er trygg.
 hva er passivt ansvar                                           : Ansvar for noe som har skjedd (bakoverskuende): å kunne holdes til ansvar, klandres eller straffes for utfallet.
 hva er forskjellen på aktivt og passivt ansvar                  : Aktivt: framoverskuende, plikt til å sørge for noe. Passivt: bakoverskuende, å måtte stå til rette for noe som har skjedd.
-hva menes med at noen er klanderverdig                          : At noen med rette kan klandres for en skade eller et feilvalg.
+hva menes med at noen er klanderverdig                          : At noen med rette kan klandres for en skade eller et feilvalg. Klanderverdighet forutsetter blant annet at personen hadde kontroll og kunne handlet annerledes.
 hvilke betingelser må være oppfylt for klanderverdighet         : [1] Personen var årsak til skaden, [2] hadde kontroll (kunne handlet annerledes), [3] visste eller burde visst konsekvensene, [4] brøt en plikt eller norm.
 kom med et eksempel på en ingeniørs ansvar                      : En ingeniør signerer en brokonstruksjon uten å kontrollere beregningene, og broen kollapser. Det aktive ansvaret (å kontrollere) ble ikke oppfylt, og derfor har ingeniøren passivt ansvar (er klanderverdig) etter kollapsen.
 
@@ -635,7 +635,7 @@ hva er den trefoldige modellen                                  : Slik jeg forst
 hva er bærekraft                                                : Utvikling som dekker dagens behov uten å ødelegge fremtidige generasjoners mulighet til å dekke sine egne (Brundtland).
 hva er svak bærekraft                                           : Samlet kapital (naturkapital og menneskeskapt kapital) skal opprettholdes. Tap av natur kan kompenseres med teknologi eller penger, siden de kan erstatte hverandre.
 hva er sterk bærekraft                                          : Naturkapital må opprettholdes i seg selv. Den kan ikke erstattes av menneskeskapt kapital (kritisk naturkapital).
-hva er forskjellen på svak og sterk bærekraft                   : Svak: ulike typer kapital kan byttes mot hverandre. Sterk: naturkapital kan ikke byttes ut.
+hva er forskjellen på svak og sterk bærekraft                   : Svak: ulike typer kapital kan byttes mot hverandre. Sterk: naturkapital kan ikke byttes ut. Uenigheten gjelder om tap av natur kan kompenseres med penger eller teknologi (svak) eller ikke (sterk).
 kom med et eksempel som viser forskjellen                       : Å hogge en regnskog og bruke pengene til sykehus og skoler. Svak bærekraft: akseptabelt hvis samlet kapital øker. Sterk bærekraft: ikke akseptabelt, fordi skogen er tapt og ikke kan erstattes.
 
 [6.4] TRIPLE BUNNLINJE OG FØRE-VAR
@@ -648,7 +648,7 @@ hva er den usynlige hånd                                        : Adam Smith: n
 hva er allmenningens tragedie                                   : Når en felles ressurs (allmenning) kan brukes av alle, har hver enkelt insentiv til å ta mest mulig, og resultatet blir overutnyttelse selv om ingen ønsker det (Hardin). Eksempel: overfiske.
 hva er techno-think                                             : Troen på at miljøproblemer kan løses med mer teknologi og effektivitet, uten endring av verdier eller livsstil.
 hva er grønn filosofi                                           : Synet at miljøkrisen krever endring i verdier og forhold til naturen og ikke bare teknologi: naturen har verdi i seg selv, og vi må leve annerledes.
-hvilke ikke-menneskesentrerte rammeverk finnes                  : Dyreetikk, biosentrisme og økosentrisme.
+hvilke ikke-menneskesentrerte rammeverk finnes                  : Dyreetikk, biosentrisme og økosentrisme. Felles for dem er at de gir noe annet enn mennesket moralsk verdi: sansende dyr, alle levende vesener eller hele økosystemer.
 hva er forskjellen på dyreetikk, biosentrisme og økosentrisme   : Dyreetikk: sansende dyr har moralsk status (de kan lide). Biosentrisme: alle levende vesener har verdi. Økosentrisme: økosystemer, arter og helheter har verdi, ikke bare individer.
 
 [6.6] FJELLAND: VITENSKAP I SAMFUNNET
