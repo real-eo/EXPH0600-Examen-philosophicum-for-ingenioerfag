@@ -527,7 +527,7 @@ hvordan brukes dydsetikk i praksis                              : Man spør hvil
 [5] POLITISK FILOSOFI
 
 [5.1] SKADEPRINSIPPET
-hva er skadeprinsippet                                          : Mill: samfunnet eller staten kan bare med rette begrense en persons frihet for å hindre skade på andre.
+hva er skadeprinsippet                                          : Mill: samfunnet eller staten bør bare med rette begrense en persons frihet for å hindre skade på andre.
 hvorfor er frihet viktig                                        : Mill (utilitaristisk): frihet fremmer individets utvikling, ulike livsstiler og søken etter sannhet, og dermed samlet lykke. Individet kjenner dessuten sine egne interesser best.
 er skadeprinsippet enkelt anvendelig                            : Nei. Det er uklart hva som regnes som skade (psykisk, indirekte, fremtidig), hvem "andre" er, og hvordan skader skal veies mot hverandre.
 hvilke handlinger skader bare den som handler                   : Røyking, risikosport, alkohol, usunt kosthold, hvis ingen andre berøres. Men ofte er det indirekte skade på andre (familie, helsevesen).

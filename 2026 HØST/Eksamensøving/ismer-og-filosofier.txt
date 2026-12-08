@@ -1,0 +1,134 @@
+[EXAMEN PHILOSOPHICUM: ISMER OG FILOSOFER]
+Format som i notater.txt (spørsmål : svar). Ismene dekker også "kratiene", metaetiske teorier, natursyn, filosofier og ideer fra pensum.
+Tenk deg at ismen bare får si ETT sitat. Sitatet skal passe bare på denne ismen. "≠" viser hvilken nabo-isme sitatet er skrevet for å utelukke.
+Klassifiseringer av filosofer som går utover det notatene sier (f.eks. Searles biologiske naturalisme, Humes sentimentalisme) bygger på generell filosofihistorie.
+
+[7] ISMER
+
+[7.1] VITENSKAPSFILOSOFI
+falsifikasjonisme                   : "En teori er vitenskapelig bare hvis den forbyr noe observerbart, og den som overlever strenge tester, er ikke bevist, bare ennå ikke motbevist." (≠ fallibilisme: falsifikasjonisme er et kriterium for vitenskap, ikke en påstand om all kunnskap)
+fallibilisme                        : "Alt jeg vet, kan vise seg å være feil, uansett hvor godt begrunnet det er." (≠ skeptisisme: jeg tviler ikke på at jeg vet, jeg innrømmer at jeg kan ta feil)
+hypotetisk-deduktiv metode          : "Jeg gjetter en hypotese, utleder hva som må observeres hvis den stemmer, og sjekker om det skjer."
+vitenskapelig realisme              : "Teoriene som lykkes, beskriver (tilnærmet) en virkelighet som finnes uavhengig av oss." (≠ konstruktivisme: virkeligheten er oppdaget, ikke skapt)
+vitenskapelig relativisme           : "Hva som er sant, finnes bare innenfor et paradigme, en kultur eller et ståsted, aldri utenfor." (≠ konstruktivisme: relativisme handler om sannhetens målestokk, ikke om hvordan fakta blir til)
+konstruktivisme                     : "Vitenskapelige fakta og begreper er ikke bare funnet, de er laget gjennom sosiale prosesser og menneskers valg." (≠ relativisme)
+scientisme                          : "Bare vitenskapens kunnskap er virkelig kunnskap."
+reduksjonisme                       : "Alt på et høyere nivå er ingenting utover det som skjer på nivået under."
+enhetsvitenskap                     : "Alle vitenskapene kan forenes i ett system med felles teori og/eller metode." (≠ reduksjonisme: reduksjonisme er én vei til enhet i teori)
+pluralisme (vitenskap)              : "Ulike fag trenger ulike metoder og teorier som ikke kan reduseres til hverandre, og ingen av dem er den eneste riktige."
+kommunalisme (KUDOS)                : "Vitenskapelig kunnskap tilhører fellesskapet og skal deles åpent."
+universalisme (KUDOS)               : "En påstand vurderes etter evidens og logikk, aldri etter hvem som fremsetter den."
+uegennyttighet (KUDOS)              : "Forskeren skal søke sannhet, ikke personlig vinning."
+organisert skeptisisme (KUDOS)      : "Alle påstander, også mine egne, skal granskes kritisk av fellesskapet før de godtas." (≠ skeptisisme: skepsis som sosial norm, ikke som tvil om at kunnskap er mulig)
+skeptisisme                         : "Vi kan ikke vite noe sikkert."
+standpunktepistemologi              : "Det jeg vet, er formet av hvor jeg står, og marginaliserte ståsted gir innsikt andre mangler." (≠ relativisme: noen ståsted ser faktisk mer)
+Kuhns paradigmeteori                : "Vitenskapen er for det meste puslespill innenfor et delt paradigme, avbrutt av revolusjoner der hele paradigmet byttes ut." (≠ Popper: Kuhn beskriver hvordan vitenskap er, Popper hvordan den bør være)
+
+[7.2] NATUR, SINN, TEKNOLOGI
+teleologisk natursyn                : "Alt i naturen strekker seg mot et mål, og målet forklarer hvorfor tingen er som den er." (≠ mekanistisk: formål er en årsak)
+mekanistisk natursyn                : "Naturen er en maskin: alt forklares av deler som påvirker hverandre etter lover, uten formål."
+substansdualisme                    : "Jeg er en tenkende ting uten utstrekning, og kroppen min er en utstrakt ting uten tanke; to ulike substanser." (≠ fysikalisme: to ting, ikke én)
+fysikalisme                         : "Alt som finnes, er fysisk, også sinnet."
+identitetsteori                     : "Hver mentale tilstand er det samme som en bestemt hjernetilstand." (≠ funksjonalisme: avhenger av hva det er laget av)
+funksjonalisme                      : "Å ha et sinn er å spille en bestemt rolle mellom input og output, uansett hva det er laget av." (≠ identitetsteori)
+utvidet sinn                        : "Sinnet strekker seg utenfor hodet når verktøy gjør samme jobb som hukommelsen."
+kroppsliggjøring / enaktivisme      : "Å tenke er noe kroppen gjør i verden, ikke bare noe hjernen gjør." (≠ utvidet sinn)
+fenomenologi                        : "Vi forstår verden best ved å beskrive opplevelsen slik den fremtrer fra førsteperson."
+determinisme                        : "Alt som skjer, også mine valg, er fastlagt av tidligere tilstander og naturlovene."
+hard determinisme                   : "Alt er fastlagt, derfor har ingen fri vilje." (≠ kompatibilisme)
+kompatibilisme                      : "Alt kan være fastlagt, og jeg er likevel fri når jeg gjør det jeg vil uten ytre tvang." (≠ hard determinisme)
+inkompatibilisme                    : "Fri vilje og determinisme kan ikke begge være sanne."
+libertarianisme (fri vilje)         : "Determinismen er falsk, og derfor er jeg fri." (≠ hard determinisme: samme inkompatibilisme, motsatt konklusjon)
+teknologisk instrumentalisme        : "Teknologi er et nøytralt verktøy; bare menneskene gjør den god eller dårlig." (≠ determinisme)
+teknologisk determinisme            : "Teknologien har sin egen utvikling og former samfunnet uansett hva vi vil." (≠ instrumentalisme: enveis fra teknologi til menneske)
+utopisk determinisme                : "Teknologiens utvikling gjør uunngåelig samfunnet bedre."
+dystopisk determinisme              : "Teknologiens utvikling gjør uunngåelig samfunnet verre."
+relasjonelt teknologisyn            : "Teknologi og mennesker skaper hverandre gjennom relasjonen, og teknologien formidler hvordan vi erfarer og handler." (≠ begge over: toveis påvirkning)
+Elluls teknologiske system          : "Effektivitet har blitt et selvstendig system som styrer samfunnet etter egen logikk, og vi tilpasser oss." (≠ sosioteknisk nettverk: mennesker er underordnet)
+sosioteknisk nettverk               : "Mennesker og teknologi er aktører i samme nettverk der de former hverandre."
+Heideggers teknologikritikk         : "Moderne teknologi får oss til å se alt, også mennesker, som ressurs som skal utnyttes og optimaliseres."
+
+[7.3] ETIKK OG METAETIKK
+moralsk objektivisme                : "Moralske påstander er sanne eller falske uavhengig av hva noen mener, og gjelder alle."
+moralsk relativisme                 : "Hva som er riktig, avhenger av kultur, gruppe eller individ; det finnes ingen universelle moralske sannheter."
+kulturrelativisme (metaetisk)       : "Riktig er det kulturen din sier er riktig, og det finnes ingen moral utenfor kulturene." (≠ nihilisme: det finnes moral, bare ikke utenfor kulturen)
+kulturrelativisme (normativ)        : "Vi bør tolerere andre kulturers moral." (≠ metaetisk: dette er selv en universell norm)
+etnosentrisme                       : "Min egen kulturs moral er målestokken for alle."
+moralsk nihilisme                   : "Det finnes ingen moralske sannheter; moralske påstander er ikke sanne." (≠ relativisme: ikke engang relativt til kultur)
+politisk realisme                   : "Mellom stater handler politikk om makt og egeninteresse, ikke om moral."
+naturalistisk feilslutning (Moore)  : "'Godt' kan ikke defineres som en naturlig egenskap som lykke eller nytte."
+Humes lov                           : "Fra hvordan ting er, følger aldri hvordan de bør være, uten minst ett normativt premiss."
+utilitarisme                        : "Handl slik at summen av lykke for alle berørte blir størst mulig." (≠ pliktetikk: bare konsekvenser teller)
+hedonistisk utilitarisme (Bentham)  : "Bare nytelse og fravær av smerte har verdi, all nytelse teller likt, og bare mengden avgjør."
+kvalitetsutilitarisme (Mill)        : "Noen nytelser er mer verd enn andre, og høyere (intellektuelle) nytelser teller mer enn lavere." (≠ Bentham: kvalitet, ikke bare mengde)
+preferanseutilitarisme (Singer)     : "Gjør det som oppfyller flest mulig preferanser, uansett hvem som har dem." (≠ hedonistisk)
+konsekvensetikk                     : "En handling er riktig hvis og bare hvis konsekvensene er best."
+kantiansk pliktetikk                : "Handl bare etter prinsipper du kan ville skulle være lov for alle, og behandle aldri et menneske bare som middel." (≠ utilitarisme: prinsippet, ikke utfallet)
+dydsetikk                           : "Spør ikke hva du bør gjøre, men hva slags person du bør være." (≠ begge: karakter, ikke handling)
+antroposentrisme                    : "Bare mennesker har moralsk verdi i seg selv."
+dyreetikk (sentientisme)            : "Alle som kan lide har moralsk status, også dyr." (≠ biosentrisme: sansing, ikke liv)
+biosentrisme                        : "Alle levende vesener har verdi i seg selv."
+økosentrisme                        : "Hele økosystemer har verdi i seg selv, ikke bare individene i dem." (≠ biosentrisme: helheten teller)
+svak bærekraft                      : "Samlet kapital skal opprettholdes, og natur kan byttes mot penger eller teknologi."
+sterk bærekraft                     : "Naturkapitalen skal opprettholdes i seg selv; den kan ikke byttes mot menneskeskapt kapital."
+techno-think                        : "Miljøproblemer løses med mer teknologi og effektivitet, uten å endre verdier eller livsstil."
+grønn filosofi                      : "Miljøkrisen krever nye verdier og et nytt forhold til naturen; naturen har verdi i seg selv."
+
+[7.4] POLITISK FILOSOFI
+skadeprinsippet (Mill)              : "Staten kan bare med rette begrense min frihet for å hindre skade på andre."
+myk paternalisme                    : "Jeg kan gripe inn for ditt eget beste når du ikke er fullt informert eller handler frivillig."
+hard paternalisme                   : "Jeg kan gripe inn for ditt eget beste selv om du er fullt informert og handler frivillig." (≠ myk)
+negativ frihet                      : "Jeg er fri i den grad ingen hindrer meg."
+positiv frihet                      : "Jeg er fri når jeg faktisk kan styre eget liv, med evner og ressurser til det." (≠ negativ)
+liberalfeminisme (klassisk)         : "Kvinner skal ha like formelle rettigheter og frihet fra tvang, med minimal stat."
+liberalfeminisme (egalitær)         : "Lik frihet krever at staten også sikrer kvinners reelle muligheter (utdanning, økonomi)." (≠ klassisk)
+likhetsfeminisme                    : "Kvinner og menn er like i fornuft og evner, og forskjellene skyldes oppdragelse."
+forskjellsfeminisme                 : "Kvinner og menn har reelle forskjeller som bør anerkjennes og verdsettes." (≠ likhetsfeminisme)
+politisk atomisme                   : "Individer er primære og selvstendige; samfunnet er bare en samling av dem."
+politisk holisme (Taylor)           : "Individer blir selvstendige først gjennom fellesskap, språk og anerkjennelse." (≠ atomisme)
+likhetspolitikk                     : "Alle borgere skal behandles likt, blinde for kultur, kjønn og etnisitet."
+forskjellspolitikk                  : "Forskjeller skal anerkjennes, og grupper kan få særrettigheter eller beskyttelse." (≠ likhetspolitikk)
+naturlige rettigheter               : "Alle mennesker har rettigheter i kraft av å være mennesker, uavhengig av lov og stat."
+kapabilitetstilnærming              : "Et samfunn skal vurderes etter hva folk faktisk kan gjøre og være, ikke etter penger eller lykke."
+aggregativt demokrati               : "Demokrati er å legge sammen alles preferanser ved avstemning, og flertallet avgjør."
+deliberativt demokrati              : "Demokrati er at borgerne endrer oppfatning gjennom rasjonell samtale og argumentasjon." (≠ aggregativt)
+epistokrati                         : "De som vet mest, bør styre."
+teknokrati                          : "Tekniske eksperter bør styre og ta beslutninger ut fra teknisk kunnskap." (≠ epistokrati: kunnskap er teknisk)
+separatisme                         : "Eksperter leverer bare fakta; verdivalg og beslutninger hører politikerne til."
+maktfordeling                       : "Makten må deles mellom uavhengige organer som kontrollerer hverandre."
+
+[8] FILOSOFER (klassifisering + ismer de er knyttet til)
+Sokrates                            : Antikk gresk moral- og kunnskapsfilosof med spørrende dialog som metode, kjent via Platon. Knyttet til: teknologikritikk (kritiserer skriften i Faidros), epistokrati (Platon legger tanken om at de kunnskapsrike bør styre i hans munn), og dydsetikkens forløpere. Hos Mill: idealet i "misfornøyd Sokrates" (kvalitetsutilitarisme).
+Platon                              : Antikk gresk idealist og rasjonalist. Knyttet til: epistokrati (filosofkongene), dualisme (idéverden mot sansverden, forløper for substansdualisme), teknologikritikk (kritikk av skrivekunsten).
+Aristoteles                         : Antikk gresk systematiker og empirist. Knyttet til: teleologisk natursyn (formålsårsak), dydsetikk (eudaimonia, middelvei), deduktiv logikk.
+Ockham                              : Middelalderfilosof (skolastiker). Knyttet til: Ockhams barberkniv, brukt som argument for enhetsvitenskap og fysikalisme.
+Descartes                           : Fransk rasjonalist og dualist. Knyttet til: substansdualisme, mekanistisk natursyn (kroppen som maskin), skeptisisme som metode (metodisk tvil).
+Hobbes                              : Engelsk materialist og mekanist. Knyttet til: kompatibilisme (frihet er fravær av ytre hindringer), mekanistisk natursyn, kontraktsteori.
+Hume                                : Skotsk empirist og skeptiker. Knyttet til: Humes lov (er/bør), argumenter for moralsk nihilisme (moralske fakta kan ikke observeres), følelsesbasert moralteori.
+Moore                               : Britisk analytisk metaetiker, ikke-naturalist. Knyttet til: naturalistisk feilslutning ("godt" er udefinerbart), kritikk av å utlede etikk fra natur.
+Kant                                : Tysk opplysningsfilosof, rasjonalist og deontolog. Knyttet til: kantiansk pliktetikk (kategorisk imperativ, mennesket som mål i seg selv), positiv frihet som autonomi, moralsk status for fornuftige personer, kritikk av dulting.
+Bentham                             : Engelsk reformator og hedonist. Knyttet til: utilitarisme (grunnlegger), hedonistisk utilitarisme, dyreetikk (evnen til å lide).
+Mill                                : Britisk liberaler og utilitarist. Knyttet til: kvalitetsutilitarisme, skadeprinsippet, negativ frihet, ytringsfrihet begrunnet instrumentelt, avvisning av hard paternalisme.
+Wollstonecraft                      : Britisk opplysnings-feminist. Knyttet til: liberalfeminisme, likhetsfeminisme, frihet som uavhengighet fra andres vilje (nærmer seg positiv frihet).
+Montesquieu                         : Fransk opplysningsfilosof. Knyttet til: maktfordeling og liberalt demokrati.
+Adam Smith                          : Skotsk moralfilosof og økonom. Knyttet til: markedsliberalisme (den usynlige hånd).
+Popper                              : Østerriksk-britisk vitenskapsfilosof og kritisk rasjonalist. Knyttet til: falsifikasjonisme, demarkasjonskriterium (falsifiserbarhet), fallibilisme, hypotetisk-deduktiv metode.
+Duhem og Quine                      : Fransk fysiker og amerikansk filosof; holistiske teoritestere. Knyttet til: Quine-Duhem-tesen (hypoteser testes aldri alene), utfordring mot naiv falsifikasjonisme.
+Mayo                                : Amerikansk vitenskapsfilosof og neo-popperianer. Knyttet til: falsifikasjonisme videreført etter Quine-Duhem ("severe testing").
+Kuhn                                : Amerikansk vitenskapshistoriker og -filosof. Knyttet til: paradigme, normalvitenskap og revolusjon, fremskrittsskepsis; ofte lest som relativist eller konstruktivist, men ikke irrasjonell.
+Merton                              : Amerikansk sosiolog. Knyttet til: KUDOS-normene (kommunalisme, universalisme, uegennyttighet, organisert skeptisisme).
+Harding                             : Amerikansk feministisk vitenskapsfilosof. Knyttet til: standpunktepistemologi, sterk objektivitet.
+Heidegger                           : Tysk fenomenolog og eksistensfilosof. Knyttet til: fenomenologi, teknologikritikk (alt blir ressurs).
+Merleau-Ponty                       : Fransk fenomenolog. Knyttet til: fenomenologi, kroppsliggjøring (vi erfarer verden gjennom kroppen).
+Ellul                               : Fransk sosiolog og teknologikritiker. Knyttet til: det teknologiske systemet, nærmest dystopisk teknologisk determinisme.
+Turing                              : Britisk matematiker og datapioner. Knyttet til: Turing-testen, funksjonalisme (atferd og funksjon avgjør).
+Searle                              : Amerikansk sinnsfilosof. Knyttet til: kritikk av funksjonalisme (kinesisk rom, syntaks er ikke semantikk); selv en biologisk naturalist.
+Chalmers                            : Australsk-amerikansk sinnsfilosof. Knyttet til: det vanskelige bevissthetsproblemet, utvidet sinn (sammen med Clark).
+Clark                               : Britisk filosof og kognitiv forsker. Knyttet til: utvidet sinn (sammen med Chalmers), en funksjonalistisk tankegang.
+Singer                              : Australsk utilitarist. Knyttet til: preferanseutilitarisme, dyreetikk, moralsk status for sansende vesener.
+Taylor                              : Kanadisk kommunitarist. Knyttet til: politisk holisme (kritikk av atomisme), forskjellspolitikk og anerkjennelse (Quebec).
+Nussbaum og Sen                     : Amerikansk filosof og indisk økonom. Knyttet til: kapabilitetstilnærmingen; Nussbaum kritiserer utilitarismen og bygger på Aristoteles.
+Goldman                             : Amerikansk epistemolog. Knyttet til: definisjon av ekspert, i diskusjonen om epistokrati mot demokrati.
+Habermas                            : Tysk samfunnsfilosof. Knyttet til: deliberativt demokrati, den trefoldige modellen for ekspert og politiker (teknokratisk mot separatisme og samspill).
+Anscombe og MacIntyre               : Britiske moralfilosofer. Knyttet til: dydsetikkens renessanse (kritikk av moderne regel- og pliktfokusert moralfilosofi).
+Brundtland og Elkington             : Politiker og forretningsrådgiver, ikke filosofer. Knyttet til: bærekraftbegrepet og den triple bunnlinjen.

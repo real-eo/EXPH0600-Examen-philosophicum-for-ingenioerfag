@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="no"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tankekart: Exphil (EXPH0600)</title>
+<style>
+:root{--bg:#fff;--bg2:#fff;--fg:#111;--mut:#666;--ln:#9aa1a9;--lk:#6b7480;--hl:#d4691a;--ok:#62b939;--pn:#f1f1ef;--up:#1a6fd4;--c0:#2a7ab0;--c1:#8e44ad;--c2:#1f9d7a;--c3:#b9770e;--c4:#c0392b;--c5:#5b6fd6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15161a;--bg2:#1d1f25;--fg:#eee;--mut:#9a9a9a;--ln:#566;--lk:#8a94a0;--hl:#ff9a4d;--ok:#87ff4e;--pn:#202226;--up:#5aa2ff;--c0:#5aaee6;--c1:#c58be0;--c2:#4fd1a8;--c3:#e8b04a;--c4:#ff7b6b;--c5:#8f9ff0}}
+:root[data-theme="dark"]{--bg:#15161a;--bg2:#1d1f25;--fg:#eee;--mut:#9a9a9a;--ln:#566;--lk:#8a94a0;--hl:#ff9a4d;--ok:#87ff4e;--pn:#202226;--up:#5aa2ff;--c0:#5aaee6;--c1:#c58be0;--c2:#4fd1a8;--c3:#e8b04a;--c4:#ff7b6b;--c5:#8f9ff0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:52px 16px 4px;max-width:900px}
+h1{font:400 26px/1.1 Impact,"Arial Narrow Bold",sans-serif;letter-spacing:.5px;margin:0 0 6px}
+p{margin:4px 0;color:var(--mut)}
+.w{overflow:auto;padding:0 8px}
+svg{display:block;margin:0 auto;max-width:none}
+.t{stroke:var(--ln);stroke-width:1;opacity:.6}.t.dim{opacity:.08}
+.x{fill:none;stroke:var(--lk);stroke-width:1.3;opacity:.55}.x.hl{stroke:var(--hl);stroke-width:2.6;opacity:1}.x.dim{opacity:.06}
+.lb{font:600 11px system-ui,sans-serif;fill:var(--hl);paint-order:stroke;stroke:var(--bg);stroke-width:4px;text-anchor:middle;display:none}.lb.on{display:block}
+.n{cursor:pointer}.n rect{fill:var(--bg2);stroke:var(--cc);stroke-width:2}
+.n text{fill:var(--fg);font:11.5px system-ui,sans-serif;text-anchor:middle}
+.n.hub rect{fill:var(--cc)}.n.hub text{fill:#fff;font-weight:700;font-size:13px}
+.n.done rect{fill:var(--ok)}.n.done text{fill:#111}
+.n.nb rect{stroke:var(--hl);stroke-width:3.5}
+.n.me rect{stroke:var(--fg);stroke-width:4}.n.me.done rect{fill:color-mix(in srgb,var(--bg2) 45%,var(--ok))}
+.n.dim{opacity:.22}
+#p{position:sticky;bottom:0;background:var(--pn);border-top:1px solid var(--ln);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));font-size:13px}
+#p button{font:inherit;background:none;border:1px solid var(--ln);border-radius:12px;padding:1px 8px;margin:2px 3px 2px 0;color:var(--fg);cursor:pointer;text-align:left}
+#p .tt{font-weight:600;margin-bottom:3px}.r{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#p label{white-space:nowrap;cursor:pointer;font-weight:600}
+#p input{width:18px;height:18px;vertical-align:-4px;margin-right:4px;accent-color:var(--ok)}
+#zb{position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:10px;display:flex;gap:4px;z-index:5}
+#zb button{font:600 14px system-ui,sans-serif;min-width:32px;height:32px;padding:0 10px;border:1px solid var(--ln);border-radius:16px;background:var(--pn);color:var(--fg);cursor:pointer}
+#zb button.rs{background:#d33;border-color:#d33;color:#fff}
+</style></head><body>
+<header><h1>Tankekart: Exphil (EXPH0600)</h1>
+<p>Fem deler pluss kompendiet. Tynne linjer = hører til en del. Buede linjer = sammenhenger på tvers; trykk på et begrep for å se dem med forklaring. Kryss av «Gjennomført» i panelet (eller trykk mellomrom). Trykk på bakgrunnen for å fjerne markeringen.</p></header>
+<div id="zb"><button data-z="out" title="Zoom ut">−</button><button data-z="in" title="Zoom inn">+</button><button data-z="fit" title="Tilpass bredden">Tilpass</button><button data-z="reset" class="rs" title="Tilbakestill zoom">Reset</button></div>
+<div class="w"><svg id="g"></svg></div>
+<div id="p"></div>
+<script>
+const H=["Del 1 Argumentasjon","Del 2 Vitenskapsfilosofi","Del 3 Natur, menneske, teknologi","Kompendium","Del 4 Etikk","Del 5 Politisk filosofi"];
+const S=`a1|Debattnormer|Idealer for offentlig debatt (åpenhet, saklighet, respekt). Stråmannsargument er et klart brudd.
+a2|Logisk og retorisk funksjon|Logisk: gi grunner for et standpunkt. Retorisk: påvirke og overbevise.
+a3|Argumentasjonsstruktur|Standpunkt og premisser; sammensatte argumenter og implisitte påstander.
+a4|Deskriptiv og normativ|«Er» (hva som er tilfelle) mot «bør» (hva som er riktig). Må skilles i analysen.
+a5|Deduksjon|Konklusjonen følger med nødvendighet av premissene (gyldighet).
+a6|Induksjon|Premissene gjør konklusjonen sannsynlig (generalisering, analogi, kausalt, autoritet).
+a7|Riktighet og relevans|Riktig: premissene stemmer. Relevant: de støtter standpunktet.
+v1|Epistemologi og metode|Læren om kunnskap. Vitenskap trenger metoder for å begrunne påstander.
+v2|Hypotetisk-deduktiv metode|Hypotese, deduser prediksjon, test, bekreft eller avkreft.
+v3|Falsifikasjonisme (Popper)|Teorier kan ikke bevises, bare avkreftes. Kritisk testing driver fremskritt.
+v4|Demarkasjon og pseudovitenskap|Poppers kriterium: vitenskapelig = falsifiserbart. Astrologi er pseudovitenskap.
+v5|Quine–Duhem-tesen|Hypoteser testes sammen med hjelpeantakelser, så en avkreftelse peker ikke ut én skyldig.
+v6|Bekreftelse og overraskelse|Overraskende observasjoner bekrefter mer. Ta hensyn til base rate og tidligere støtte.
+v7|Bekreftelsestendens|Vi søker og tolker data slik at de støtter det vi allerede tror.
+v8|Verdier i vitenskapen|Verdier påvirker tema, metode, evidenskrav og bruk. Utfordrer objektiviteten.
+v9|KUDOS-normene|Merton: kommunalisme, universalisme, uegennytte, organisert skeptisisme.
+v10|Situert kunnskap og standpunkt-epistemologi|Kunnskap preges av ståsted. Marginaliserte posisjoner kan gi bedre innsikt (Harding).
+v11|Kuhn: paradigme og revolusjon|Normalvitenskap løser gåter i et paradigme. Anomalier gir krise og revolusjon.
+v12|Teoriavhengige observasjoner|Observasjon er farget av teori. Henger sammen med inkommensurabilitet.
+v13|Realisme, relativisme, konstruktivisme|Beskriver teorier verden, er de relative til paradigme, eller sosialt konstruert?
+v14|Enhet og pluralisme|Forener noe alle vitenskaper (metode, fenomener), eller finnes det mange?
+n1|Teleologisk natursyn|Naturen forklares ut fra formål. Levende og ikke-levende natur henger sammen.
+n2|Mekanistisk natursyn|Naturen som maskin: bare virkende årsaker. Utfordret av relativitetsteori og kvantemekanikk.
+n3|Kropp/sinn-problemet|Hvordan forholder bevissthet seg til kropp og hjerne?
+n4|Substansdualisme|Sinn og kropp er to substanser (Descartes). Elisabeths vekselvirkningsinnvending.
+n5|Fysikalisme og identitetsteori|Alt er fysisk, mentale tilstander er hjernetilstander. Jackson (Mary) argumenterer imot.
+n6|Funksjonalisme og utvidet sinn|Mentale tilstander defineres ved funksjon. Kan realiseres i andre systemer og utenfor hodet.
+n7|Turing-test og Searle|Test på tenkning ut fra atferd (funksjonalisme). Searles kinesiske rom mot sterk AI.
+n8|Kroppsliggjøring|Sinn og bevissthet forutsetter en kropp i verden. Knyttes til feministiske tilnærminger.
+n9|Determinisme og instrumentalisme|Teknologi styrer samfunnet, eller teknologi er et nøytralt verktøy.
+n10|Relasjonelt teknologisyn|Teknologi og menneske former hverandre. Tosidighet, så teknologi er ikke nøytral.
+n11|Teknologikritikk|Platon om skrivekunsten, Heidegger. Teknologi endrer hvordan vi tenker og lever.
+n12|Sosioteknisk nettverk og AI-etikk|Mennesker og teknologier i nettverk. Diskriminering og andre etiske utfordringer med AI.
+k1|Aktivt og passivt ansvar|Ansvar for framtidige handlinger mot klander i ettertid; klanderverdighet (van de Poel).
+k2|Teknokrati og separatisme|Eksperter styrer, og fakta skilles fra verdier. Innvending: verdivalg er ikke bare fakta.
+k3|Bærekraft: sterk og svak|Svak: naturkapital kan erstattes. Sterk: den kan ikke erstattes.
+k4|Triple bunnlinje og føre-var|Elkington: miljø, samfunn, økonomi. Føre-var: handle selv ved usikker kunnskap om skade.
+k5|Miljøetikk|Usynlig hånd, allmenningens tragedie, techno-think mot grønn filosofi, ikke-menneskesentrerte rammer.
+k6|Fjelland: vitenskap i samfunnet|Den grønne revolusjon, teknologiens disiplinerende effekt, Elluls teknologiske system.
+k7|Nytte-kostnadsanalyse og nåverdi|Utilitaristisk verktøy. Nåverdiprinsippet kan stride mot bærekraft.
+k8|Kan datamaskiner tenke? (Bøhn)|Om maskiner kan tenke. Leses sammen med Turing-test og Searle.
+e1|Er–bør-problemet|Humes guillotin: «bør» følger ikke logisk av «er». Innvendinger mot det skarpe skillet.
+e2|Metaetikk|Hva moral er (status, kunnskap), mot normativ etikk (hva vi bør gjøre).
+e3|Nihilisme og kulturrelativisme|Ingen moralske sannheter, eller moral er relativ til kultur. Styrker og svakheter.
+e4|Utilitarisme: nytteprinsippet|Riktig handling maksimerer nytte. Bentham (mengde), Mill (kvalitet).
+e5|Moralsk status|Hvem teller moralsk? Utilitarister: alle som kan lide.
+e6|Beslutning og vurdering|Utilitarisme som beslutningsprosedyre eller som kriterium for hva som er riktig.
+e7|Kants pliktetikk|Handling av plikt. Kategorisk mot hypotetisk imperativ.
+e8|Universalitet og humanitet|Test maksimen som allmenn lov. Behandle mennesker aldri bare som middel.
+e9|Uperfekte plikter|Plikter med spillerom (f.eks. hjelpsomhet), mot perfekte plikter.
+e10|Dydsetikk|Fokus på karakter og dyder, ikke regler eller konsekvenser. Eudaimonia.
+p1|Skadeprinsippet|Mill: makt over individet bare for å hindre skade på andre. Kan problematiseres.
+p2|Paternalisme: myk og hard|Inngrep for personens eget beste. Myk: kun ved svekket valg. Hard: også ved informerte valg.
+p3|Ytringsfrihet: instrumentelt og status|Mill: nytte. Naturrettslig: iboende rett knyttet til status.
+p4|Positiv og negativ frihet|Frihet fra innblanding mot frihet til selvbestemmelse (Wollstonecraft, Kant).
+p5|Liberalfeminisme|Klassisk mot egalitær. Likhets- mot forskjellsfeminisme (Wollstonecraft).
+p6|Atomisme og holisme (Taylor)|Individet før fellesskapet, mot at mennesket formes av fellesskapet.
+p7|Forskjells- og likhetspolitikk|Taylor: anerkjenne det særegne mot lik behandling. Kan problematiseres.
+p8|Kapabilitetstilnærmingen|Nussbaum: livskvalitet = hva folk kan gjøre og være. Statens plikter. Kritikk av utilitarisme.
+p9|Maktfordeling og demokrati|Spre makt for å hindre misbruk. Forenlig med demokrati.
+p10|Demokrati og epistokrati|Argumenter for og imot ekspertstyre.`;
+const K=`a4|e1|samme skille: er/bør
+a4|v8|normative påstander og verdier i vitenskap
+a5|v2|prediksjoner deduseres
+a6|v6|induksjon gir bare sannsynlighet
+v2|v3|Popper tester hypotesene hardt
+v3|v5|Quine–Duhem utfordrer Popper
+v3|v11|ulikt syn på fremskritt
+v3|v4|kriterium for vitenskap
+v5|v12|hjelpeantakelser og teori
+v6|v7|bekreftelsestendens
+v11|v12|inkommensurabilitet
+v12|v13|problem for realismen
+v11|v13|motiverer relativisme
+v10|v13|Harding avviser relativisme
+v9|v10|situering problematiserer KUDOS
+v8|v9|KUDOS komplementerer
+v8|n10|er teknologi/vitenskap verdinøytral?
+v14|n2|mekanisme som enhetsmodell
+n2|n5|fysikalisme arver mekanismen
+n1|k5|natursyn og forhold til natur
+n3|n4|ett svar
+n3|n5|annet svar
+n5|n6|alternativ
+n6|n7|Turing bunner i funksjonalisme
+n7|k8|kan maskiner tenke?
+n6|n8|kroppsliggjøring kritiserer
+n8|v10|feministiske tilnærminger
+n9|n10|alternativ til begge
+n10|n11|teknologi former oss
+n10|n12|nettverk, ikke nøytral
+n9|k6|determinisme og teknologisk system
+n12|k6|sosioteknisk nettverk, Ellul
+k2|p10|teknokrati, ekspertstyre
+k3|k4|bærekraftsbegreper
+k4|k5|rammeverk
+k7|k3|nåverdi mot bærekraft
+k7|e4|nytte-kostnad er utilitaristisk
+k1|e7|ansvar og plikt
+e1|e2|metaetisk problem
+e2|e3|metaetiske posisjoner
+e4|e5|hvem teller?
+e4|e6|kriterium eller prosedyre
+e4|e7|konsekvens mot plikt
+e7|e8|to formuleringer
+e7|e9|perfekte/uperfekte plikter
+e7|e10|regel mot karakter
+e4|e10|konsekvens mot karakter
+e4|p8|Nussbaum kritiserer utilitarismen
+e4|p1|Mill er utilitarist
+p1|p2|grense for paternalisme
+p1|p3|Mill: ytringsfrihet
+p3|p4|Mill mot Wollstonecraft/Kant
+p4|p5|frihet og likestilling
+p5|p7|likhet mot forskjell
+p6|p7|atomisme kritiseres
+p9|p10|makt og ekspertise
+e5|p8|hva menneskeliv er verdt`;
+const N={},L=[];
+S.split("\n").forEach(r=>{const[a,b,c]=r.split("|");N[a]={id:a,nm:b,ds:c,h:"avnkep".indexOf(a[0]),x:0,y:0};L.push(N[a])});
+const nb={};K.split("\n").forEach(r=>{const[a,b,l]=r.split("|");(nb[a]=nb[a]||[]).push([b,l]);(nb[b]=nb[b]||[]).push([a,l])});
+const lines=s=>{const o=[];let c="";s.split(" ").forEach(w=>{if((c+" "+w).trim().length>17&&c){o.push(c);c=w}else c=(c+" "+w).trim()});o.push(c);return o};
+const hubs=[];let ang=-90;
+"avnkep".split("").forEach((c,i)=>{const g=L.filter(n=>n.id[0]==c),sec=360*g.length/L.length,mid=(ang+sec/2)*Math.PI/180;
+ const hb={id:"h"+i,nm:H[i],hub:1,h:i,x:220*Math.cos(mid),y:220*Math.sin(mid),g};hubs.push(hb);N[hb.id]=hb;
+ g.forEach((n,k)=>{const a=(ang+sec*.05+(k+.5)*sec*.9/g.length)*Math.PI/180,r=440+(k%4)*95;n.x=r*Math.cos(a);n.y=r*Math.sin(a)});ang+=sec});
+let h="";
+L.forEach(n=>{const b=hubs[n.h];h+=`<line class="t" data-a="${b.id}" data-b="${n.id}" x1="${b.x}" y1="${b.y}" x2="${n.x}" y2="${n.y}"/>`});
+const ids=[];
+K.split("\n").forEach(r=>{const[a,b,l]=r.split("|"),A=N[a],B=N[b],cx=(A.x+B.x)*.15,cy=(A.y+B.y)*.15;
+ h+=`<path class="x" data-a="${a}" data-b="${b}" d="M${A.x},${A.y}Q${cx},${cy} ${B.x},${B.y}"/>`;
+ ids.push(`<text class="lb" data-a="${a}" data-b="${b}" x="${.25*A.x+.5*cx+.25*B.x}" y="${.25*A.y+.5*cy+.25*B.y}">${l}</text>`)});
+const all=[...hubs,...L];
+all.forEach(n=>{const ls=lines(n.nm),w=Math.max(...ls.map(s=>s.length))*(n.hub?8:6.3)+18,hh=ls.length*14+(n.hub?14:10);n.w=w;
+ h+=`<g class="n${n.hub?" hub":""}" data-id="${n.id}" style="--cc:var(--c${n.h})" transform="translate(${n.x},${n.y})"><rect x="${-w/2}" y="${-hh/2}" width="${w}" height="${hh}" rx="9"/>${ls.map((s,i)=>`<text y="${(i-(ls.length-1)/2)*14+4}">${s}</text>`).join("")}</g>`});
+h+=ids.join("");
+const g=document.getElementById("g"),V=1660;
+g.setAttribute("viewBox",`${-V/2} ${-V/2} ${V} ${V}`);g.innerHTML=h;
+const P=document.getElementById("p");
+let sel=null,done=new Set;
+try{done=new Set(JSON.parse(localStorage.getItem("kt-exphil")||"[]"))}catch(e){}
+const save=()=>{try{localStorage.setItem("kt-exphil",JSON.stringify([...done]))}catch(e){}};
+const rel=id=>N[id].hub?N[id].g.map(n=>[n.id,"hører til delen"]):[...(nb[id]||[]),...(N[id].hub?[]:[[hubs[N[id].h].id,"del"]])];
+function tog(i){if(!i||N[i].hub)return;done.has(i)?done.delete(i):done.add(i);save();info();paint()}
+function paint(){
+ const R=sel?new Set(rel(sel).map(x=>x[0])):new Set();
+ g.querySelectorAll(".n").forEach(e=>{const i=e.dataset.id;e.setAttribute("class","n"+(N[i].hub?" hub":"")+(sel?(i==sel?" me":R.has(i)?" nb":" dim"):"")+(done.has(i)?" done":""))});
+ g.querySelectorAll(".t,.x,.lb").forEach(e=>{const a=e.dataset.a,b=e.dataset.b,on=sel&&(a==sel||b==sel),c=e.classList.contains("lb")?"lb":e.classList.contains("x")?"x":"t";
+  e.setAttribute("class",c+(sel?(on?(c=="lb"?" on":" hl"):(c=="lb"?"":" dim")):""))})}
+function info(){
+ if(!sel){P.innerHTML=`<div class="tt">Ingen begrep valgt</div>Trykk på et begrep for å se forklaring og sammenhenger.`;return}
+ const n=N[sel],bt=a=>a.map(([i,l])=>`<button data-id="${i}">${N[i].nm}${l?` · <i>${l}</i>`:""}</button>`).join("")||"<i>ingen</i>";
+ if(n.hub){P.innerHTML=`<div class="tt" style="color:var(--c${n.h})">${n.nm}</div><div>${bt(n.g.map(x=>[x.id,""]))}</div>`;return}
+ P.innerHTML=`<div class="r"><div class="tt" style="color:var(--c${n.h})">${H[n.h]}: ${n.nm}</div><label><input type="checkbox" id="ck" ${done.has(sel)?"checked":""}> Gjennomført</label></div><div>${n.ds}</div><div style="margin-top:4px">Henger sammen med: ${bt(nb[sel]||[])}</div>`}
+document.addEventListener("click",e=>{
+ if(e.target.closest("#zb")||(e.target.closest("#p")&&!e.target.closest("button")))return;
+ const t=e.target.closest("[data-id]");sel=t?t.dataset.id:null;info();paint()});
+P.addEventListener("change",e=>{if(e.target.id=="ck")tog(sel)});
+const wr=document.querySelector(".w");let z=1;const z0=Math.min(1,(wr.clientWidth-16)/V);
+function zoom(nz){nz=Math.min(2.5,Math.max(.2,nz));const top=g.getBoundingClientRect().top+scrollY,cx=(wr.scrollLeft+wr.clientWidth/2)/z,cy=(scrollY+innerHeight/2-top)/z;z=nz;g.setAttribute("width",V*z);g.setAttribute("height",V*z);wr.scrollLeft=cx*z-wr.clientWidth/2;scrollTo(scrollX,top+cy*z-innerHeight/2)}
+document.getElementById("zb").addEventListener("click",e=>{const k=e.target.dataset.z;if(k=="in")zoom(z*1.25);if(k=="out")zoom(z/1.25);if(k=="reset")zoom(z0);if(k=="fit")zoom(Math.min(1.5,(wr.clientWidth-16)/V))});
+wr.addEventListener("wheel",e=>{if(e.ctrlKey){e.preventDefault();zoom(z*(e.deltaY<0?1.1:1/1.1))}},{passive:false});
+document.addEventListener("keydown",e=>{if(e.code!="Space"||!sel)return;if(e.target.closest&&e.target.closest("button,input"))return;e.preventDefault();tog(sel)});
+zoom(z0);info();paint();
+</script></body></html>
