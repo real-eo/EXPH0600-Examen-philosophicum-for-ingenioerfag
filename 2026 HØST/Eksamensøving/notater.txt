@@ -299,9 +299,9 @@ hva menes med antropocen                                        : Den foreslått
 hva er forskjellen på naturlige og kunstige ting                : Naturlige ting har opphavet til endring og vekst i seg selv (et tre vokser av seg selv). Kunstige ting er laget av mennesker og får form og formål utenfra (en stol).
 hva er en organisme                                             : Et levende vesen der delene fungerer sammen for å opprettholde helheten (vekst, stoffskifte, formering).
 hva er teleologi                                                : Teleologi (fra telos, mål) er forklaring ved formål: noe skjer for å nå et mål.
-hva er det teleologiske natursynet (TN)                         : TN er synet at naturen er formålsrettet: ting og vesener har iboende mål de strever mot, og naturen er ordnet som en helhet.
+hva er det teleologiske natursynet (TN)                         : Det teleologiske natursynet er synet at naturen er formålsrettet: ting og vesener har iboende mål de strever mot, og naturen er ordnet som en helhet.
 hva er formålsårsak hos Aristoteles                             : Aristoteles skilte mellom fire typer årsaker (materie, form, virkende årsak og formål). Formålsårsaken er hva tingen er til for, målet den utvikler seg mot (eikenøtta blir et eiketre).
-hva er en årsaksforklaring                                      : En forklaring på hvorfor noe skjer ved å vise til hva som forårsaker det. I TN regnes formål som en årsak, i MN bare mekaniske (virkende) årsaker.
+hva er en årsaksforklaring                                      : En forklaring på hvorfor noe skjer ved å vise til hva som forårsaker det. I det teleologiske natursynet regnes formål som en årsak, i MN bare mekaniske (virkende) årsaker.
 hvordan forstår det teleologiske natursynet levende ting        : Levende ting har indre formål (vokse, formere seg, leve godt som sin art), og organismer forstås ut fra hva de er til for og hvilken funksjon delene har.
 hvordan forstår det TN menneskets plass i naturen               : Mennesket er en del av naturen med et eget formål (å bruke fornuften), ofte øverst i en rangordnet naturorden der alt har sin plass.
 kom med et eksempel på en teleologisk forklaring                : "Hjertet banker for å pumpe blod rundt i kroppen." Eller: "Regnet faller for at plantene skal vokse."
@@ -317,7 +317,7 @@ bør alt forklares mekanistisk                                   : Mekanistiske 
 hva sier evolusjonsteorien om liv og forholdet mellom arter     : Evolusjon: arter endrer seg gjennom variasjon og naturlig utvalg (de som er best tilpasset, overlever og formerer seg). Alle arter er i slekt gjennom felles forfedre, og tilsynelatende formål (øyets funksjon) forklares uten et mål, fordi funksjonen ga overlevelsesfordel. Mennesket er ikke unntatt.
 hvordan utfordrer relativitetsteorien det MN                    : MN bygger på Newtons absolutte rom og tid. Relativitetsteorien sier at rom og tid avhenger av observatørens bevegelse og krummes av masse, så naturen er ikke en fast, uavhengig maskin slik MN forestilte seg.
 hvordan utfordrer kvantemekanikken det mekanistiske natursynet  : MN forutsetter determinisme (full forutsigbarhet fra tidligere tilstand). Kvantemekanikken beskriver partikler med sannsynligheter, og utfall kan ikke forutsies sikkert. Måling påvirker også systemet som måles.
-har natursyn noe med etikk å gjøre                              : Ja, natursynet påvirker hvilken verdi vi gir naturen. TN: naturen har egne formål som vi bør respektere. MN: naturen er stoff uten egenverdi, som kan brukes som ressurs.
+har natursyn noe med etikk å gjøre                              : Ja, natursynet påvirker hvilken verdi vi gir naturen. Det teleologiske natursynet: naturen har egne formål som vi bør respektere. MN: naturen er stoff uten egenverdi, som kan brukes som ressurs.
 hvordan henger det MN sammen med enhetsvitenskap                : MN forklarer alt med de samme mekaniske lovene, så alle fag kan i prinsippet reduseres til fysikk. Det er det samme idealet som i enhetsvitenskap.
 
 [3.3] KROPP/SINN-PROBLEMET
