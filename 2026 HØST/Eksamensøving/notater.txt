@@ -131,6 +131,7 @@ kom med et eksempel på et riktig, men irrelevant argument       : Å bruke argu
 kom med et eksempel på et relevant, men uriktig argument        : Å bruke argumentet "All bruk av skytevåpen er uforsvarlig ovenfor menneskeliv. Derfor bør vi bannlyse dem" er relevant i en debatt om våpenlover, men stemmer ikke nødvendigvis ettersom at jakt er et forsvarlig bruksområde for skytevåpen.
 hvordan vurderes relevans for ulike typer argumenter            : Relevans vurderes ut fra argumentets type og hvordan det gir støtte til standpunktet. Et argument er relevant dersom det faktisk taler for eller imot standpunktet.
 
+
 [2] VITENSKAPSFILOSOFI  
 [2.1] EPISTEMOLOGI OG METODE    
 hva er epistemologi                                             : Epistemologi er læren om kunnskap, og handler om hva kunnskap er, og hvordan vi kan oppnå den.
@@ -188,485 +189,483 @@ hva er en ad hoc-hypotese                                       : En ad hoc-hypo
 hva er utfordringer for demarkasjonskriteriet                   : Hovedutfordringen med demarkasjonskriteriet er at det har vist seg vanskelig å finne én enkel regel som skiller all vitenskap fra all ikke-vitenskap uten å feilklassifisere enkelte teorier eller fagområder. Poppers falsifiserbarhetskriterium kan for eksempel være for strengt og utelukke enkelte etablerte vitenskapelige teorier. I tillegg kan det være vanskelig å avgjøre om en motstridende observasjon skyldes hovedteorien, hjelpehypoteser eller målemetoder. Ulike vitenskapsområder bruker dessuten ulike metoder, noe som gjør det vanskelig å finne ett universelt demarkasjonskriterium.
 
 [2.5] QUINE-DUHEM-TESEN
-hva er Quine-Duhem-tesen                                        : 
-hvorfor testes hypoteser aldri i isolasjon                      : 
-hva er en tilleggshypotese (hjelpehypotese)                     : 
-kom med et eksempel på Quine-Duhem-problemet                    : 
-hvilken utfordring er Quine-Duhem for falsifikasjonismen        : 
-hva er underdeterminering av teorier                            : 
-hvordan kan man håndtere Quine-Duhem-problemet                  : 
-hva er neo-popperianernes svar (Mayo)                           : 
+hva er Quine-Duhem-tesen                                        : Quine-Duhem-tesen sier at en hypotese aldri testes isolert, fordi en prediksjon alltid utledes fra hypotesen sammen med hjelpehypoteser (tilleggsantakelser, f.eks. at utstyret fungerer). Stemmer ikke prediksjonen med observasjonen, vet vi bare at minst én av dem er feil, ikke hvilken.
+hvorfor testes hypoteser aldri i isolasjon                      : Fordi en prediksjon (en konkret forventning til hva vi vil observere) krever hjelpehypoteser i tillegg til hovedhypotesen, f.eks. om måleutstyr, utførelse av forsøket og bakgrunnsforhold. Testen rammer derfor hele pakken av hypoteser, ikke bare hovedhypotesen.
+hva er en tilleggshypotese (hjelpehypotese)                     : En hjelpehypotese er en tilleggsantakelse som sammen med hovedhypotesen gjør det mulig å utlede en prediksjon, for eksempel om at forsøksutstyret fungerer som det skal.
+kom med et eksempel på Quine-Duhem-problemet                    : CERN-nøytrinoene: Hypotese: ingenting går raskere enn lyset (relativitetsteorien). Prediksjon: nøytrinoer måles ikke raskere enn lyset. Observasjon: nøytrinoene ble målt raskere enn lyset. Feilen lå i en hjelpehypotese (at måleutstyret fungerte riktig, en løs kabel ga feil tidsmåling), ikke i hovedhypotesen.
+hvilken utfordring er Quine-Duhem for falsifikasjonismen        : Falsifikasjonisme (teorier er vitenskapelige bare hvis de kan motbevises) forutsetter at en motstridende observasjon peker på hypotesen. Siden observasjonen like gjerne kan peke på en hjelpehypotese, kan en enkelt observasjon aldri entydig falsifisere hypotesen.
+hva er underdeterminering av teorier                            : Underdeterminering betyr at evidensen alene ikke avgjør hvilken teori som er riktig: flere teorier, eller samme teori med ulike hjelpehypoteser, kan være forenlige med de samme dataene.
+hvordan kan man håndtere Quine-Duhem-problemet                  : [1] Teste hjelpehypotesene hver for seg, [2] gjenta forsøket med ulikt utstyr og ulike forskere (replikasjon), [3] utlede og teste mange ulike prediksjoner fra samme hypotese, [4] vurdere hvilken forklaring som er best (abduksjon, Ockham).
+hva er neo-popperianernes svar (Mayo)                           : Neo-popperianere viderefører Poppers tanke om testing, men erkjenner Quine-Duhem. Mayo: en test er streng ("severe") hvis det er lite sannsynlig at hypotesen består den dersom den er feil. Ved å teste hjelpehypotesene og kontrollere feilkilder systematisk kan vi likevel avgjøre hva som feilet.
 
 [2.6] BEKREFTELSE OG OVERRASKELSE
-hva menes med vitenskapelig bekreftelse                         : 
-hva er sammenhengen mellom bekreftelse og overraskelse          : 
-kom med en observasjon som bekrefter mye og en lite             : 
-hva er base rate                                                : 
-hva er base rate-problematikken                                 : 
-kom med et eksempel på base rate-problemet                      : 
-hvorfor spiller tilliten man allerede har til en hypotese inn   : 
-hva er bakgrunnskunnskap                                        : 
-hvorfor kan det være lurt å lytte til eksperter                 : 
-hva er Bayes' teorem og hva brukes det til                      : 
-hvilken rolle spiller aktørene i bekreftelse                    : 
-hva er Ockhams barberkniv                                       : 
+hva menes med vitenskapelig bekreftelse                         : Bekreftelse er at en observasjon gir støtte til en hypotese, altså gjør den mer rimelig, uten å bevise den.
+hva er sammenhengen mellom bekreftelse og overraskelse          : Jo mer overraskende observasjonen er dersom hypotesen er feil (altså jo mindre sannsynlig uten hypotesen), desto sterkere bekrefter den hypotesen. Dette er samme logikk som i steg 4 i HD-metoden.
+kom med en observasjon som bekrefter mye og en lite             : Hypotese: medisin X kurerer sykdom Y. Bekrefter mye: pasienter med en sykdom som normalt ikke går over, blir friske etter medisinen (overraskende uten medisinen). Bekrefter lite: pasienter med forkjølelse blir friske i løpet av to uker (forventet uansett).
+hva er base rate                                                : Base rate er hvor vanlig noe er i populasjonen (utgangssannsynligheten) før vi har sett ny evidens.
+hva er base rate-problematikken                                 : Vi har en tendens til å ignorere base rate og bare se på hvor godt evidensen passer med hypotesen. Da overvurderer vi hypoteser om sjeldne forhold.
+kom med et eksempel på base rate-problemet                      : En sykdom rammer 1 av 1000, og testen er 99 % treffsikker. Av 1000 personer er 1 syk (positiv test) og ca. 10 friske får falsk positiv test. Gitt positiv test er sannsynligheten for å være syk dermed ca. 1 av 11, altså ca. 9 %, ikke 99 %.
+hvorfor spiller tilliten man allerede har til en hypotese inn   : Hvor mye en observasjon bør øke troen vår avhenger av hvor sannsynlig hypotesen var fra før (base rate/forhåndssannsynlighet). Påstander som er svært usannsynlige fra før krever derfor sterkere evidens.
+hva er bakgrunnskunnskap                                        : Bakgrunnskunnskap er det vi allerede vet fra etablert kunnskap og teori. Den avgjør hvor sannsynlig hypotesen og observasjonen er på forhånd.
+hvorfor kan det være lurt å lytte til eksperter                 : Eksperter har mer og bedre bakgrunnskunnskap, og kjenner base rates og typiske feilkilder innen feltet. Siden vi selv ikke kan sjekke alt, er det oftest mer sannsynlig at de har rett enn oss (men de kan også ta feil eller ha bias).
+hva er Bayes' teorem og hva brukes det til                      : Bayes' teorem er en formel for å oppdatere sannsynligheten for en hypotese H etter at vi har fått evidens E: P(H|E) = P(E|H) · P(H) / P(E). Den kombinerer forhåndssannsynligheten P(H) (base rate), hvor sannsynlig E er hvis H stemmer, og hvor sannsynlig E er totalt (overraskelsen). Brukes til å regne ut hvor mye evidens bør endre troen vår.
+hvilken rolle spiller aktørene i bekreftelse                    : Hvor mye en observasjon bekrefter avhenger av bakgrunnskunnskapen og forhåndstroen til den som vurderer. Ulike aktører kan derfor vurdere samme evidens ulikt, og det er en grunn til at vitenskapen trenger et fellesskap (fagfellevurdering, replikasjon) og ikke bare enkeltforskere.
+hva er Ockhams barberkniv                                       : Ockhams barberkniv: blant forklaringer som forklarer evidensen like godt, bør vi foretrekke den enkleste, altså den med færrest antakelser. Hver ekstra antakelse gjør forklaringen mindre sannsynlig.
 
-[2.7] BEKREFTELSESTENDENS   
-hva er bekreftelsestendens (confirmation bias)                  : 
-hva er forskjellen på bias og bekreftelsestendens               : 
-kom med et eksempel på bekreftelsestendens                      : 
-hvorfor er bekreftelsestendens et problem for vitenskapen       : 
-hvordan motvirkes bekreftelsestendens i vitenskapen             : 
-hva er likt mellom bekreftelsestendens og motivert resonnering  : 
+[2.7] BEKREFTELSESTENDENS
+hva er bekreftelsestendens (confirmation bias)                  : Bekreftelsestendens er tendensen til å lete etter, tolke og huske informasjon på en måte som støtter det vi allerede tror.
+hva er forskjellen på bias og bekreftelsestendens               : Bias er det overordnede begrepet for systematisk skjevhet i tenkningen. Bekreftelsestendens er én bestemt type bias, der skjevheten går ut på å bekrefte det vi allerede tror.
+kom med et eksempel på bekreftelsestendens                      : En forsker som tror at medisin X virker, teller pasientene som ble bedre som bevis, mens de som ikke ble bedre forklares bort som "feil dose".
+hvorfor er bekreftelsestendens et problem for vitenskapen       : Vitenskapelige tester skal kunne vise at hypotesen er feil. Hvis forskeren bare legger merke til bekreftende data, mister testen sin funksjon, og feil blir stående som kunnskap.
+hvordan motvirkes bekreftelsestendens i vitenskapen             : [1] Formulere hypotese og prediksjon før forsøket (steg 1 i HD), [2] blinding (forsøkspersoner/forskere vet ikke hvem som får hva), [3] fagfellevurdering, [4] replikasjon, [5] transparens (åpen dokumentasjon), [6] organisert skeptisisme (KUDOS).
+hva er likt mellom bekreftelsestendens og motivert resonnering  : Begge innebærer at noe vi på forhånd ønsker eller tror, ubevisst styrer hvordan vi behandler informasjon. Forskjellen: bekreftelsestendens går på å støtte det vi allerede tror, motivert resonnering går på ønsket om at en bestemt konklusjon skal være riktig.
 
 [2.8] VERDIER I VITENSKAPEN
-hva menes med at vitenskapen er verdiladet                      : 
-på hvilke måter kan verdier påvirke vitenskapelig arbeid        : 
-hvordan påvirker verdier valg av tema og finansiering           : 
-hvordan påvirker verdier valg av metode og evidenskrav          : 
-hvordan påvirker verdier tolkning og sortering av data          : 
-hva er p-hacking                                                : 
-hvordan kan kategorier som "art" være verdiladet                : 
-hvilke typer verdipåvirkning utfordrer objektiviteten mest      : 
-hvordan styrer interesser forskning, bruk eks. fra KUDOS-caset  : 
-hva er politisk kontroll av vitenskap                           : 
-hvordan forholder vitenskap seg til demokratisk debatt          : 
+hva menes med at vitenskapen er verdiladet                      : En verdi er en oppfatning om hva som er viktig eller ønskelig. At vitenskapen er verdiladet betyr at slike verdier påvirker vitenskapelig arbeid, ikke bare fakta og logikk.
+på hvilke måter kan verdier påvirke vitenskapelig arbeid        : [1] Valg av tema og finansiering, [2] valg av metode og evidenskrav, [3] tolkning og sortering av data, [4] kategorier og begreper, [5] hvordan resultatene brukes.
+hvordan påvirker verdier valg av tema og finansiering           : Forskning koster penger, og den som finansierer, bestemmer i praksis hva som undersøkes. Eksempel: legemiddelforskning prioriterer sykdommer med stort betalingsmarked fremfor sykdommer som rammer fattige land.
+hvordan påvirker verdier valg av metode og evidenskrav          : Det finnes to typer feil: å tro at noe stemmer når det ikke gjør det (falsk positiv), og å avvise noe som stemmer (falsk negativ). Verdier avgjør hvilken feil vi helst vil unngå, og dermed hvor mye evidens som kreves. Eksempel: strengere krav til evidens for å godkjenne et legemiddel enn for å anbefale en ny læringsmetode.
+hvordan påvirker verdier tolkning og sortering av data          : Forskeren må velge hva som regnes som relevante data og hva som regnes som støy eller avvik (outliers). Verdier eller interesser kan påvirke slike valg slik at dataene passer ønsket resultat.
+hva er p-hacking                                                : P-verdien er sannsynligheten for å få dataene vi har (eller mer ekstreme) dersom H0 er sann. P-hacking er å manipulere analysen (teste mange hypoteser, utelate data, endre metode) til p-verdien havner under grensen for signifikans (typisk 0,05). Fordi tilfeldigheter dukker opp ved mange tester, gir det falske funn.
+hvordan kan kategorier som "art" være verdiladet                : En kategori er en måte å dele virkeligheten inn på. "Art" har flere mulige definisjoner (f.eks. biologisk: kan få fruktbart avkom sammen, eller genetisk likhet), og de gir ulike grenser. Hvilken vi velger, avhenger av formål og verdier, f.eks. hva som skal vernes som truet art.
+hvilke typer verdipåvirkning utfordrer objektiviteten mest      : Objektivitet er å vurdere uavhengig av personlige ønsker og interesser. Mest problematisk er verdier som skjult styrer tolkning og sortering av data og dermed konklusjonen (spesielt økonomiske interesser), mens verdier som styrer valg av tema er mindre problematiske så lenge metoder og data er åpne og etterprøvbare.
+hvordan styrer interesser forskning, bruk eks. fra KUDOS-caset  : Dersom en som finansierer forskning har økonomisk interesse i resultatet (f.eks. et selskap som tester eget produkt), kan interessen påvirke hva som undersøkes, hvordan, og om ugunstige resultater publiseres eller holdes tilbake. Da brytes uegennyttighet og kommunalisme i KUDOS.
+hva er politisk kontroll av vitenskap                           : At myndighetene bestemmer hva det er lov å forske på eller hvilke resultater som godtas, ofte for å støtte en ideologi (f.eks. Lysenko i Sovjetunionen). Det truer vitenskapens uavhengighet og søken etter sannhet.
+hvordan forholder vitenskap seg til demokratisk debatt          : Vitenskapen gir kunnskap om fakta (deskriptive påstander) som debatten kan bygge på, men verdivalgene (normative påstander om hva vi bør gjøre) avgjøres demokratisk, siden vitenskap alene ikke kan slutte fra er til bør. Samtidig må vitenskapen være uavhengig av flertallets ønsker for å kunne søke sannhet.
 
 [2.9] KUDOS-NORMENE
-hva er epistemologiske normer                                   : 
-hva er sosiale normer i vitenskapen                             : 
-hva er Robert Mertons KUDOS-normer                              : 
-hva står bokstavene i KUDOS for                                 : 
-hva sier kommunalismen                                          : 
-hva sier universalismen                                         : 
-hva sier uegennyttighet                                         : 
-hva sier organisert skeptisisme                                 : 
-hva er funksjonen til KUDOS-normene                             : 
-bruk KUDOS-normene på gruppen der selskapet godtok resultatene  : 
-hvordan komplementerer KUDOS de epistemologiske normene         : 
+hva er epistemologiske normer                                   : Epistemologiske normer er regler for hvordan vi bør danne, vurdere og endre oppfatninger for å oppnå kunnskap. De innebærer blant annet krav om evidens, logisk konsistens, etterprøvbarhet og objektivitet.
+hva er sosiale normer i vitenskapen                             : Sosiale normer er regler for hvordan forskere bør opptre overfor hverandre og samfunnet, slik at forskningsfellesskapet fungerer og produserer pålitelig kunnskap.
+hva er Robert Mertons KUDOS-normer                              : Sosiologen Robert Merton formulerte fire sosiale normer som beskriver idealet for det vitenskapelige fellesskapet: kommunalisme, universalisme, uegennyttighet og organisert skeptisisme.
+hva står bokstavene i KUDOS for                                 : K: kommunalisme, U: universalisme, D: uegennyttighet (disinterestedness), OS: organisert skeptisisme.
+hva sier kommunalismen                                          : Vitenskapelig kunnskap tilhører fellesskapet. Resultater og metoder skal deles åpent og ikke eies privat.
+hva sier universalismen                                         : Påstander skal vurderes ut fra evidens og logikk, uavhengig av hvem som fremmer dem (kjønn, nasjonalitet, status).
+hva sier uegennyttighet                                         : Forskere skal søke kunnskap, ikke personlig vinning. Resultater skal ikke tilpasses egne eller andres interesser.
+hva sier organisert skeptisisme                                 : Alle påstander skal underlegges kritisk granskning av fagfellesskapet før de godtas.
+hva er funksjonen til KUDOS-normene                             : Å sikre pålitelig og objektiv kunnskap ved at fellesskapet kontrollerer feil og motvirker bias og interesser hos enkeltforskere.
+bruk KUDOS-normene på gruppen der selskapet godtok resultatene  : (Uten selve caseteksten, så dette er hvordan normene brukes.) Hvis selskapet godtok resultatene uavhengig av om de var gunstige, og de ble delt åpent: uegennyttighet (resultatene tilpasses ikke selskapets interesser), kommunalisme (åpent delt) og organisert skeptisisme (kan granskes av andre) er ivaretatt. Hadde selskapet stoppet eller endret ugunstige resultater, ville de samme normene vært brutt.
+hvordan komplementerer KUDOS de epistemologiske normene         : Epistemologiske normer sier hvordan den enkelte bør danne og vurdere kunnskap (evidens, logikk, etterprøvbarhet). KUDOS sier hvordan fellesskapet bør organiseres slik at enkeltes feil og bias fanges opp. Sammen gir de god metode hos individet og sosial kontroll rundt det.
 
 [2.10] SITUERT KUNNSKAP OG STANDPUNKTEPISTEMOLOGI
-hva menes med at kunnskap er situert                            : 
-hva er standpunktepistemologi                                   : 
-hva er sterk objektivitet (Harding)                             : 
-hva er styrker og svakheter ved standpunktepistemologi          : 
-hvordan kan situert kunnskap problematisere KUDOS               : 
+hva menes med at kunnskap er situert                            : Kunnskap er situert når den er påvirket av posisjonen til den som skaper den (kjønn, kultur, klasse, erfaring). Ingen ser verden fra "ingensteds".
+hva er standpunktepistemologi                                   : Teori om at kunnskap avhenger av sosial posisjon, og at marginaliserte grupper kan ha en epistemisk fordel fordi de kjenner både sin egen situasjon og de dominerende gruppenes verden.
+hva er sterk objektivitet (Harding)                             : Harding: objektivitet styrkes ved å aktivt inkludere ulike perspektiver, særlig marginaliserte, og granske egne bakgrunnsantakelser. Det står mot "svak objektivitet", som later som den er et nøytralt blikk fra ingensteds.
+hva er styrker og svakheter ved standpunktepistemologi          : Styrker: avdekker blinde flekker og skjulte antakelser, fremmer mangfold i forskningen. Svakheter: kan gli mot relativisme, usikkert hvem som representerer en gruppe, og vanskelig å avgjøre hvilket standpunkt som er best.
+hvordan kan situert kunnskap problematisere KUDOS               : Universalismen sier at påstander skal vurderes uavhengig av hvem som fremmer dem. Situert kunnskap sier at hvem som vurderer påvirker hva som ses, så et homogent fellesskap kan dele blinde flekker. Organisert skeptisisme fungerer dermed best med mangfold av perspektiver.
 
 [2.11] KUHN: PARADIGME OG REVOLUSJON
-hva er et paradigme                                             : 
-hva er normalvitenskap                                          : 
-hva er mønstereksempler                                         : 
-hva er en vitenskapelig revolusjon                              : 
-hvordan skjer en vitenskapelig revolusjon                       : 
-hva er fremskrittsskepsis                                       : 
-hva er underdogmyten                                            : 
-hvorfor er vitenskapshistorien kompleks                         : 
-hvilke misforståelser finnes om Kuhn                            : 
-hvordan skiller Kuhn og Popper seg                              : 
+hva er et paradigme                                             : Et paradigme er et sett med delte grunnantakelser, teorier, metoder og mønstereksempler som et forskningsfelt arbeider innenfor.
+hva er normalvitenskap                                          : Perioden der forskere løser gåter innenfor et paradigme uten å stille spørsmål ved selve paradigmet.
+hva er mønstereksempler                                         : Konkrete, anerkjente problemløsninger som læres og brukes som modell for å løse nye problemer innenfor paradigmet (f.eks. Newtons løsning av pendelbevegelse).
+hva er en vitenskapelig revolusjon                              : Et skifte der et paradigme erstattes av et nytt (f.eks. fra Newtons mekanikk til relativitetsteorien).
+hvordan skjer en vitenskapelig revolusjon                       : [1] Normalvitenskap, [2] anomalier (observasjoner som ikke passer paradigmet) hoper seg opp, [3] krise, [4] et nytt paradigme dukker opp og konkurrerer, [5] fagfellesskapet skifter, ofte ikke bare på rasjonelle argumenter, men også ved generasjonsskifte.
+hva er fremskrittsskepsis                                       : Kuhn tviler på at vitenskapen beveger seg jevnt nærmere sannheten. Det er fremskritt innen normalvitenskapen, men skifte mellom paradigmer er ikke nødvendigvis et skritt nærmere sannheten.
+hva er underdogmyten                                            : Forestillingen om at den som utfordrer etablert vitenskap, har rett fordi etablissementet alltid motarbeider nye ideer (som Galileo). Feil, fordi de fleste som utfordrer etablerte teorier, tar feil. Å være underdog gir ingen evidens.
+hvorfor er vitenskapshistorien kompleks                         : Revolusjoner er sjelden klare og raske, flere faktorer (empiriske, sosiale, politiske) spiller inn, og paradigmer overlapper. Enkelthistorier lar seg derfor ikke generalisere.
+hvilke misforståelser finnes om Kuhn                            : [1] At han mener vitenskapen er irrasjonell eller helt relativistisk, [2] at revolusjoner alltid skjer raskt, [3] at alle som utfordrer et paradigme er revolusjonære (underdogmyten), [4] at han avviser fremskritt helt.
+hvordan skiller Kuhn og Popper seg                              : Popper beskriver hvordan vitenskap bør være: kontinuerlig kritikk og forsøk på falsifisering. Kuhn beskriver hvordan vitenskap er: mesteparten normalvitenskap uten kritikk av paradigmet, med revolusjoner innimellom.
 
 [2.12] TEORIAVHENGIGE OBSERVASJONER
-hva menes med at observasjoner er teoriavhengige                : 
-kom med et eksempel på teoriavhengig observasjon                : 
-hva er inkommensurabilitet                                      : 
-finnes det paradigmenøytrale måter å vurdere teorier på         : 
-hvordan henger teoriavhengighet og inkommensurabilitet sammen   : 
+hva menes med at observasjoner er teoriavhengige                : Hva vi ser og hvordan vi tolker det, påvirkes av teoriene og forventningene vi har. Det finnes ingen helt nøytral, ren observasjon.
+kom med et eksempel på teoriavhengig observasjon                : Et røntgenbilde: legen ser et brudd, mens en lekmann ser bare skygger. Eller en geosentrisk og en heliosentrisk astronom som ser solen stå opp: den ene ser solen bevege seg, den andre ser jorden rotere.
+hva er inkommensurabilitet                                      : To paradigmer er inkommensurable når de ikke har en felles målestokk: begrepene, metodene og kriteriene for god forklaring er ulike, så de kan ikke sammenlignes direkte.
+finnes det paradigmenøytrale måter å vurdere teorier på         : Ikke fullt ut. Likevel finnes felles kriterier som nøyaktighet, konsistens, enkelhet, rekkevidde og fruktbarhet. Forskere vektlegger dem ulikt, så de avgjør ikke entydig.
+hvordan henger teoriavhengighet og inkommensurabilitet sammen   : Hvis observasjoner er teoriavhengige, ser forskere i ulike paradigmer ulike data. Da finnes ingen nøytral evidens som kan avgjøre mellom paradigmene, og de blir inkommensurable.
 
 [2.13] REALISME, RELATIVISME, KONSTRUKTIVISME
-hva er vitenskapelig realisme                                   : 
-hva er vitenskapelig relativisme                                : 
-hva er konstruktivisme                                          : 
-hva er kart-og-terreng-metaforen                                : 
-hva menes med å finne ut eller å finne opp                      : 
-hva er innvendinger mot relativisme                             : 
+hva er vitenskapelig realisme                                   : Teorier beskriver en virkelighet som finnes uavhengig av oss, og vellykkede teorier er (tilnærmet) sanne.
+hva er vitenskapelig relativisme                                : Hva som er sant eller riktig, er relativt til paradigme, kultur eller ståsted. Det finnes ingen uavhengig målestokk.
+hva er konstruktivisme                                          : Vitenskapelige fakta og begreper er skapt gjennom sosiale prosesser og menneskers valg, ikke bare oppdaget.
+hva er kart-og-terreng-metaforen                                : Teorier er kart over virkeligheten (terrenget). Kartet er ikke terrenget og kan være mer eller mindre godt, og ulike kart passer ulike formål. Men terrenget setter grenser for hva som er et godt kart.
+hva menes med å finne ut eller å finne opp                      : Å finne ut er å oppdage noe som allerede finnes (realisme). Å finne opp er å skape noe nytt (konstruktivisme). Spørsmålet er f.eks. om atomer er oppdaget eller oppfunnet.
+hva er innvendinger mot relativisme                             : [1] Selvmotsigelse: påstanden "alt er relativt" er selv ment som absolutt sann, [2] kan ikke forklare hvorfor teknologi bygget på vitenskap virker, [3] gir ingen grunnlag for å si at en teori er bedre enn en annen, [4] virkeligheten setter grenser (terrenget).
 
 [2.14] ENHET OG PLURALISME
-hva er enhetsvitenskap                                          : 
-hva er reduksjonisme                                            : 
-hva menes med at X er reduserbar til Y                          : 
-hva er forskjellen på enhet i teori og enhet i metode           : 
-hva er argumenter for enhetsvitenskap                           : 
-hva er pluralisme                                               : 
-hva er argumenter for pluralisme                                : 
-finnes det noe som forener ulike vitenskaper                    : 
+hva er enhetsvitenskap                                          : Ideen om at alle vitenskapene kan forenes i ett system, med felles metode og/eller teori.
+hva er reduksjonisme                                            : Ideen om at fenomener på ett nivå kan forklares fullt ut av fenomener på et lavere nivå (biologi til kjemi, kjemi til fysikk).
+hva menes med at X er reduserbar til Y                          : Alt som kan sies om X, kan forklares fullt ut ved Y. X er ingenting utover Y.
+hva er forskjellen på enhet i teori og enhet i metode           : Enhet i teori: alle fenomener kan i prinsippet forklares av én teori (ofte fysikk). Enhet i metode: alle vitenskaper bruker samme grunnleggende metode (f.eks. HD-metoden), selv om teoriene er ulike.
+hva er argumenter for enhetsvitenskap                           : [1] Enkelhet (Ockham), [2] reduksjon har vært vellykket (biologi forklart med kjemi), [3] verden er én, så forklaringene bør henge sammen, [4] felles metode gir troverdighet.
+hva er pluralisme                                               : Ulike vitenskaper har ulike metoder og teorier som ikke kan reduseres til hverandre, og ingen av dem er den eneste riktige.
+hva er argumenter for pluralisme                                : [1] Komplekse fenomener (bevissthet, samfunn) lar seg ikke redusere i praksis, [2] emergens: helheten har egenskaper som ikke finnes i delene, [3] ulike fag stiller ulike spørsmål og trenger ulike metoder, [4] ulike perspektiver gir mer fullstendig kunnskap.
+finnes det noe som forener ulike vitenskaper                    : Felles epistemologiske normer (evidens, logikk, etterprøvbarhet), en kritisk holdning, åpenhet og KUDOS-normene.
 
 
 [3] NATUR, MENNESKE, TEKNOLOGI
 
 [3.1] TELEOLOGISK NATURSYN
-hva er et natursyn                                              : 
-hva menes med antropocen                                        : 
-hva er forskjellen på naturlige og kunstige ting                : 
-hva er en organisme                                             : 
-hva er teleologi                                                : 
-hva er det teleologiske natursynet (TN)                         : 
-hva er formålsårsak hos Aristoteles                             : 
-hva er en årsaksforklaring                                      : 
-hvordan forstår det teleologiske natursynet levende ting        : 
-hvordan forstår det TN menneskets plass i naturen               : 
-kom med et eksempel på en teleologisk forklaring                : 
+hva er et natursyn                                              : En oppfatning om hva naturen er, hvordan den fungerer og hvilken plass mennesket har i den.
+hva menes med antropocen                                        : Den foreslåtte geologiske epoken der menneskers påvirkning er den dominerende kraften på jordsystemet (klima, arter, geologi).
+hva er forskjellen på naturlige og kunstige ting                : Naturlige ting har opphavet til endring og vekst i seg selv (et tre vokser av seg selv). Kunstige ting er laget av mennesker og får form og formål utenfra (en stol).
+hva er en organisme                                             : Et levende vesen der delene fungerer sammen for å opprettholde helheten (vekst, stoffskifte, formering).
+hva er teleologi                                                : Teleologi (fra telos, mål) er forklaring ved formål: noe skjer for å nå et mål.
+hva er det teleologiske natursynet (TN)                         : TN er synet at naturen er formålsrettet: ting og vesener har iboende mål de strever mot, og naturen er ordnet som en helhet.
+hva er formålsårsak hos Aristoteles                             : Aristoteles skilte mellom fire typer årsaker (materie, form, virkende årsak og formål). Formålsårsaken er hva tingen er til for, målet den utvikler seg mot (eikenøtta blir et eiketre).
+hva er en årsaksforklaring                                      : En forklaring på hvorfor noe skjer ved å vise til hva som forårsaker det. I TN regnes formål som en årsak, i MN bare mekaniske (virkende) årsaker.
+hvordan forstår det teleologiske natursynet levende ting        : Levende ting har indre formål (vokse, formere seg, leve godt som sin art), og organismer forstås ut fra hva de er til for og hvilken funksjon delene har.
+hvordan forstår det TN menneskets plass i naturen               : Mennesket er en del av naturen med et eget formål (å bruke fornuften), ofte øverst i en rangordnet naturorden der alt har sin plass.
+kom med et eksempel på en teleologisk forklaring                : "Hjertet banker for å pumpe blod rundt i kroppen." Eller: "Regnet faller for at plantene skal vokse."
 
 [3.2] MEKANISTISK NATURSYN
-hva er en mekanisme                                             : 
-hva er det mekanistiske natursynet (MN)                         : 
-hva er forskjellen på primære og sekundære egenskaper           : 
-hva er naturlover                                               : 
-hva er atomisme (fysisk)                                        : 
-hvordan bidro Newton til at det TN ble forlatt                  : 
-bør alt forklares mekanistisk                                   : 
-hva sier evolusjonsteorien om liv og forholdet mellom arter     : 
-hvordan utfordrer relativitetsteorien det MN                    : 
-hvordan utfordrer kvantemekanikken det mekanistiske natursynet  : 
-har natursyn noe med etikk å gjøre                              : 
-hvordan henger det MN sammen med enhetsvitenskap                : 
-
+hva er en mekanisme                                             : En mekanisme er et system av deler der delenes bevegelse og påvirkning av hverandre forklarer hvordan helheten oppfører seg, som i en klokke.
+hva er det mekanistiske natursynet (MN)                         : MN er synet at naturen er et mekanisk system av materie i bevegelse, styrt av naturlover og uten iboende formål. Alt forklares ved årsak og virkning.
+hva er forskjellen på primære og sekundære egenskaper           : Primære egenskaper tilhører tingen selv og kan måles (form, størrelse, bevegelse, masse). Sekundære egenskaper oppstår i oss i møte med tingen (farge, lukt, smak).
+hva er naturlover                                               : Allmenngyldige, regelmessige sammenhenger som beskriver hvordan stoff oppfører seg (f.eks. Newtons lover), uavhengig av formål.
+hva er atomisme (fysisk)                                        : Alt består av minste, udelelige partikler (atomer) i tomt rom, og egenskaper forklares ved atomenes bevegelse og kombinasjon.
+hvordan bidro Newton til at det TN ble forlatt                  : Newton viste at bevegelse på jorden og i himmelen følger de samme matematiske lovene (gravitasjon og bevegelseslover). Da trengtes ikke formålsårsaker for å forklare naturen.
+bør alt forklares mekanistisk                                   : Mekanistiske forklaringer har vært svært vellykkede i fysikk, men det er ikke gitt at de gjelder alt (bevissthet, mening, liv). Enhetsvitenskap sier ja, pluralisme sier nei. Metoden kan være nyttig uten å være hele sannheten.
+hva sier evolusjonsteorien om liv og forholdet mellom arter     : Evolusjon: arter endrer seg gjennom variasjon og naturlig utvalg (de som er best tilpasset, overlever og formerer seg). Alle arter er i slekt gjennom felles forfedre, og tilsynelatende formål (øyets funksjon) forklares uten et mål, fordi funksjonen ga overlevelsesfordel. Mennesket er ikke unntatt.
+hvordan utfordrer relativitetsteorien det MN                    : MN bygger på Newtons absolutte rom og tid. Relativitetsteorien sier at rom og tid avhenger av observatørens bevegelse og krummes av masse, så naturen er ikke en fast, uavhengig maskin slik MN forestilte seg.
+hvordan utfordrer kvantemekanikken det mekanistiske natursynet  : MN forutsetter determinisme (full forutsigbarhet fra tidligere tilstand). Kvantemekanikken beskriver partikler med sannsynligheter, og utfall kan ikke forutsies sikkert. Måling påvirker også systemet som måles.
+har natursyn noe med etikk å gjøre                              : Ja, natursynet påvirker hvilken verdi vi gir naturen. TN: naturen har egne formål som vi bør respektere. MN: naturen er stoff uten egenverdi, som kan brukes som ressurs.
+hvordan henger det MN sammen med enhetsvitenskap                : MN forklarer alt med de samme mekaniske lovene, så alle fag kan i prinsippet reduseres til fysikk. Det er det samme idealet som i enhetsvitenskap.
 
 [3.3] KROPP/SINN-PROBLEMET
-hva er sinnsfilosofi                                            : 
-hva er kropp/sinn-problemet                                     : 
-hvilke hovedposisjoner finnes                                   : 
-hva er førstepersonsperspektivet                                : 
-hva er forklaringsgapet                                         : 
-hva er det vanskelige bevissthetsproblemet                      : 
-hvorfor er kropp/sinn-problemet vanskelig                       : 
-hva menes med fri vilje                                         : 
-hva er determinisme                                             : 
-hva er kompatibilisme                                           : 
-hva er inkompatibilisme                                         : 
-hva er libertarianisme (om fri vilje)                           : 
-hva er hard determinisme                                        : 
-hvilke konsekvenser har hard determinisme for moralsk ansvar    : 
-hva er Hobbes' syn på fri vilje                                 : 
+hva er sinnsfilosofi                                            : Filosofi om sinnets natur: hva tanker, følelser og bevissthet er, og hvordan de forholder seg til kroppen.
+hva er kropp/sinn-problemet                                     : Spørsmålet om hvordan mentale tilstander (tanker, opplevelser) forholder seg til fysiske tilstander i hjerne og kropp.
+hvilke hovedposisjoner finnes                                   : [1] Dualisme (sinn og kropp er to ulike slags ting), [2] fysikalisme (alt er fysisk, også sinn), [3] funksjonalisme (sinn er hva et system gjør), [4] kroppsliggjøring (sinn er knyttet til kroppen i verden).
+hva er førstepersonsperspektivet                                : Det subjektive perspektivet: slik det er å oppleve noe selv. Bare den som opplever har direkte tilgang. Det står mot tredjepersonsperspektivet, observasjon utenfra (f.eks. hjerneskanning).
+hva er forklaringsgapet                                         : Gapet mellom fysiske forklaringer av hjernen (tredjeperson) og subjektiv opplevelse (førsteperson). Vi kan forklare hjerneprosesser uten å forklare hvorfor og hvordan de gir opplevelse.
+hva er det vanskelige bevissthetsproblemet                      : Chalmers: spørsmålet om hvorfor fysiske prosesser i det hele tatt er ledsaget av subjektiv opplevelse (hvordan det kjennes ut), i motsetning til de "lette" problemene om funksjoner som oppmerksomhet og hukommelse.
+hvorfor er kropp/sinn-problemet vanskelig                       : Subjektive opplevelser er bare direkte tilgjengelige for den som har dem og kan ikke måles utenfra, og fysiske beskrivelser ser ikke ut til å fange dem. Samtidig ser sinn og kropp ut til å påvirke hverandre.
+hva menes med fri vilje                                         : Evnen til å handle slik at det er opp til oss selv, at vi kunne ha gjort noe annet, og at vi er opphavet til handlingene våre.
+hva er determinisme                                             : At alt som skjer, også handlingene våre, er fastlagt av tidligere tilstander og naturlovene.
+hva er kompatibilisme                                           : Fri vilje og determinisme kan begge være sanne. Fri vilje er å handle etter egne ønsker uten ytre tvang.
+hva er inkompatibilisme                                         : Fri vilje og determinisme kan ikke begge være sanne. Hvis alt er bestemt på forhånd, er vi ikke frie.
+hva er libertarianisme (om fri vilje)                           : En inkompatibilistisk posisjon: determinismen er falsk, og vi har fri vilje (valgene våre er ikke fullt ut bestemt av tidligere hendelser).
+hva er hard determinisme                                        : En inkompatibilistisk posisjon: determinismen er sann, og derfor har vi ikke fri vilje.
+hvilke konsekvenser har hard determinisme for moralsk ansvar    : Hvis vi ikke kunne handlet annerledes, kan ingen med rette klandres eller berømmes. Straff mister begrunnelsen som gjengjeldelse, men kan beholdes som forebygging og avskrekking.
+hva er Hobbes' syn på fri vilje                                 : Hobbes er kompatibilist: frihet er fravær av ytre hindringer. En person er fri når han kan gjøre det han vil, selv om viljen selv er forårsaket av tidligere forhold.
 
 [3.4] SUBSTANSDUALISME
-hva er dualisme                                                 : 
-hva er substansdualisme                                         : 
-hva er et argument for substansdualisme                         : 
-hva er kropp/sinn-samspillet som problem for substansdualismen  : 
-hva er Elisabeths innvending mot substansdualismen              : 
-hvor problematisk er innvendingen                               : 
+hva er dualisme                                                 : Synet at virkeligheten har to grunnleggende slags ting: fysisk og mentalt.
+hva er substansdualisme                                         : En substans er noe som eksisterer i seg selv. Substansdualisme (Descartes) sier at sinn og kropp er to ulike substanser: kroppen er utstrakt materie, sinnet er tenkende og ikke-fysisk.
+hva er et argument for substansdualisme                         : Descartes: jeg kan tvile på at kroppen min finnes, men ikke på at jeg tenker. Altså er jeg (sinnet) noe annet enn kroppen. I tillegg: kroppen kan deles, sinnet er udelelig.
+hva er kropp/sinn-samspillet som problem for substansdualismen  : Hvis sinnet er ikke-fysisk og kroppen fysisk, hvordan kan de påvirke hverandre (viljen gir bevegelse, skade gir smerte)?
+hva er Elisabeths innvending mot substansdualismen              : Prinsesse Elisabeth av Böhmen: fysisk påvirkning krever kontakt og bevegelse i rommet, men et ikke-utstrakt sinn har ingen plass eller kontaktflate. Hvordan kan det da dytte på kroppen?
+hvor problematisk er innvendingen                               : Alvorlig, fordi dualisten ikke kan forklare samspillet, og ideen om fysisk lukkethet (fysiske hendelser har fysiske årsaker) støtter innvendingen. Men det er ingen logisk umulighet, bare en manglende forklaring.
 
 [3.5] FYSIKALISME OG IDENTITETSTEORI
-hva er fysikalisme                                              : 
-hva er reduktiv fysikalisme                                     : 
-hva er identitetsteori                                          : 
-hva er argumenter for fysikalisme                               : 
-hvilke empiriske argumenter gir nevrovitenskap og BCI           : 
-hva er nevroplastisitet                                         : 
-hvorfor er nevroplastisitet en innvending mot identitetsteori   : 
-hva er Jacksons kunnskapsargument                               : 
+hva er fysikalisme                                              : Alt som finnes, er fysisk, også sinnet.
+hva er reduktiv fysikalisme                                     : Mentale tilstander kan reduseres til fysiske tilstander og forklares fullt ut av dem. De er ingenting utover det fysiske.
+hva er identitetsteori                                          : Hver mental tilstand er identisk med en bestemt hjernetilstand (smerte er C-fibre som fyrer), på samme måte som vann er H2O. Samme ting, to beskrivelser.
+hva er argumenter for fysikalisme                               : [1] Enkelhet (Ockham), [2] fysiske hendelser har fysiske årsaker, så sinnet må være fysisk for å kunne påvirke kroppen, [3] vitenskapens suksess, [4] nevrovitenskapelig evidens.
+hvilke empiriske argumenter gir nevrovitenskap og BCI           : Hjerneskade endrer personlighet og evner, og hjerneskanning viser aktivitet som svarer til tanker og følelser. Stimulering av hjerneområder gir opplevelser. BCI (brain-computer interface) lar hjerneaktivitet styre maskiner, så mentale hensikter viser seg som målbare fysiske signaler.
+hva er nevroplastisitet                                         : Hjernens evne til å omorganisere seg: områder kan overta funksjoner etter skade eller læring.
+hvorfor er nevroplastisitet en innvending mot identitetsteori   : Identitetsteorien sier at en mental tilstand er identisk med en bestemt hjernetilstand. Hvis samme mentale funksjon kan overtas av andre hjerneområder, kan ikke den mentale tilstanden være identisk med én bestemt fysisk tilstand.
+hva er Jacksons kunnskapsargument                               : Mary er nevrovitenskapsmann som kan alt fysisk om fargesyn, men har levd i et svart-hvitt rom. Når hun først ser rødt, lærer hun noe nytt (hvordan rødt ser ut). Altså finnes fakta som ikke er fysiske, og fysikalismen er ufullstendig.
 
 [3.6] FUNKSJONALISME OG UTVIDET SINN
-hva er funksjonalisme                                           : 
-hva er en funksjonell profil                                    : 
-hva er multippel realisering                                    : 
-hva er utvidet sinn (extended mind)                             : 
-hva er funksjonalismens tanke om kunstige sinn                  : 
-hva er maskinfunksjonalisme                                     : 
-er tanken om utvidet sinn plausibel                             : 
+hva er funksjonalisme                                           : Mentale tilstander defineres ved funksjonen de har (sammenhengen mellom input, andre tilstander og atferd), ikke ved hva de er laget av.
+hva er en funksjonell profil                                    : Mønsteret av årsaker og virkninger som kjennetegner en tilstand: hva som utløser den, hvordan den samvirker med andre tilstander, og hvilken atferd den gir. Smerte: skade, ubehag, å trekke seg unna.
+hva er multippel realisering                                    : Samme mentale funksjon kan realiseres i ulike fysiske materialer: hjerne, silisium eller en blekksprut.
+hva er utvidet sinn (extended mind)                             : Clark og Chalmers: sinnet kan strekke seg utenfor hjernen til verktøy som utfører samme funksjon som hukommelsen (en notatbok eller mobil som brukes pålitelig).
+hva er funksjonalismens tanke om kunstige sinn                  : Siden sinn bare er funksjon, kan et kunstig system med riktig funksjonell profil ha sinn, uavhengig av materialet.
+hva er maskinfunksjonalisme                                     : Sinnet er som et dataprogram (software) som kjører på hjernen (hardware). Mentale tilstander er beregningstilstander.
+er tanken om utvidet sinn plausibel                             : Delvis. For: notatboken gjør samme jobb som hukommelsen, og er alltid tilgjengelig og stolt på. Mot: grensen for sinnet blir uklar, notatboken kan mistes, og den har ingen bevisst opplevelse.
 
 [3.7] TURING-TEST OG SEARLE
-hva er Turing-testen                                            : 
-hva er imitasjonsspillet                                        : 
-hvordan bunner Turing-testen i funksjonalisme                   : 
-hva er det kinesiske rommet                                     : 
-hva er Searles innvending mot funksjonalismen                   : 
-hva er forskjellen på syntaks og semantikk i dette argumentet   : 
+hva er Turing-testen                                            : En test for maskinintelligens: en dommer kommuniserer skriftlig med både en maskin og et menneske. Hvis dommeren ikke kan skille dem, regnes maskinen som tenkende.
+hva er imitasjonsspillet                                        : Turings opprinnelige spill: en dommer skal avgjøre om en samtalepartner er mann eller kvinne mens én prøver å villede. Turing erstattet så en av dem med en maskin.
+hvordan bunner Turing-testen i funksjonalisme                   : Testen ser bare på atferd (input og output), ikke på hva systemet er laget av. Hvis funksjonen er lik, regnes sinnet som likt, og det er funksjonalismens kjerne.
+hva er det kinesiske rommet                                     : Searle: en person som ikke kan kinesisk sitter i et rom med en regelbok for å manipulere kinesiske tegn. Spørsmål kommer inn, personen følger reglene og gir svar som overbeviser utenforstående, uten å forstå kinesisk.
+hva er Searles innvending mot funksjonalismen                   : Å oppføre seg som om man forstår (bestå Turing-testen), er ikke nok til å faktisk forstå. Et program manipulerer bare symboler, så funksjon alene gir ikke sinn.
+hva er forskjellen på syntaks og semantikk i dette argumentet   : Syntaks er formelle regler for symbolenes form og oppsett. Semantikk er symbolenes mening. Datamaskiner har bare syntaks, mens forståelse krever semantikk, så et program alene kan ikke gi sinn.
 
 [3.8] KROPPSLIGGJØRING
-hva er kroppsliggjøring (embodiment)                            : 
-hva er enaktivisme                                              : 
-hva er fenomenologi                                             : 
-hva er kroppslig intensjonalitet                                : 
-hva er kropp/kropp-problemet                                    : 
-hva er feministiske tilnærminger til sinn og kropp              : 
-hvordan varierer subjektive erfaringer med kropp og kontekst    : 
-hvordan skiller kroppsliggjøring seg fra funksjonalisme         : 
-hvordan skiller kroppsliggjøring seg fra identitetsteori        : 
+hva er kroppsliggjøring (embodiment)                            : Tanken at sinn og erfaring er formet av og avhengig av kroppen og dens samspill med omgivelsene, ikke bare av hjernen.
+hva er enaktivisme                                              : Kognisjon oppstår gjennom kroppslig handling i verden. Vi skaper mening i samspill med omgivelsene, ikke bare ved å lage interne representasjoner av dem.
+hva er fenomenologi                                             : Studiet av opplevelse slik den fremtrer fra førsteperson. Merleau-Ponty: vi erfarer verden gjennom kroppen.
+hva er kroppslig intensjonalitet                                : Intensjonalitet er rettethet mot noe. Kroppslig intensjonalitet er at rettetheten mot verden ligger i kroppen (hånden strekker seg etter koppen uten bevisst tanke), ikke bare i bevisste tanker.
+hva er kropp/kropp-problemet                                    : Spørsmålet om hvordan kroppen som objekt (sett utenfra, biologisk) og kroppen som subjekt (opplevd innenfra) henger sammen.
+hva er feministiske tilnærminger til sinn og kropp              : De peker på at tradisjonell sinnsfilosofi har oversett kroppslige og kvinnelige erfaringer, og at skillet fornuft/kropp har blitt koblet til kjønn (fornuft som mannlig, kropp som kvinnelig). De vektlegger at erfaring er kroppslig og situert.
+hvordan varierer subjektive erfaringer med kropp og kontekst    : Erfaring avhenger av kroppen (kjønn, alder, funksjonsevne, sykdom) og konteksten (kultur, omgivelser), så å være en kropp er ikke likt for alle.
+hvordan skiller kroppsliggjøring seg fra funksjonalisme         : Funksjonalisme: kun funksjonen betyr noe, kroppen er irrelevant (multippel realisering). Kroppsliggjøring: kroppen og samspillet med verden er sentralt for sinnet.
+hvordan skiller kroppsliggjøring seg fra identitetsteori        : Identitetsteori: sinnet er identisk med hjernetilstander (inni hodet). Kroppsliggjøring: sinnet omfatter hele kroppen i handling og miljø, og kan ikke reduseres til hjernen.
 
 [3.9] TEKNOLOGISK DETERMINISME OG INSTRUMENTALISME
-hva er teknologi og hvorfor gir boka ingen enkel definisjon     : 
-hva er digitalisering                                           : 
-hva er teknologisk instrumentalisme                             : 
-hva er teknologisk determinisme                                 : 
-hva er forskjellen på dystopisk og utopisk determinisme         : 
-hva er felles problem for instrumentalisme og determinisme      : 
-hvordan ville instrumentalisten forstå en datingapp som Tinder  : 
-hvordan ville deterministen forstå en datingapp som Tinder      : 
-hva er en svakhet ved hvert av de to synene                     : 
+hva er teknologi og hvorfor gir boka ingen enkel definisjon     : Begrepet brukes om ting (verktøy, maskiner), prosesser (teknikk, metode) og hele systemer, og betydningen varierer. Enhver enkel definisjon blir derfor enten for snever eller for bred.
+hva er digitalisering                                           : Overgang fra analoge former for informasjon og tjenester til digitale (tallbaserte), og at samfunnet i økende grad organiseres rundt digital teknologi.
+hva er teknologisk instrumentalisme                             : Teknologi er nøytrale verktøy. Verdien og virkningen avhenger bare av hvordan mennesker bruker dem ("våpen dreper ikke, mennesker gjør").
+hva er teknologisk determinisme                                 : Teknologi utvikler seg etter egen logikk og former samfunn og mennesker uavhengig av vår vilje.
+hva er forskjellen på dystopisk og utopisk determinisme         : Begge sier at teknologien former samfunnet uunngåelig. Utopisk: utviklingen gjør samfunnet nødvendigvis bedre. Dystopisk: utviklingen ødelegger nødvendigvis noe (frihet, nærhet).
+hva er felles problem for instrumentalisme og determinisme      : Begge ser teknologi og mennesker som atskilte størrelser med enveis påvirkning (mennesker styrer teknologi, eller teknologi styrer mennesker). Ingen ser gjensidig forming.
+hvordan ville instrumentalisten forstå en datingapp som Tinder  : Tinder er et nøytralt verktøy for å møte folk. Om det gir gode eller dårlige relasjoner, avhenger av hvordan brukerne velger å bruke det.
+hvordan ville deterministen forstå en datingapp som Tinder      : Tinder endrer uunngåelig hvordan vi dater (swiping, raske vurderinger av utseende), uavhengig av hva brukerne ønsker.
+hva er en svakhet ved hvert av de to synene                     : Instrumentalisme: overser at teknologi former hva vi gjør og ønsker (designvalg, algoritmer). Determinisme: overser at mennesker velger, designer og regulerer teknologi.
 
 [3.10] RELASJONELT TEKNOLOGISYN
-hva er det relasjonelle teknologisynet                          : 
-hva er menneske-verden-relasjonen                               : 
-hva er teknologiens tosidighet                                  : 
-hva er teknologiens verdiladethet                               : 
-hvorfor er teknologi ikke verdinøytral                          : 
-hva er teknologisk logikk                                       : 
-kan en bro være rasistisk                                       : 
-kom med et eksempel på hvordan teknologi former handling        : 
+hva er det relasjonelle teknologisynet                          : Teknologi, mennesker og verden formes i relasjon til hverandre. Teknologi medierer (formidler) hvordan vi erfarer og handler i verden.
+hva er menneske-verden-relasjonen                               : Forholdet der mennesket erfarer og handler i verden. Teknologi kommer inn som mellomledd (med briller ser vi verden gjennom dem).
+hva er teknologiens tosidighet                                  : Teknologi åpner nye muligheter og lukker eller endrer andre: den forstørrer og reduserer. Et mikroskop viser det små, men skjuler helheten.
+hva er teknologiens verdiladethet                               : Teknologi inneholder verdier gjennom designvalg og påvirker hva som blir verdifullt eller mulig for oss. Den er ikke nøytral.
+hvorfor er teknologi ikke verdinøytral                          : Fordi design innebærer valg som fremmer noen handlinger og verdier fremfor andre, og dermed former hvordan vi handler.
+hva er teknologisk logikk                                       : At teknologi har en indre logikk (som effektivitet og kontroll) som trekker bruken i bestemte retninger når den først er tatt i bruk.
+kan en bro være rasistisk                                       : I den forstand at design kan legge til rette for diskriminerende bruk: Moses' lave broer på Long Island skal ha hindret busser (brukt av fattige og svarte) i å nå strendene. Broen er ikke ond selv, men verdiladet.
+kom med et eksempel på hvordan teknologi former handling        : Fartshumper får oss til å senke farten. Mobilvarsler former hva vi retter oppmerksomheten mot.
 
 [3.11] TEKNOLOGIKRITIKK
-hva var Platons kritikk av skrivekunsten                        : 
-kom med eksempler på lignende kritikk av andre teknologier      : 
-hva går Heideggers teknologikritikk ut på                       : 
-bør vi frykte den teknologiske påvirkningen                     : 
-hvorfor er det vanskelig å bedømme morgendagens teknologi       : 
-hva er teknologibevissthet                                      : 
+hva var Platons kritikk av skrivekunsten                        : I Faidros (via Sokrates) kritiseres skriften: den svekker hukommelsen, gir en illusjon av visdom (informasjon uten forståelse) og kan ikke svare på spørsmål.
+kom med eksempler på lignende kritikk av andre teknologier      : Boktrykk (for mye lesing), TV (passiviserer), kalkulator (svekker hoderegning), internett og mobil (svekker konsentrasjon), KI (svekker egen tenkning).
+hva går Heideggers teknologikritikk ut på                       : Heidegger: moderne teknologi får oss til å se alt som ressurs som kan utnyttes og optimaliseres (også mennesker). Faren er at dette blir den eneste måten vi forstår verden på.
+bør vi frykte den teknologiske påvirkningen                     : Ikke nødvendigvis. Kritikken peker på reelle risikoer, men historisk har frykten ofte vært overdrevet. Et bedre svar er kritisk bevissthet, verken frykt eller naiv optimisme.
+hvorfor er det vanskelig å bedømme morgendagens teknologi       : Konsekvensene avhenger av hvordan teknologien brukes, og den brukes ofte på uventede måter med utilsiktede sekundærvirkninger. Dette kan ikke forutses sikkert.
+hva er teknologibevissthet                                      : Å være bevisst på hvordan teknologi former oss, handlingene våre og verdiene våre, og ta aktiv stilling til det i stedet for å bruke den ureflektert.
 
-[3.12] SOSIOTEKNISK NETTVERK OG AI-ETIKK    
-hva er et sosioteknisk nettverk                                 : 
-hva er kunstig intelligens                                      : 
-hva er maskinlæring                                             : 
-hva er dyplæring                                                : 
-hvilke etiske utfordringer følger med KI                        : 
-hvordan kan KI diskriminere                                     : 
-hvilke etiske utfordringer deler KI med andre teknologier       : 
-hva er samfunnsansvar for teknologiprodusenter                  : 
+[3.12] SOSIOTEKNISK NETTVERK OG AI-ETIKK
+hva er et sosioteknisk nettverk                                 : Et nettverk av menneskelige aktører (brukere, utviklere, institusjoner) og teknologi som samspiller og former hverandre. Teknologi kan ikke forstås isolert fra nettverket.
+hva er kunstig intelligens                                      : Systemer som utfører oppgaver som vanligvis krever menneskelig intelligens (språk, bilder, beslutninger).
+hva er maskinlæring                                             : En form for KI der systemet lærer mønstre fra data i stedet for å følge eksplisitte regler skrevet av en programmerer.
+hva er dyplæring                                                : Maskinlæring med dype nevrale nettverk (mange lag av kunstige nevroner) som lærer komplekse mønstre fra store datamengder.
+hvilke etiske utfordringer følger med KI                        : [1] Diskriminering (bias), [2] ugjennomsiktighet (vi ser ikke hvorfor modellen svarer som den gjør), [3] ansvar (hvem er ansvarlig når KI feiler), [4] personvern, [5] manipulasjon og desinformasjon, [6] endringer i arbeidsliv.
+hvordan kan KI diskriminere                                     : Modellen lærer fra treningsdata. Hvis dataene inneholder historiske skjevheter, lærer og reproduserer modellen dem (f.eks. en rekrutteringsmodell trent på tidligere ansettelser som favoriserer menn). Valg av variabler og mål kan også gi skjevhet.
+hvilke etiske utfordringer deler KI med andre teknologier       : Verdiladethet (designvalg former verdier), spørsmål om ansvar, personvern, risiko for misbruk og uforutsette konsekvenser.
+hva er samfunnsansvar for teknologiprodusenter                  : Produsenter bør vurdere og ta ansvar for produktets konsekvenser for samfunnet, ikke bare funksjonen: gjennom testing, åpenhet, risikovurdering og reduksjon av skjevheter.
 
 
-[4] ETIKK   
+[4] ETIKK
 
-[4.1] ER-BØR-PROBLEMET  
-hva er er/bør-problemet                                         : 
-hva er Humes lov (Humes giljotin)                               : 
-hva er ulikt mellom normative og deskriptive påstander i etikk  : 
-kom med et eksempel på en slutning fra "er" til "bør"           : 
-hva er den naturalistiske feilslutningen ifølge Moore           : 
-hva er innvendinger mot det skarpe skillet mellom er og bør     : 
+[4.1] ER-BØR-PROBLEMET
+hva er er/bør-problemet                                         : Spørsmålet om vi kan slutte fra deskriptive påstander (hvordan ting er) til normative påstander (hvordan ting bør være).
+hva er Humes lov (Humes giljotin)                               : Man kan ikke logisk utlede en normativ konklusjon fra bare deskriptive premisser. Man trenger minst ett normativt premiss.
+hva er ulikt mellom normative og deskriptive påstander i etikk  : Deskriptive påstander kan sjekkes mot virkeligheten (sann/usann). Normative påstander uttrykker verdier og hva vi bør gjøre, og kan ikke avgjøres bare ved observasjon.
+kom med et eksempel på en slutning fra "er" til "bør"           : "Mange lider av fedme. Derfor bør staten forby sukker." Her mangler et normativt premiss (f.eks. "staten bør hindre helseproblemer").
+hva er den naturalistiske feilslutningen ifølge Moore           : Å definere "godt" som en naturlig egenskap (lykke, nytte, det naturlige) og slutte at noe er godt fordi det har egenskapen. Moore: "godt" kan ikke defineres slik, siden spørsmålet "er lykke godt?" alltid er meningsfullt (åpent spørsmål-argumentet).
+hva er innvendinger mot det skarpe skillet mellom er og bør     : [1] Noen begreper er både beskrivende og vurderende (grusom, modig), [2] fakta om hva som skader og gir lykke er relevante for hva vi bør gjøre, [3] i praksis ligger det ofte allment delte normative bakgrunnsantakelser i argumentene, så skillet er ikke alltid skarpt.
 
-[4.2] METAETIKK 
-hva er metaetikk                                                : 
-hva er normativ etikk                                           : 
-klassifiser to eksempelspørsmål som metaetiske eller normative  : 
-finnes det objektivt riktige svar på moralske spørsmål          : 
-hva er et objektivistisk syn på moral                           : 
-hva er et relativistisk syn på moral                            : 
-hva kan normative etiske teorier bidra med                      : 
+[4.2] METAETIKK
+hva er metaetikk                                                : Studiet av moralens natur: hva moralske påstander betyr, om de kan være sanne, og om moral er objektiv.
+hva er normativ etikk                                           : Studiet av hva som er riktig og galt og hvordan vi bør handle (teorier som utilitarisme og Kants etikk).
+klassifiser to eksempelspørsmål som metaetiske eller normative  : "Finnes det objektivt riktige moralske svar?": metaetisk. "Er det riktig å lyve for å redde et liv?": normativ.
+finnes det objektivt riktige svar på moralske spørsmål          : Det er et metaetisk stridsspørsmål. Objektivister sier ja, relativister og nihilister sier nei.
+hva er et objektivistisk syn på moral                           : Moralske påstander er sanne eller falske uavhengig av hva noen mener, og gjelder universelt.
+hva er et relativistisk syn på moral                            : Hva som er moralsk riktig avhenger av kultur, gruppe eller individ. Det finnes ingen universelle moralske sannheter.
+hva kan normative etiske teorier bidra med                      : De gir prinsipper og begrunnelser for å vurdere handlinger, strukturerer resonnementet vårt og viser hva som teller, selv om de ikke løser metaetiske spørsmål.
 
 [4.3] NIHILISME OG KULTURRELATIVISME
-hva er moralsk nihilisme                                        : 
-hva er vanlige begrunnelser for moralsk nihilisme               : 
-hva er styrker og svakheter ved nihilisme                       : 
-hva er kulturrelativisme                                        : 
-hva er forskjellen på metaetisk og normativ kulturrelativisme   : 
-hva er argumentene for kulturrelativisme                        : 
-er argumentene for kulturrelativisme holdbare                   : 
-hva er styrker og svakheter ved kulturrelativisme               : 
-hva er politisk realisme                                        : 
+hva er moralsk nihilisme                                        : Det finnes ingen moralske sannheter. Moralske påstander er ikke sanne (enten alltid falske eller verken sanne eller falske).
+hva er vanlige begrunnelser for moralsk nihilisme               : [1] Moralske fakta kan ikke observeres vitenskapelig, [2] moralsk uenighet på tvers av kulturer, [3] moral kan forklares evolusjonært og sosialt uten at den må være sann, [4] Humes lov: bør kan ikke utledes fra er.
+hva er styrker og svakheter ved nihilisme                       : Styrker: passer med et naturvitenskapelig verdensbilde og forklarer uenighet. Svakheter: strider mot sterke intuisjoner (tortur av uskyldige er galt), gir ikke grunnlag for å kritisere urett, og er nesten umulig å leve etter.
+hva er kulturrelativisme                                        : Moral er relativ til kultur: hva som er riktig, avgjøres av kulturens normer.
+hva er forskjellen på metaetisk og normativ kulturrelativisme   : Metaetisk: det finnes ingen universelle moralske sannheter, bare kulturelle normer. Normativ: vi bør tolerere andre kulturer og ikke blande oss inn.
+hva er argumentene for kulturrelativisme                        : [1] Kulturer er uenige om moral, [2] derfor finnes det ingen objektiv moral, [3] derfor bør vi tolerere andre kulturer.
+er argumentene for kulturrelativisme holdbare                   : Svake. Fra uenighet følger ikke at ingen har rett (uenighet om jordens form viser ikke at det ikke finnes et svar). Konklusjonen om toleranse er dessuten en normativ påstand som selv forutsetter en universell norm, og er derfor selvmotsigende.
+hva er styrker og svakheter ved kulturrelativisme               : Styrker: respekt for andre kulturer og ydmykhet, advarer mot etnosentrisme. Svakheter: kan ikke kritisere urett i en kultur (slaveri, kjønnslemlestelse), reformatorer blir alltid "gale", og grensene mellom kulturer er uklare.
+hva er politisk realisme                                        : Synet at politikk, særlig mellom stater, handler om makt og nasjonal egeninteresse og ikke om moral. Slektskap med nihilismen: moral har ingen plass.
 
-[4.4] UTILITARISME: NYTTEPRINSIPPET 
-hva er utilitarisme                                             : 
-hva er en konsekvensetisk teori                                 : 
-hva er nytteprinsippet                                          : 
-hvem er sentrale utilitarister                                  : 
-hvordan beregner man hvor mye lykke en handling fører til       : 
-hva er hedonistisk utilitarisme (Bentham)                       : 
-hva er Mills syn på kvalitet i nytelse                          : 
-hva er preferanseutilitarisme                                   : 
-hvilke alternative syn på hva som har verdi finnes              : 
-hvordan bør goder fordeles ifølge utilitarister                 : 
-hva er avtakende grensenytte                                    : 
-hva er styrker ved utilitarismen                                : 
-hva er innvendinger mot utilitarismen                           : 
+[4.4] UTILITARISME: NYTTEPRINSIPPET
+hva er utilitarisme                                             : Konsekvensetisk teori: den riktige handlingen er den som gir mest mulig samlet nytte (lykke) for alle berørte.
+hva er en konsekvensetisk teori                                 : En teori der handlingers moralske verdi vurderes bare ut fra konsekvensene.
+hva er nytteprinsippet                                          : Handle slik at det gir størst mulig samlet nytte (lykke) for flest mulig.
+hvem er sentrale utilitarister                                  : Jeremy Bentham, John Stuart Mill og Peter Singer.
+hvordan beregner man hvor mye lykke en handling fører til       : Man summerer lykke og ulykke for alle berørte (ved f.eks. intensitet, varighet, sannsynlighet og antall personer) og velger handlingen med høyest netto.
+hva er hedonistisk utilitarisme (Bentham)                       : Hedonisme er synet at bare lykke (nytelse og fravær av smerte) har verdi. Bentham: alle nytelser teller likt, bare mengden betyr noe.
+hva er Mills syn på kvalitet i nytelse                          : Nytelser har ulik kvalitet: høyere nytelser (intellektuelle, estetiske) er verdt mer enn lavere (kroppslige). "Bedre å være en misfornøyd Sokrates enn en fornøyd gris."
+hva er preferanseutilitarisme                                   : Det som har verdi, er at folks preferanser (ønsker) blir oppfylt. Man bør maksimere oppfylte preferanser.
+hvilke alternative syn på hva som har verdi finnes              : [1] Lykke (hedonisme), [2] oppfylte preferanser, [3] objektive goder (f.eks. kunnskap, vennskap, helse).
+hvordan bør goder fordeles ifølge utilitarister                 : Fordeling har ingen egenverdi, bare totalen teller. På grunn av avtakende grensenytte vil likevel en jevnere fordeling ofte gi mer total nytte.
+hva er avtakende grensenytte                                    : Hver ekstra enhet av et gode gir mindre nytte enn den forrige (en krone betyr mer for en fattig enn en rik). Derfor kan omfordeling fra rik til fattig øke totalnytten.
+hva er styrker ved utilitarismen                                : [1] Ett enkelt og tydelig prinsipp, [2] upartisk: alles lykke teller likt, [3] fokus på velferd og konsekvenser, [4] praktisk anvendbar (politikk, nytte-kostnadsanalyse).
+hva er innvendinger mot utilitarismen                           : [1] Kan ofre enkeltmennesker for flertallets nytte (urettferdig, rettigheter), [2] vanskelig å forutsi og beregne konsekvenser, [3] lykke er vanskelig å måle og sammenligne, [4] krever for mye (alltid maksimere nytte), [5] ignorerer motiv, løfter og rettferdig fordeling.
 
-[4.5] MORALSK STATUS    
-hva er moralsk status                                           : 
-hva er utilitaristers syn på moralsk status                     : 
-hva er pliktetikeres syn på moralsk status                      : 
-hva er forskjellen på personer og ting hos Kant                 : 
-hvem har moralsk status ifølge de ulike teoriene                : 
+[4.5] MORALSK STATUS
+hva er moralsk status                                           : Å ha moralsk status er å være noe vi må ta moralsk hensyn til for dets egen skyld, slik at vi kan gjøre galt mot det.
+hva er utilitaristers syn på moralsk status                     : Alle som kan oppleve lykke og lidelse (sansende vesener) har moralsk status, også dyr (Bentham, Singer). Evnen til å lide er kriteriet.
+hva er pliktetikeres syn på moralsk status                      : Fornuftige, autonome vesener (personer) har moralsk status og verdighet. Dyr har ikke direkte moralsk status (Kant: vi har bare indirekte plikter overfor dem).
+hva er forskjellen på personer og ting hos Kant                 : Personer er mål i seg selv: de har verdighet og kan ikke byttes ut. Ting har bare verdi som middel for andres mål (de har en pris).
+hvem har moralsk status ifølge de ulike teoriene                : Utilitarisme: alle sansende vesener (mennesker og dyr). Kantiansk pliktetikk: fornuftige personer. Dydsetikk: avhenger av hva dyder som omsorg og rettferdighet krever overfor ulike vesener.
 
-[4.6] BESLUTNING OG VURDERING   
-hva er forskjellen på beslutnings- og vurderingssituasjoner     : 
-hvilke tre grupper av normative etiske teorier finnes           : 
-hva er en handlingsorientert etisk teori                        : 
-hva er en aktørorientert etisk teori                            : 
-hva menes med moralens upartiskhet                              : 
-hva er handlingsveiledning gjennom allmenne etiske prinsipper   : 
-hvordan vurderer utilitarister allerede utførte handlinger      : 
-hvorfor er skillet viktig for utilitarister                     : 
+[4.6] BESLUTNING OG VURDERING
+hva er forskjellen på beslutnings- og vurderingssituasjoner     : Beslutningssituasjon: vi skal velge hva vi bør gjøre (før handlingen, framoverskuende). Vurderingssituasjon: vi vurderer en handling som allerede er utført (bakoverskuende).
+hvilke tre grupper av normative etiske teorier finnes           : Konsekvensetiske teorier (utilitarisme), pliktetiske teorier (Kant) og dydsetiske teorier.
+hva er en handlingsorientert etisk teori                        : En teori som fokuserer på hva som gjør en handling riktig (konsekvenser eller regler) og spør "hva bør jeg gjøre?". Utilitarisme og pliktetikk.
+hva er en aktørorientert etisk teori                            : En teori som fokuserer på hva slags person man bør være (karakter, dyder) og spør "hvordan bør jeg være?". Dydsetikk.
+hva menes med moralens upartiskhet                              : Alle personers interesser teller likt, ingen skal favoriseres fordi de er meg eller mine, og like tilfeller skal behandles likt.
+hva er handlingsveiledning gjennom allmenne etiske prinsipper   : Teorien gir et allment prinsipp (nytteprinsippet, det kategoriske imperativ) som kan brukes i konkrete situasjoner til å avgjøre hva man bør gjøre.
+hvordan vurderer utilitarister allerede utførte handlinger      : Ut fra de faktiske konsekvensene: handlingen var riktig hvis den ga best utfall, uavhengig av hensikt.
+hvorfor er skillet viktig for utilitarister                     : I en beslutningssituasjon kjenner vi ikke utfallet, bare forventede konsekvenser. I en vurderingssituasjon kjenner vi de faktiske. Derfor kan en handling være riktig å velge (best forventet utfall) selv om den viste seg å gi et dårlig utfall, og vi kan skille mellom å vurdere handlingen og å klandre aktøren.
 
 [4.7] KANTS PLIKTETIKK
-hva er pliktetikk (deontologisk etikk)                          : 
-hva betyr det at det rette har forrang over det gode            : 
-hva er etiske aspekter som ikke handler om konsekvenser         : 
-hva er kantiansk etikk                                          : 
-hva er det kategoriske imperativ                                : 
-hva er forskjellen på kategoriske og hypotetiske imperativer    : 
-hva er sammenhengen mellom fornuft, autonomi og moral hos Kant  : 
-hva er dulting (nudging) og hvorfor er det problematisk         : 
-hva er likheter og forskjeller mellom Kant og utilitarisme      : 
-hva er styrker og svakheter ved kantiansk pliktetikk            : 
+hva er pliktetikk (deontologisk etikk)                          : Teorier der handlinger er riktige eller gale i kraft av plikter og regler, uavhengig av konsekvensene.
+hva betyr det at det rette har forrang over det gode            : Det rette (det vi har plikt til) setter grenser for hva vi kan gjøre for å fremme det gode (f.eks. lykke). Vi kan ikke gjøre noe galt selv om det gir gode resultater.
+hva er etiske aspekter som ikke handler om konsekvenser         : Hensikt og motiv, løfter, rettigheter, rettferdighet, ærlighet og respekt for personer.
+hva er kantiansk etikk                                          : Kant: en handlings moralske verdi ligger i viljen (å handle av plikt) og i om handlingens prinsipp kan begrunnes som en lov for alle (det kategoriske imperativ).
+hva er det kategoriske imperativ                                : Et ubetinget moralsk bud som gjelder uavhengig av hva vi ønsker. Det har to hovedformuleringer: universalitetsformuleringen og humanitetsformuleringen.
+hva er forskjellen på kategoriske og hypotetiske imperativer    : Hypotetisk imperativ: "Hvis du vil X, gjør Y" (betinget av et ønske). Kategorisk imperativ: "Gjør Y" uavhengig av ønsker (moralen).
+hva er sammenhengen mellom fornuft, autonomi og moral hos Kant  : Autonomi er å styre seg selv etter lover vi gir oss selv ved fornuften. Moral er å følge fornuftens lov, ikke impulser eller andres vilje. Fornuften gjør oss derfor både frie og moralske.
+hva er dulting (nudging) og hvorfor er det problematisk         : Dulting er å påvirke folks valg ved å utforme valgsituasjonen (standardvalg, plassering av varer) uten å forby eller gi store incentiver. Hos Kant er det problematisk fordi det omgår fornuften og autonomien og behandler folk som middel for å nå et mål.
+hva er likheter og forskjeller mellom Kant og utilitarisme      : Likheter: begge er handlingsorienterte, fornuftsbaserte og upartiske. Forskjeller: utilitarisme ser på konsekvenser og kan ofre enkeltpersoner, Kant ser på prinsipp og vilje og forbyr å bruke personer bare som middel.
+hva er styrker og svakheter ved kantiansk pliktetikk            : Styrker: beskytter individet og rettigheter, respekt for personer, motiv teller. Svakheter: stive regler (må man alltid si sannheten til en morder?), plikter kan komme i konflikt, ignorerer konsekvenser, og det er vanskelig å avgjøre hvordan prinsippet skal formuleres.
 
-[4.8] UNIVERSALITETS- OG HUMANITETSFORMULERINGEN    
-hva sier universalitetsformuleringen                            : 
-hva sier humanitetsformuleringen                                : 
-hvordan anvender man universalitetsformuleringen i praksis      : 
-hvordan anvender man humanitetsformuleringen i praksis          : 
-kom med eksempler på brudd på hver av formuleringene            : 
-hva er det kategoriske imperativ i praksis                      : 
+[4.8] UNIVERSALITETS- OG HUMANITETSFORMULERINGEN
+hva sier universalitetsformuleringen                            : Handle bare etter en maksime (prinsipp for handlingen) som du samtidig kan ville skulle bli en allmenn lov.
+hva sier humanitetsformuleringen                                : Behandle mennesket, i deg selv og andre, alltid også som et mål og aldri bare som et middel.
+hvordan anvender man universalitetsformuleringen i praksis      : [1] Formuler maksimen ("jeg lyver for å slippe unna"), [2] tenk deg at alle handler slik, [3] vurder om det er selvmotsigende eller umulig å ville, [4] hvis ja, er handlingen galt.
+hvordan anvender man humanitetsformuleringen i praksis          : Spør om du behandler noen bare som middel for dine mål (utnytter, lurer, tvinger dem), eller om du respekterer deres evne til å velge selv.
+kom med eksempler på brudd på hver av formuleringene            : Universalitet: å love noe man ikke har tenkt å holde for å få et lån (hvis alle gjorde det, ville løfter miste mening). Humanitet: å lure noen til å investere i svindel (personen brukes som middel).
+hva er det kategoriske imperativ i praksis                      : Sjekk handlingen mot begge formuleringene. Den er tillatt bare hvis den består begge.
 
 [4.9] UPERFEKTE PLIKTER
-hva er plikter som kan oppfylles på flere måter                 : 
-hva er perfekte plikter                                         : 
-hvilken rolle spiller uperfekte plikter i kantiansk etikk       : 
-kom med et eksempel på en uperfekt plikt                        : 
+hva er plikter som kan oppfylles på flere måter                 : Uperfekte plikter: plikter vi må oppfylle, men der det er opp til oss hvordan, når og hvor mye.
+hva er perfekte plikter                                         : Strenge plikter uten rom for valg som alltid gjelder (ikke lyve, ikke drepe, holde løfter).
+hvilken rolle spiller uperfekte plikter i kantiansk etikk       : De gir moralen positive krav og ikke bare forbud, og gir samtidig frihet til å velge hvordan plikten oppfylles. Man kan likevel ikke avvise plikten helt.
+kom med et eksempel på en uperfekt plikt                        : Plikten til å hjelpe andre i nød: man kan hjelpe på ulike måter (penger, tid), men ikke alle og ikke alltid.
 
 [4.10] DYDSETIKK
-hva er dydsetikk                                                : 
-hvordan skiller dydsetikk seg fra utilitarisme og pliktetikk    : 
-hva er kritikken av den moderne moralfilosofien                 : 
-hva er en dyd                                                   : 
-hva er en dydig person                                          : 
-hva er fronesis (praktisk fornuft)                              : 
-hva er eudaimonia                                               : 
-hva er det gode liv                                             : 
-hvilken veiledning kan dydsetikken gi                           : 
-hvordan brukes dydsetikk i praksis                              : 
+hva er dydsetikk                                                : En aktørorientert teori der hovedspørsmålet er hva slags person vi bør være. Moral handler om karakter og dyder.
+hvordan skiller dydsetikk seg fra utilitarisme og pliktetikk    : Utilitarisme og pliktetikk er handlingsorienterte og gir prinsipper for hva vi bør gjøre. Dydsetikken spør hva en dydig person ville gjort, og har ingen enkel regel.
+hva er kritikken av den moderne moralfilosofien                 : (Anscombe, MacIntyre) Moderne teorier fokuserer snevert på regler og plikter og mister helheten i liv og karakter. Begreper som "plikt" mister mening uten en lovgiver, og vi trenger dyder og det gode liv.
+hva er en dyd                                                   : En stabil karakteregenskap som gjør oss gode til å leve et godt liv (mot, rettferdighet, ærlighet). Hos Aristoteles er dyden en middelvei mellom to ytterpunkter.
+hva er en dydig person                                          : En person som har dydene og handler riktig av karakter, i riktig grad, til rett tid og av rett grunn.
+hva er fronesis (praktisk fornuft)                              : Evnen til å se hva som er riktig å gjøre i den konkrete situasjonen og finne middelveien. Den binder dydene sammen.
+hva er eudaimonia                                               : Aristoteles' ord for det høyeste gode: et vellykket og blomstrende liv (ofte oversatt "lykke"), oppnådd ved å utøve dydene.
+hva er det gode liv                                             : Et liv i eudaimonia: å virkeliggjøre menneskets potensial (fornuft, dyder, fellesskap), ikke bare nytelse.
+hvilken veiledning kan dydsetikken gi                           : Ikke konkrete regler, men en rettesnor: "Hva ville en dydig person gjort?". Veiledningen ligger i å utvikle karakter gjennom øvelse, vane og rollemodeller.
+hvordan brukes dydsetikk i praksis                              : Man spør hvilke dyder situasjonen krever (ærlighet, mot, omsorg), tar hensyn til konteksten og øver seg på å handle dydig. Brukes ofte i profesjonsetikk (hvilke dyder bør en ingeniør ha?).
 
 
-[5] POLITISK FILOSOFI   
+[5] POLITISK FILOSOFI
 
-[5.1] SKADEPRINSIPPET   
-hva er skadeprinsippet                                          : 
-hvorfor er frihet viktig                                        : 
-er skadeprinsippet enkelt anvendelig                            : 
-hvilke handlinger skader bare den som handler                   : 
-kom med et eget eksempel på anvendelse av skadeprinsippet       : 
-hvordan kan skadeprinsippet begrunnes utilitaristisk            : 
-hvordan kan skadeprinsippet problematiseres                     : 
+[5.1] SKADEPRINSIPPET
+hva er skadeprinsippet                                          : Mill: samfunnet eller staten kan bare med rette begrense en persons frihet for å hindre skade på andre.
+hvorfor er frihet viktig                                        : Mill (utilitaristisk): frihet fremmer individets utvikling, ulike livsstiler og søken etter sannhet, og dermed samlet lykke. Individet kjenner dessuten sine egne interesser best.
+er skadeprinsippet enkelt anvendelig                            : Nei. Det er uklart hva som regnes som skade (psykisk, indirekte, fremtidig), hvem "andre" er, og hvordan skader skal veies mot hverandre.
+hvilke handlinger skader bare den som handler                   : Røyking, risikosport, alkohol, usunt kosthold, hvis ingen andre berøres. Men ofte er det indirekte skade på andre (familie, helsevesen).
+kom med et eget eksempel på anvendelse av skadeprinsippet       : Å kjøre uten bilbelte skader først og fremst føreren selv (skadeprinsippet taler mot forbud), men også andre indirekte (pårørende, helsevesen). Å røyke inne med barn skader andre, så begrensning er legitim.
+hvordan kan skadeprinsippet begrunnes utilitaristisk            : Samfunnet får mest nytte når individer fritt velger og utvikler seg. Begrensninger er bare berettiget der skaden på andre overstiger nytten av friheten.
+hvordan kan skadeprinsippet problematiseres                     : [1] Grensen mellom skade og ikke-skade er uklar (psykisk skade, krenkelse), [2] indirekte skade på andre, [3] noen kan ikke velge fritt (barn, avhengige), [4] ignorerer verdien av fellesskapet.
 
-[5.2] PATERNALISME: MYK OG HARD 
-hva er paternalisme                                             : 
-hva er myk paternalisme                                         : 
-hva er hard paternalisme                                        : 
-er hard paternalisme alltid galt                                : 
-hva er livsstilfrihet                                           : 
-hvordan stiller skadeprinsippet seg til paternalisme            : 
+[5.2] PATERNALISME: MYK OG HARD
+hva er paternalisme                                             : Å begrense en persons frihet for personens eget beste, mot personens vilje, slik en far gjør overfor et barn.
+hva er myk paternalisme                                         : Inngripen når personen ikke er fullt informert eller handler frivillig (mangler kunnskap, er ruset, er presset), for å sikre at valget er reelt.
+hva er hard paternalisme                                        : Inngripen selv om personen er fullt informert og handler frivillig. Man erstatter personens valg med sitt eget (forbud mot å kjøre uten bilbelte).
+er hard paternalisme alltid galt                                : Ikke nødvendigvis. Mill avviser den, men noen mener den kan forsvares når skaden er alvorlig og uopprettelig, eller når mange egentlig ikke er fritt valgende (avhengighet).
+hva er livsstilfrihet                                           : Retten til selv å velge hvordan man vil leve livet, selv om andre synes livsstilen er dum eller usunn, så lenge den ikke skader andre.
+hvordan stiller skadeprinsippet seg til paternalisme            : Skadeprinsippet avviser hard paternalisme, siden vi ikke kan begrense frihet for personens eget beste, men tillater myk paternalisme, siden den sikrer at valget er frivillig.
 
-[5.3] YTRINGSFRIHET: INSTRUMENTELT OG STATUS    
-hva er ytringsfrihet ifølge Mill                                : 
-hva er naturlige (iboende) rettigheter                          : 
-hva er statusbaserte rettighetsteorier                          : 
-hva er interessebaserte rettighetsteorier                       : 
-hvordan begrunnes ytringsfrihet statusbasert og interessebasert : 
-hva taler for naturlige rettigheter                             : 
-hva er innvendinger mot naturlige rettigheter                   : 
+[5.3] YTRINGSFRIHET: INSTRUMENTELT OG STATUS
+hva er ytringsfrihet ifølge Mill                                : Mill begrunner ytringsfrihet instrumentelt (som middel til noe): fri meningsutveksling gir sannhet. Meningen kan være sann, delvis sann eller usann, og i alle tilfeller gagner utvekslingen oss (hindrer dogmer). Alt bør derfor være lov å si bortsett fra det som skader andre.
+hva er naturlige (iboende) rettigheter                          : Rettigheter alle mennesker har i kraft av å være mennesker, uavhengig av lov og stat (liv, frihet).
+hva er statusbaserte rettighetsteorier                          : Rettigheter følger av at individet har en bestemt moralsk status (verdighet, rasjonell autonom person), og rettighetene beskytter denne statusen.
+hva er interessebaserte rettighetsteorier                       : Rettigheter beskytter viktige interesser mennesker har (helse, frihet), og er begrunnet i at interessene er viktige nok.
+hvordan begrunnes ytringsfrihet statusbasert og interessebasert : Statusbasert: fordi mennesker er autonome, rasjonelle vesener, og å kunne uttrykke seg er en del av verdigheten. Interessebasert: fordi vi har en viktig interesse i å uttrykke oss, søke sannhet og delta i samfunnet.
+hva taler for naturlige rettigheter                             : [1] Gir sterkt vern mot overgrep selv når loven tillater dem, [2] samsvarer med intuisjonen om at noe aldri er tillatt, [3] gir en felles standard for å kritisere stater.
+hva er innvendinger mot naturlige rettigheter                   : [1] Hvor kommer de fra, og hvem gir dem (kan ikke observeres), [2] uenighet om hvilke det finnes, [3] kan komme i konflikt med hverandre, [4] kulturrelativistisk kritikk (Bentham kalte dem "nonsense upon stilts").
 
-[5.4] POSITIV OG NEGATIV FRIHET 
-hva er negativ frihet                                           : 
-hva er forskjellen på ikke-innblanding og ikke-dominans         : 
-hva er positiv frihet                                           : 
-hva er Wollstonecrafts definisjon av frihet                     : 
-hvordan skiller Mill seg fra Wollstonecraft i synet på frihet   : 
-hvordan skiller Mill seg fra Kant i synet på frihet             : 
-kom med et eksempel på forskjellen på positiv og negativ frihet : 
+[5.4] POSITIV OG NEGATIV FRIHET
+hva er negativ frihet                                           : Frihet fra ytre hindringer og tvang. Man er fri i den grad ingen blokkerer ens handlinger.
+hva er forskjellen på ikke-innblanding og ikke-dominans         : Ikke-innblanding: ingen griper faktisk inn. Ikke-dominans: ingen har makt til å gripe inn vilkårlig, selv om de ikke gjør det. En snill slaveeier gir ikke ikke-dominans.
+hva er positiv frihet                                           : Frihet til å styre eget liv og realisere seg selv: å faktisk ha evnen og ressursene til å gjøre noe.
+hva er Wollstonecrafts definisjon av frihet                     : Frihet er å være uavhengig av andres vilje og kunne bruke fornuften sin. Kvinner er ufrie fordi oppdragelse og økonomisk avhengighet gjør dem avhengige av menn. Frihet krever dermed utdanning og uavhengighet (ikke-dominans).
+hvordan skiller Mill seg fra Wollstonecraft i synet på frihet   : Mill vektlegger negativ frihet (fravær av tvang, skadeprinsippet). Wollstonecraft krever i tillegg forhold som gir uavhengighet (utdanning, økonomi), altså også positiv frihet og ikke-dominans.
+hvordan skiller Mill seg fra Kant i synet på frihet             : Mill: frihet er å kunne gjøre det man vil uten innblanding (negativ). Kant: frihet er autonomi, å følge fornuftens lov man gir seg selv (positiv). Å følge impulser er hos Kant ufrihet.
+kom med et eksempel på forskjellen på positiv og negativ frihet : Negativ: ingen forbyr deg å studere. Positiv: du har råd, tid og forkunnskaper til å studere. Ei kvinne som formelt kan jobbe, men som mangler barnehageplass og utdanning, har negativ, men ikke positiv frihet.
 
 [5.5] LIBERALFEMINISME
-hva er likestilling                                             : 
-hva er feminisme                                                : 
-hva er likhetsfeminisme                                         : 
-hva er forskjellsfeminisme                                      : 
-hva er forskjellen på klassisk og egalitær liberalfeminisme     : 
-tilhører Wollstonecraft likhets- eller forskjellsfeminismen     : 
+hva er likestilling                                             : Kvinner og menn (alle kjønn) har like rettigheter, plikter og muligheter.
+hva er feminisme                                                : Bevegelser og teorier som arbeider for likestilling mellom kjønnene og mot undertrykking av kvinner.
+hva er likhetsfeminisme                                         : Kvinner og menn er like i fornuft og evner og bør behandles likt. Kjønnsforskjeller skyldes oppdragelse og samfunn.
+hva er forskjellsfeminisme                                      : Kvinner og menn har reelle forskjeller (erfaringer, verdier) som bør anerkjennes og verdsettes. Likestilling betyr ikke å behandle alle likt.
+hva er forskjellen på klassisk og egalitær liberalfeminisme     : Klassisk: like formelle rettigheter og frihet fra tvang (negativ frihet), minimal stat. Egalitær: krever i tillegg at staten sikrer reelt like muligheter (utdanning, barnehager, omfordeling), altså positiv frihet.
+tilhører Wollstonecraft likhets- eller forskjellsfeminismen     : Likhetsfeminismen: hun mener kvinner har samme fornuft som menn, at forskjellene skyldes oppdragelse, og krever lik utdanning.
 
-[5.6] ATOMISME OG HOLISME (TAYLOR)  
-hva er politisk atomisme                                        : 
-hva er en holistisk tilnærming                                  : 
-hva er Taylors kritikk av politisk atomisme                     : 
-hva er styrker og svakheter ved den holistiske tilnærmingen     : 
+[5.6] ATOMISME OG HOLISME (TAYLOR)
+hva er politisk atomisme                                        : Atomisme er synet at helheten består av uavhengige deler. Politisk atomisme: individer er primære og selvstendige, samfunnet er bare summen av individer, og individets rettigheter går foran fellesskapet.
+hva er en holistisk tilnærming                                  : Holisme er synet at helheten er mer enn summen av delene. Politisk: fellesskap og kultur former individene, som ikke kan forstås uavhengig av dem.
+hva er Taylors kritikk av politisk atomisme                     : Individer blir selvstendige personer først gjennom fellesskap (språk, kultur, anerkjennelse). Atomismen overser at individuell frihet forutsetter sosiale forhold og et fellesskap.
+hva er styrker og svakheter ved den holistiske tilnærmingen     : Styrker: forklarer identitet og tilhørighet, anerkjenner kulturens betydning. Svakheter: kan undertrykke individet til fordel for fellesskapet, og er uklar på hvor langt fellesskapets verdi rekker.
 
-[5.7] FORSKJELLS- OG LIKHETSPOLITIKK    
-hva er likhetspolitikk                                          : 
-hva er forskjellspolitikk                                       : 
-hva er anerkjennelse og bevaring av kultur                      : 
-hva er Quebec-eksempelet                                        : 
-hva er to problemer med forskjellspolitikk                      : 
+[5.7] FORSKJELLS- OG LIKHETSPOLITIKK
+hva er likhetspolitikk                                          : Politikk som behandler alle borgere likt, med like rettigheter uavhengig av kultur, kjønn og etnisitet (blind for forskjeller).
+hva er forskjellspolitikk                                       : Politikk som anerkjenner og tar hensyn til forskjeller (kultur, språk) og gir særrettigheter eller beskyttelse til grupper.
+hva er anerkjennelse og bevaring av kultur                      : Taylor: anerkjennelse av sin kulturelle identitet er viktig for selvbildet, og manglende anerkjennelse skader. Staten kan beskytte minoritetskulturer for å bevare dem for fremtiden.
+hva er Quebec-eksempelet                                        : Quebec (fransktalende provins i Canada) har lover for å bevare fransk språk og kultur (franskspråklig skole, franske skilt). Det er forskjellspolitikk som begrenser individuelle valg (foreldre kan ikke fritt velge engelsk skole) for å bevare et kollektivt gode.
+hva er to problemer med forskjellspolitikk                      : [1] Konflikt med individets frihet og likhet (begrenser valg for medlemmer av gruppen), [2] uklart hvem som tilhører kulturen og hva som skal bevares, siden kulturer endrer seg og kan ha egne mindretall.
 
-[5.8] KAPABILITETSTILNÆRMINGEN  
-hva er en kapabilitet                                           : 
-hva er kapabilitetstilnærmingen                                 : 
-hva er livskvalitet ifølge kapabilitetstilnærmingen             : 
-hva er forholdet mellom kapabiliteter og rettigheter            : 
-hvilke plikter har staten overfor borgerne                      : 
-hvorfor kritiserer Nussbaum utilitarismen                       : 
-tar kapabilitetstilnærmingen høyde for kulturelt mangfold       : 
-tar kapabilitetstilnærmingen høyde for verdimessig mangfold     : 
-hva er kapabilitetstilnærmingens begrensninger                  : 
+[5.8] KAPABILITETSTILNÆRMINGEN
+hva er en kapabilitet                                           : En reell mulighet (frihet) til å gjøre eller være noe verdifullt, som å være frisk, utdannet eller kunne delta politisk.
+hva er kapabilitetstilnærmingen                                 : Nussbaum (og Sen): samfunn bør vurderes ut fra hva folk faktisk kan gjøre og være (kapabiliteter), ikke bare ut fra penger eller lykke.
+hva er livskvalitet ifølge kapabilitetstilnærmingen             : Livskvalitet måles ved hvilke sentrale kapabiliteter (f.eks. liv, helse, sansing og tenkning, tilhørighet, lek, kontroll over omgivelsene) folk faktisk har tilgang til.
+hva er forholdet mellom kapabiliteter og rettigheter            : Kapabiliteter gir innhold til rettigheter. En rettighet som ikke gir reell mulighet, er tom, så rettighetene må sikre kapabilitetene.
+hvilke plikter har staten overfor borgerne                      : Å sikre at alle borgere når et minimumsnivå av hver sentrale kapabilitet (f.eks. gjennom utdanning og helsetjenester).
+hvorfor kritiserer Nussbaum utilitarismen                       : [1] Ser bare på total eller gjennomsnittlig lykke og ignorerer fordeling, [2] tilpassede preferanser (undertrykte lærer å ønske lite), [3] ulike verdier kan ikke slås sammen til én skala, [4] respekterer ikke den enkelte.
+tar kapabilitetstilnærmingen høyde for kulturelt mangfold       : Delvis. Kapabiliteter er muligheter, så hvordan de realiseres kan variere mellom kulturer, og folk kan velge å ikke bruke dem. Men listen er ment universell og kan kritiseres som vestlig.
+tar kapabilitetstilnærmingen høyde for verdimessig mangfold     : Ja. Kapabiliteter er muligheter, ikke krav, så ulike oppfatninger av det gode liv får rom, og ulike verdisyn kan likevel være enige om at disse mulighetene er viktige.
+hva er kapabilitetstilnærmingens begrensninger                  : [1] Hvem bestemmer listen (paternalisme, vestlig bias), [2] vanskelig å måle og prioritere når kapabiliteter konflikterer, [3] hva er minimumsnivået, [4] ressurskrevende.
 
 [5.9] MAKTFORDELING OG DEMOKRATI
-hva er demokrati                                                : 
-hva er forskjellen på direkte og representativt demokrati       : 
-hva er maktfordelingsprinsippet                                 : 
-hva er aggregativt demokrati (valg- eller flertallsdemokrati)   : 
-hva er deliberativt demokrati                                   : 
-hvilke begrunnelser finnes for demokrati                        : 
-hva er en iboende begrunnelse for demokrati                     : 
-hva er en instrumentell begrunnelse for demokrati               : 
-hva er en epistemisk begrunnelse for demokrati                  : 
-hvilke grenser har legitime demokratiske beslutninger           : 
-hvordan forenes maktfordeling med demokrati                     : 
+hva er demokrati                                                : Folkestyre: en styreform der makten ligger hos folket, som deltar i beslutningene.
+hva er forskjellen på direkte og representativt demokrati       : Direkte: borgerne stemmer selv over sakene. Representativt: borgerne velger representanter som tar beslutningene.
+hva er maktfordelingsprinsippet                                 : Makten deles mellom uavhengige organer (lovgivende, utøvende, dømmende) slik at de kontrollerer hverandre og maktmisbruk hindres (Montesquieu).
+hva er aggregativt demokrati (valg- eller flertallsdemokrati)   : Demokrati som sammenstilling (aggregering) av individers preferanser gjennom avstemning, der flertallet avgjør. Fokus på stemmegivningen.
+hva er deliberativt demokrati                                   : Demokrati der beslutningene er resultat av rasjonell samtale og argumentasjon mellom borgerne, som kan endre oppfatninger underveis. Fokus på debatten.
+hvilke begrunnelser finnes for demokrati                        : [1] Iboende, [2] instrumentell, [3] epistemisk.
+hva er en iboende begrunnelse for demokrati                     : Demokrati er verdifullt i seg selv: det respekterer alle som frie og likeverdige og gir selvstyre, uavhengig av resultatene.
+hva er en instrumentell begrunnelse for demokrati               : Demokrati er et middel til gode resultater (fred, velstand, rettigheter, vern mot maktmisbruk).
+hva er en epistemisk begrunnelse for demokrati                  : Demokrati gir bedre beslutninger fordi mange perspektiver og mye informasjon samles, og feil oppdages gjennom debatt.
+hvilke grenser har legitime demokratiske beslutninger           : De må respektere grunnleggende rettigheter (menneskerettigheter, minoriteter) og kan ikke avskaffe demokratiet. Flertallet kan ikke gjøre hva som helst (flertallets tyranni).
+hvordan forenes maktfordeling med demokrati                     : Maktfordeling begrenser flertallets og regjeringens makt, sikrer rettigheter og kontroll (uavhengige domstoler), og hindrer at demokratiet blir tyranni. Demokratiet gir samtidig folket legitimitet over makten.
 
-[5.10] DEMOKRATI OG EPISTOKRATI 
-hva er ekspertstyre (epistokrati eller teknokrati)              : 
-hvordan definerer Goldman en ekspert                            : 
-hva er argumenter for epistokrati                               : 
-hva er argumenter for demokrati                                 : 
-hva er innvendinger mot ekspertstyre                            : 
-hvordan kan eksperter og folkestyre kombineres                  : 
-hva er positive mekanismer for bedre argumentasjon              : 
-
+[5.10] DEMOKRATI OG EPISTOKRATI
+hva er ekspertstyre (epistokrati eller teknokrati)              : Synet at de som har mest kunnskap (eksperter), bør styre.
+hvordan definerer Goldman en ekspert                            : En som har betydelig mer kunnskap innen et felt enn andre, og som kan gi riktige svar på spørsmål i feltet (har flere sanne og færre falske oppfatninger).
+hva er argumenter for epistokrati                               : [1] Beslutninger er komplekse og krever kunnskap, [2] flertallet kan være uvitende eller irrasjonelt, [3] gir bedre resultater, [4] vi stoler allerede på eksperter (lege, flyger).
+hva er argumenter for demokrati                                 : [1] Iboende likeverd og selvstyre, [2] verdivalg avgjøres ikke av ekspertise, [3] kontroll og legitimitet, [4] mangfold av perspektiver, [5] eksperter kan ta feil eller ha egeninteresser.
+hva er innvendinger mot ekspertstyre                            : [1] Ekspertise gjelder fakta, ikke verdivalg, [2] vanskelig å avgjøre hvem som er ekspert, [3] mister demokratisk legitimitet og likeverd, [4] eksperter har egne verdier, snevert blikk og interesser, [5] eksperter kan være uenige, [6] manglende kontroll.
+hvordan kan eksperter og folkestyre kombineres                  : Folkestyret bestemmer mål og verdier, mens eksperter gir kunnskap om hva som virker (midler). Eksperter som rådgivere, åpenhet og offentlig kritikk, deliberasjon.
+hva er positive mekanismer for bedre argumentasjon              : Åpenhet, krav om begrunnelser, debattnormer, fagfellevurdering og uavhengig kontroll, mangfold av perspektiver, utdanning og fri presse.
 
 [6] KOMPENDIUM
 
 [6.1] AKTIVT OG PASSIVT ANSVAR
-hva er aktivt ansvar                                            : 
-hva er passivt ansvar                                           : 
-hva er forskjellen på aktivt og passivt ansvar                  : 
-hva menes med at noen er klanderverdig                          : 
-hvilke betingelser må være oppfylt for klanderverdighet         : 
-kom med et eksempel på en ingeniørs ansvar                      : 
+hva er aktivt ansvar                                            : Ansvar for å handle for å oppnå eller sikre noe (framoverskuende): plikten til å gjøre noe, f.eks. at ingeniøren sikrer at broen er trygg.
+hva er passivt ansvar                                           : Ansvar for noe som har skjedd (bakoverskuende): å kunne holdes til ansvar, klandres eller straffes for utfallet.
+hva er forskjellen på aktivt og passivt ansvar                  : Aktivt: framoverskuende, plikt til å sørge for noe. Passivt: bakoverskuende, å måtte stå til rette for noe som har skjedd.
+hva menes med at noen er klanderverdig                          : At noen med rette kan klandres for en skade eller et feilvalg.
+hvilke betingelser må være oppfylt for klanderverdighet         : [1] Personen var årsak til skaden, [2] hadde kontroll (kunne handlet annerledes), [3] visste eller burde visst konsekvensene, [4] brøt en plikt eller norm.
+kom med et eksempel på en ingeniørs ansvar                      : En ingeniør signerer en brokonstruksjon uten å kontrollere beregningene, og broen kollapser. Det aktive ansvaret (å kontrollere) ble ikke oppfylt, og derfor har ingeniøren passivt ansvar (er klanderverdig) etter kollapsen.
 
-[6.2] TEKNOKRATI OG SEPARATISME 
-hva er teknokrati                                               : 
-hva er innvendinger mot teknokrati                              : 
-hva er separatisme                                              : 
-hva er den trefoldige modellen                                  : 
+[6.2] TEKNOKRATI OG SEPARATISME
+hva er teknokrati                                               : En styreform der tekniske eksperter styrer, og beslutninger tas ut fra teknisk kunnskap.
+hva er innvendinger mot teknokrati                              : Ekspertise gir ikke rett til å avgjøre verdispørsmål, teknokrati mangler demokratisk legitimitet, eksperter kan ta feil og har snevert fagblikk (se 5.10).
+hva er separatisme                                              : Synet at eksperter (f.eks. ingeniører) bare skal levere teknisk kunnskap, mens verdivalg og beslutninger overlates til politikere. Skillet går mellom fakta og verdier.
+hva er den trefoldige modellen                                  : Slik jeg forstår den, tre modeller for forholdet mellom ekspert og politiker (Habermas): [1] teknokratisk (eksperten bestemmer), [2] separatistisk (eksperten gir fakta, politikeren velger mål og verdier), [3] pragmatisk (gjensidig dialog der mål og midler justeres sammen). Sjekk mot kompendiet at navnene stemmer.
 
-[6.3] BÆREKRAFT: STERK OG SVAK  
-hva er bærekraft                                                : 
-hva er svak bærekraft                                           : 
-hva er sterk bærekraft                                          : 
-hva er forskjellen på svak og sterk bærekraft                   : 
-kom med et eksempel som viser forskjellen                       : 
+[6.3] BÆREKRAFT: STERK OG SVAK
+hva er bærekraft                                                : Utvikling som dekker dagens behov uten å ødelegge fremtidige generasjoners mulighet til å dekke sine egne (Brundtland).
+hva er svak bærekraft                                           : Samlet kapital (naturkapital og menneskeskapt kapital) skal opprettholdes. Tap av natur kan kompenseres med teknologi eller penger, siden de kan erstatte hverandre.
+hva er sterk bærekraft                                          : Naturkapital må opprettholdes i seg selv. Den kan ikke erstattes av menneskeskapt kapital (kritisk naturkapital).
+hva er forskjellen på svak og sterk bærekraft                   : Svak: ulike typer kapital kan byttes mot hverandre. Sterk: naturkapital kan ikke byttes ut.
+kom med et eksempel som viser forskjellen                       : Å hogge en regnskog og bruke pengene til sykehus og skoler. Svak bærekraft: akseptabelt hvis samlet kapital øker. Sterk bærekraft: ikke akseptabelt, fordi skogen er tapt og ikke kan erstattes.
 
-[6.4] TRIPLE BUNNLINJE OG FØRE-VAR  
-hva er den triple bunnlinjen (Elkington)                        : 
-hva er innvendinger mot den triple bunnlinjen                   : 
-hva er føre-var-prinsippet                                      : 
+[6.4] TRIPLE BUNNLINJE OG FØRE-VAR
+hva er den triple bunnlinjen (Elkington)                        : Bedrifter bør vurderes ut fra tre mål: økonomi (profit), samfunn (people) og miljø (planet).
+hva er innvendinger mot den triple bunnlinjen                   : [1] De tre målene har ulike enheter og er vanskelige å måle og sammenligne, [2] de kan veies mot hverandre (økonomisk gevinst kan veie opp for miljøskade, som i svak bærekraft), [3] risiko for grønnvasking, [4] uklart hvem som bestemmer vektingen.
+hva er føre-var-prinsippet                                      : Når en handling kan gi alvorlig eller uopprettelig skade, bør man unngå den eller iverksette tiltak selv om det mangler sikker vitenskapelig dokumentasjon. Mangel på bevis er ikke grunn til å vente.
 
-[6.5] MILJØETIKK    
-hva er den usynlige hånd                                        : 
-hva er allmenningens tragedie                                   : 
-hva er techno-think                                             : 
-hva er grønn filosofi                                           : 
-hvilke ikke-menneskesentrerte rammeverk finnes                  : 
-hva er forskjellen på dyreetikk, biosentrisme og økosentrisme   : 
+[6.5] MILJØETIKK
+hva er den usynlige hånd                                        : Adam Smith: når hver enkelt følger sin egen interesse på et fritt marked, fører det som styrt av en usynlig hånd til samfunnets beste.
+hva er allmenningens tragedie                                   : Når en felles ressurs (allmenning) kan brukes av alle, har hver enkelt insentiv til å ta mest mulig, og resultatet blir overutnyttelse selv om ingen ønsker det (Hardin). Eksempel: overfiske.
+hva er techno-think                                             : Troen på at miljøproblemer kan løses med mer teknologi og effektivitet, uten endring av verdier eller livsstil.
+hva er grønn filosofi                                           : Synet at miljøkrisen krever endring i verdier og forhold til naturen og ikke bare teknologi: naturen har verdi i seg selv, og vi må leve annerledes.
+hvilke ikke-menneskesentrerte rammeverk finnes                  : Dyreetikk, biosentrisme og økosentrisme.
+hva er forskjellen på dyreetikk, biosentrisme og økosentrisme   : Dyreetikk: sansende dyr har moralsk status (de kan lide). Biosentrisme: alle levende vesener har verdi. Økosentrisme: økosystemer, arter og helheter har verdi, ikke bare individer.
 
 [6.6] FJELLAND: VITENSKAP I SAMFUNNET
-hva var den grønne revolusjonen                                 : 
-hva er teknologiens disiplinerende effekt                       : 
-hva er Elluls teknologiske system                               : 
-hvordan skiller Elluls system seg fra et sosioteknisk nettverk  : 
+hva var den grønne revolusjonen                                 : Fra 1940-tallet og utover økte avlingene kraftig, særlig i Asia og Latin-Amerika, gjennom høytytende sorter, kunstgjødsel, vanning og sprøytemidler (Borlaug). Det reddet mange fra sult, men ga også miljøproblemer og avhengighet.
+hva er teknologiens disiplinerende effekt                       : Teknologi krever at brukere og samfunn tilpasser seg dens logikk (rutiner, kompetanse, organisering), og former dermed atferd. Bønder måtte endre praksis og kjøpe inn gjødsel og frø.
+hva er Elluls teknologiske system                               : Jacques Ellul: teknikk (jakten på effektivitet) har blitt et selvstendig system som styrer samfunnet etter egen logikk, og mennesker tilpasser seg det, ikke omvendt.
+hvordan skiller Elluls system seg fra et sosioteknisk nettverk  : Elluls system: teknikken har autonom logikk og er nærmest deterministisk, mennesker er underordnet. Sosioteknisk nettverk: mennesker og teknologi former gjensidig hverandre, og ingen part styrer alene.
 
 [6.7] NYTTE-KOSTNADSANALYSE OG NÅVERDI
-hva er en nytte-kostnadsanalyse                                 : 
-hva er stegene i en nytte-kostnadsanalyse                       : 
-hva er nåverdi                                                  : 
-hvorfor kan nåverdi stride mot bærekraft                        : 
-hvorfor er nytte-kostnadsanalyse utilitaristisk                 : 
+hva er en nytte-kostnadsanalyse                                 : En metode for å vurdere tiltak ved å verdsette alle fordeler og kostnader i penger og sammenligne dem.
+hva er stegene i en nytte-kostnadsanalyse                       : [1] Avgrense tiltaket og alternativene, [2] identifisere konsekvenser (nytte og kostnader), [3] verdsette dem i penger, [4] diskontere til nåverdi, [5] summere og sammenligne (netto nåverdi), [6] vurdere usikkerhet.
+hva er nåverdi                                                  : Verdien i dag av et fremtidig beløp, regnet ved å diskontere (verdsette fremtiden lavere) med en rente r: NV = B / (1 + r)^t.
+hvorfor kan nåverdi stride mot bærekraft                        : Diskontering gjør at fremtidige kostnader (f.eks. klimaskader om 100 år) teller lite i dag. Tiltak som skader fremtiden, men gir gevinst nå, kan dermed lønne seg, og hensynet til fremtidige generasjoner svekkes.
+hvorfor er nytte-kostnadsanalyse utilitaristisk                 : Den summerer nytte og kostnader for alle berørte, velger det som gir mest netto nytte og ser bare på konsekvenser, ikke på rettigheter eller fordeling.
 
 [6.8] KAN DATAMASKINER TENKE? (BØHN)
-hva er spørsmålet i Bøhns tekst                                 : 
-hva avhenger svaret av                                          : 
-hvilke posisjoner står mot hverandre                            : 
-hva er din vurdering                                            :
+hva er spørsmålet i Bøhns tekst                                 : Kan datamaskiner tenke, altså ha sinn eller forstå, og ikke bare oppføre seg som om de gjør det?
+hva avhenger svaret av                                          : Av hva vi mener med "tenke" (atferd og funksjon, eller bevissthet og forståelse), og av hvilken sinnsteori vi legger til grunn (f.eks. funksjonalisme eller ikke).
+hvilke posisjoner står mot hverandre                            : Funksjonalisme og Turing-testen (hvis maskinen oppfører seg som tenkende, tenker den) mot Searle (syntaks er ikke semantikk, så et program alene forstår ikke). Kroppsliggjøring kan legge til at tenkning krever en kropp i verden.
+hva er din vurdering                                            : Eksempel på begrunnet standpunkt (juster til ditt eget): Searle har rett i at atferd alene ikke garanterer forståelse, siden Turing-testen bare måler funksjon. Men Searles argument viser ikke at en annen type system aldri kan forstå, og vi mangler en god teori om hva forståelse krever. Så jeg mener at dagens datamaskiner ikke tenker i full forstand, men at spørsmålet er åpent for fremtidige systemer.
