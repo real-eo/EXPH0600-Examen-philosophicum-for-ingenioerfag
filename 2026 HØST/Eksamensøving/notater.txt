@@ -187,14 +187,14 @@ hvorfor brukte Popper psykoanalysen som eksempel                : Popper brukte 
 hva er en ad hoc-hypotese                                       : En ad hoc-hypotese er en tilleggshypotese som blir lagt til kun for å redde en hovedhypotese fra å bli falsifisert. Ad hoc-hypotesen forklarer data som ikke kan forklarer eller motsier den opprinnlige teorien.
 hva er utfordringer for demarkasjonskriteriet                   : Hovedutfordringen med demarkasjonskriteriet er at det har vist seg vanskelig å finne én enkel regel som skiller all vitenskap fra all ikke-vitenskap uten å feilklassifisere enkelte teorier eller fagområder. Poppers falsifiserbarhetskriterium kan for eksempel være for strengt og utelukke enkelte etablerte vitenskapelige teorier. I tillegg kan det være vanskelig å avgjøre om en motstridende observasjon skyldes hovedteorien, hjelpehypoteser eller målemetoder. Ulike vitenskapsområder bruker dessuten ulike metoder, noe som gjør det vanskelig å finne ett universelt demarkasjonskriterium.
 
-[2.5] QUINE–DUHEM-TESEN
-hva er Quine–Duhem-tesen                                        : 
+[2.5] QUINE-DUHEM-TESEN
+hva er Quine-Duhem-tesen                                        : 
 hvorfor testes hypoteser aldri i isolasjon                      : 
 hva er en tilleggshypotese (hjelpehypotese)                     : 
-kom med et eksempel på Quine–Duhem-problemet                    : 
-hvilken utfordring er Quine–Duhem for falsifikasjonismen        : 
+kom med et eksempel på Quine-Duhem-problemet                    : 
+hvilken utfordring er Quine-Duhem for falsifikasjonismen        : 
 hva er underdeterminering av teorier                            : 
-hvordan kan man håndtere Quine–Duhem-problemet                  : 
+hvordan kan man håndtere Quine-Duhem-problemet                  : 
 hva er neo-popperianernes svar (Mayo)                           : 
 
 [2.6] BEKREFTELSE OG OVERRASKELSE
@@ -425,7 +425,7 @@ hva er samfunnsansvar for teknologiprodusenter                  :
 
 [4] ETIKK   
 
-[4.1] ER–BØR-PROBLEMET  
+[4.1] ER-BØR-PROBLEMET  
 hva er er/bør-problemet                                         : 
 hva er Humes lov (Humes giljotin)                               : 
 hva er ulikt mellom normative og deskriptive påstander i etikk  : 
