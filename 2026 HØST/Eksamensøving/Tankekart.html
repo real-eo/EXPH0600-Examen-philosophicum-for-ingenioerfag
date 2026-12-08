@@ -379,7 +379,7 @@ P.addEventListener("click",e=>{if(e.target.closest("#fb"))openF()});
 const DEF=/^hva (er|menes med|betyr) /i,NO=/forskjell|argument|innvending|styrke|svakhet|likheter|stegene|vurdering|utfordring|eksempel|ulike|hovedposisjon|begrunnelse|vanlige|sentrale|kritikk|motivasjon|konsekvens|finnes|bidra/i;
 let on=[1,1,1,1,1,1],dOnly=true,ism=true;
 const E=[];Q.forEach(e=>E.push({id:e.id,h:e.h,q:e.q,a:e.a,d:DEF.test(e.q)&&!NO.test(e.q)}));
-ISQ.forEach(([id,q,a])=>E.push({id,h:"avnkep".indexOf(id[0]),q,a,d:1,is:q.startsWith("hvem")?"filosof":"isme"}));
+ISQ.forEach(([id,q,a])=>E.push({id,h:"avnkep".indexOf(id[0]),q,a,d:1,is:q.startsWith("hvem")?"filosof":"sitat"}));
 seg.innerHTML=H.map((t,i)=>`<div class="sg sel" data-i="${i}" style="--cc:var(--c${i})"><span class="lg">${t}</span><span class="sh">${(t.match(/^Del \d/)||["Komp."])[0]}</span></div>`).join("");
 function render(){const s=$("dsr").value.trim().toLowerCase();let c=0,o="";
  [...seg.children].forEach((e,i)=>e.classList.toggle("sel",!!on[i]));
