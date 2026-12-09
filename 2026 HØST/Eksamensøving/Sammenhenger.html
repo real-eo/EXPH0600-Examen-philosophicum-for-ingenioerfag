@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Filosofi-nettverk</title>
+<meta name="claude:search" content="Interaktivt tankekart over idéer og filosofer fra Examen philosophicum, pluss daoisme, Zhuangzi og Sun Tzu. Viser hva som kritiserer hva og hva som likner. Nettverksgraf med klikk, dra og zoom.">
+<style>:root{--bg:#fff;--fg:#1b1f27;--mut:#6b7280;--ln:#d0d5dd;--k:#e5484d;--l:#2fa36b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c2028;--fg:#e8eaee;--mut:#9aa3b2;--ln:#3a4150}}
+html,body{height:100%;margin:0}body{background:var(--bg);color:var(--fg);font:14px system-ui,sans-serif;display:flex;flex-direction:column}
+#bar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--ln)}
+.ch{display:flex;align-items:center;gap:5px;font-weight:600;font-size:12.5px}.ch i{width:11px;height:11px;border-radius:50%}
+label{display:flex;align-items:center;gap:4px;font-size:12.5px;cursor:pointer}
+#w{flex:1;min-height:0;position:relative}svg{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+text{font:11px system-ui,sans-serif;fill:var(--fg);paint-order:stroke;stroke:var(--bg);stroke-width:3px;pointer-events:none}.P text{font-weight:700;font-size:12px}
+.nk .k,.nl .l,.nh .h{display:none}.dim{opacity:.1}.n{cursor:pointer}
+#info{padding:8px 12px;border-top:1px solid var(--ln);font-size:13px;line-height:1.5;min-height:3.2em;max-height:30vh;overflow:auto}#info b{color:var(--k)}#info .g{color:var(--l)}</style></head><body>
+<div id="bar"><span class="ch"><i style="background:#3b82c4"></i>Vitenskap</span><span class="ch"><i style="background:#17a589"></i>Natur/sinn/teknologi</span><span class="ch"><i style="background:#d1495b"></i>Etikk</span><span class="ch"><i style="background:#6c7ae0"></i>Politikk</span><span class="ch"><i style="background:#c9811a"></i>Østen</span>
+<label><input type="checkbox" id="ck" checked><span style="color:var(--k)">━ kritiserer</span></label><label><input type="checkbox" id="cl" checked><span style="color:var(--l)">┅ likner</span></label><label><input type="checkbox" id="ch" checked><span style="color:var(--mut)">─ filosof hører til idé</span></label><span style="color:var(--mut);font-size:12px">● idé · ■ filosof</span></div>
+<div id="w"><svg id="s" viewBox="0 0 1000 700"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e5484d"/></marker></defs><g id="g"></g></svg></div>
+<div id="info">Trykk på en idé eller filosof for å se hva den kritiserer, hva som kritiserer den og hva den likner på. Dra for å flytte, scroll/knip for å zoome.</div>
+<script>
+const D=`v:fa=falsifikasjonisme,fl=fallibilisme,hd=hypotetisk-deduktiv metode,re=vit. realisme,rv=vit. relativisme,ko=konstruktivisme,sc=scientisme,rd=reduksjonisme,eh=enhetsvitenskap,pl=pluralisme,kd=KUDOS-normer,sk=skeptisisme,sp=standpunkt-epistemologi,pa=Kuhns paradigmer
+V:POP=Popper,KUH=Kuhn,DQ=Duhem og Quine,MAY=Mayo,MER=Merton,HAR=Harding,OCK=Ockham
+n:tl=teleologisk natursyn,me=mekanistisk natursyn,sd=substansdualisme,fy=fysikalisme,it=identitetsteori,fu=funksjonalisme,us=utvidet sinn,kr=kroppsliggjøring,fe=fenomenologi,de=determinisme,hr=hard determinisme,ka=kompatibilisme,ik=inkompatibilisme,li=libertarianisme (fri vilje),in=teknologisk instrumentalisme,td=teknologisk determinisme,ut=utopisk determinisme,ds=dystopisk determinisme,rt=relasjonelt teknologisyn,et=Elluls tekn. system,st=sosioteknisk nettverk,ht=Heideggers teknologikritikk
+N:ARI=Aristoteles,DES=Descartes,HOB=Hobbes,TUR=Turing,SEA=Searle,CHA=Chalmers,CLA=Clark,HEI=Heidegger,MPO=Merleau-Ponty,ELL=Ellul
+e:ob=moralsk objektivisme,rm=moralsk relativisme,kc=kulturrelativisme,nr=normativ kulturrelativisme,eg=etnosentrisme,ni=moralsk nihilisme,pr=politisk realisme,nf=naturalistisk feilslutning,hl=Humes lov,ui=utilitarisme,hu=hedonistisk utilitarisme,ku=kvalitetsutilitarisme,pu=preferanseutilitarisme,ce=konsekvensetikk,kp=kantiansk pliktetikk,dy=dydsetikk,ap=antroposentrisme,dr=dyreetikk,bs=biosentrisme,ok=økosentrisme,sb=svak bærekraft,sx=sterk bærekraft,tt=techno-think,gf=grønn filosofi
+E:SOK=Sokrates,HUM=Hume,MOO=Moore,KAN=Kant,BEN=Bentham,MIL=Mill,SIN=Singer,ANS=Anscombe og MacIntyre
+p:sh=skadeprinsippet,mp=myk paternalisme,hp=hard paternalisme,nv=negativ frihet,pf=positiv frihet,lk=liberalfeminisme (klassisk),le=liberalfeminisme (egalitær),lf=likhetsfeminisme,ff=forskjellsfeminisme,at=politisk atomisme,ho=politisk holisme,lp=likhetspolitikk,fp=forskjellspolitikk,nt=naturlige rettigheter,kb=kapabilitetstilnærming,ag=aggregativt demokrati,dl=deliberativt demokrati,ep=epistokrati,tk=teknokrati,sr=separatisme,mf=maktfordeling
+P:PLA=Platon,WOL=Wollstonecraft,MON=Montesquieu,TAY=Taylor,NUS=Nussbaum og Sen,GOL=Goldman,HAB=Habermas
+x:da=daoisme,ww=wu wei (handle uten å tvinge),ps=perspektivisme (Zhuangzi),sz=krigskunst: vinn uten kamp
+X:ZHU=Zhuangzi,SUN=Sun Tzu`;
+const ED=`SOK-dy PLA-ep,sd ARI-tl,dy OCK-eh,fy DES-sd,me,sk HOB-ka,me HUM-hl,ni,sk MOO-nf,ob KAN-kp,pf BEN-hu,ui,dr MIL-ku,ui,sh,nv WOL-lf,lk MON-mf POP-fa,fl,hd KUH-pa MAY-fa MER-kd HAR-sp HEI-fe,ht MPO-fe,kr ELL-et,td,ds TUR-fu CHA-us CLA-us,fu SIN-pu,ui,dr TAY-ho,fp NUS-kb GOL-ep HAB-dl ANS-dy ZHU-da,ps,ww SUN-sz
+re<>rv re<>ko pa>fa DQ>fa pa~rv sc~eh sc~re rd~fy eh~rd pl>rd pl>eh pl>sc sp>sc HAR>sc fl>sk fa~fl hd~fa rv~ko ps~rv
+me<>tl sd<>fy it~fy it<>fu fu~fy us~fu kr>sd kr>fu fe>sd kr~fe SEA>fu ik<>ka li>hr hr~de ka~de ik~li hr~ik ka>hr
+in<>td rt>in rt>td td~ut td~ds ut<>ds ht>in ht~et et~td ht~ds st~rt st>in me~de me~fy
+ob<>rm ob<>kc ni>ob kc~rm nr>kc pr~ni nf>hu hl~ni hl>ob ui<>kp ui<>dy kp<>dy hu~ui ku>hu pu>hu ku~hu pu~ui ce~ui ce<>kp dr>ap bs>ap bs>dr ok>bs ok>ap ap~kp tt<>gf sb<>sx tt~sb gf~sx gf~ok
+sh>hp sh~nv mp~sh hp<>mp nv<>pf lk~nv le~pf le>lk lf<>ff lf~lk at<>ho lp<>fp ho~fp at~lp kb>ui kb>pu kb~pf ag<>dl ep<>ag dl>ep tk~ep dl>tk dl>sr tk<>sr nt~kp mf~dl
+da~gf da~ok da~ht da>tt ww>tt ps~kc ps>re ps>ob sz~pr sz~da`;
+const $=q=>document.querySelector(q),NS="http://www.w3.org/2000/svg",C={v:"#3b82c4",n:"#17a589",e:"#d1495b",p:"#6c7ae0",x:"#c9811a"},K="vnepx",N=[],I={},E=[];
+const mk=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+D.split("\n").forEach(l=>{const ph=l[0]<"a",k=l[0].toLowerCase(),gi=K.indexOf(k),an=gi*1.256+.4;l.slice(2).split(",").forEach(s=>{const[i,t]=s.split("=");I[i]=N.length;N.push({i,t,k,ph,x:500+300*Math.cos(an)+Math.random()*60,y:350+230*Math.sin(an)+Math.random()*60,vx:0,vy:0,cx:500+240*Math.cos(an),cy:350+190*Math.sin(an)})})});
+ED.split(/\s+/).forEach(s=>{let m;if(m=s.match(/^(\w+)-(.+)$/))m[2].split(",").forEach(b=>E.push({a:I[m[1]],b:I[b],t:"h"}));else if(m=s.match(/^(\w+)(<>|>|~)(\w+)$/))E.push({a:I[m[1]],b:I[m[3]],t:m[2]=="~"?"l":"k",m:m[2]=="<>"})});
+E.forEach(e=>{if(e.a==null||e.b==null)console.error("edge",e)});
+const g=$("#g"),el=E.map(e=>{const ln=mk("line",{class:e.t,stroke:e.t=="k"?"#e5484d":e.t=="l"?"#2fa36b":"#8a93a3","stroke-width":e.t=="k"?1.6:e.t=="l"?1.4:.8,"stroke-dasharray":e.t=="l"?"5 3":"","stroke-opacity":e.t=="h"?.5:.85},g);if(e.t=="k"){ln.setAttribute("marker-end","url(#a)");e.m&&ln.setAttribute("marker-start","url(#a)")}return ln});
+const nd=N.map((n,idx)=>{const o=mk("g",{class:"n"+(n.ph?" P":"")},g);n.ph?mk("rect",{x:-6,y:-6,width:12,height:12,rx:2,fill:C[n.k]},o):mk("circle",{r:6,fill:C[n.k]},o);mk("text",{x:n.ph?10:9,y:4},o).textContent=n.t;o.addEventListener("pointerdown",ev=>{ev.stopPropagation();drag=idx;dm=0;al=.4;o.setPointerCapture(ev.pointerId)});return o});
+let al=1,drag=-1,dm=0,sel=-1,vb=[0,0,1000,700];
+function tick(){for(let i=0;i<N.length;i++){const a=N[i];for(let j=i+1;j<N.length;j++){const b=N[j];let dx=a.x-b.x,dy=a.y-b.y,d=dx*dx+dy*dy+.1;if(d<40000){const f=1500/d,s=Math.sqrt(d);dx=dx/s*f;dy=dy/s*f;a.vx+=dx;a.vy+=dy;b.vx-=dx;b.vy-=dy}}a.vx+=(a.cx-a.x)*.012;a.vy+=(a.cy-a.y)*.012}
+ E.forEach(e=>{const a=N[e.a],b=N[e.b];let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,f=(d-(e.t=="h"?60:120))*.02;dx=dx/d*f;dy=dy/d*f;a.vx+=dx;a.vy+=dy;b.vx-=dx;b.vy-=dy});
+ N.forEach((n,i)=>{if(i==drag)return;n.vx*=.6;n.vy*=.6;n.x+=n.vx*al;n.y+=n.vy*al})}
+function draw(){E.forEach((e,i)=>{const a=N[e.a],b=N[e.b],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,r=e.t=="k"?9:0,l=el[i];l.setAttribute("x1",a.x+dx/d*(e.m?r:0));l.setAttribute("y1",a.y+dy/d*(e.m?r:0));l.setAttribute("x2",b.x-dx/d*r);l.setAttribute("y2",b.y-dy/d*r)});N.forEach((n,i)=>nd[i].setAttribute("transform",`translate(${n.x},${n.y})`))}
+(function loop(){if(al>.02){tick();al*=.995;if(drag<0&&al<.3)al*=.99}draw();requestAnimationFrame(loop)})();
+const svg=$("#s"),pt=ev=>{const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);return[vb[0]+(ev.clientX-r.left)*s,vb[1]+(ev.clientY-r.top)*s]};
+const setVB=()=>svg.setAttribute("viewBox",vb.join(" "));let pan=null;
+function fit(){const r=svg.getBoundingClientRect(),k=r.width/r.height,w=Math.max(1000,700*k);vb=[500-w/2,350-w/k/2,w,w/k];setVB()}fit();addEventListener("resize",fit);
+svg.addEventListener("pointerdown",ev=>{pan={x:ev.clientX,y:ev.clientY,vb:[...vb]};dm=0;svg.setPointerCapture(ev.pointerId)});
+svg.addEventListener("pointermove",ev=>{if(drag>=0){const p=pt(ev);N[drag].x=p[0];N[drag].y=p[1];dm=1;al=Math.max(al,.3)}else if(pan){const r=svg.getBoundingClientRect(),s=Math.max(vb[2]/r.width,vb[3]/r.height);if(Math.abs(ev.clientX-pan.x)+Math.abs(ev.clientY-pan.y)>3)dm=1;vb[0]=pan.vb[0]-(ev.clientX-pan.x)*s;vb[1]=pan.vb[1]-(ev.clientY-pan.y)*s;setVB()}});
+svg.addEventListener("pointerup",()=>{if(!dm)focus(drag);drag=-1;pan=null});
+svg.addEventListener("wheel",ev=>{ev.preventDefault();const p=pt(ev),f=ev.deltaY>0?1.12:.89;vb=[p[0]-(p[0]-vb[0])*f,p[1]-(p[1]-vb[1])*f,vb[2]*f,vb[3]*f];setVB()},{passive:false});
+function focus(i){sel=i;const near=new Set([i]);
+ if(i<0){nd.forEach(o=>o.classList.remove("dim"));el.forEach(l=>l.classList.remove("dim"));$("#info").textContent="Trykk på en idé eller filosof for å se hva den kritiserer, hva som kritiserer den og hva den likner på.";return}
+ const L={k:[],kb:[],l:[],h:[]},nm=j=>N[j].t;
+ E.forEach(e=>{if(e.a!=i&&e.b!=i)return;const o=e.a==i?e.b:e.a;near.add(o);if(e.t=="h")L.h.push(nm(o));else if(e.t=="l")L.l.push(nm(o));else{if(e.m){L.k.push(nm(o));L.kb.push(nm(o))}else if(e.a==i)L.k.push(nm(o));else L.kb.push(nm(o))}});
+ nd.forEach((o,j)=>o.classList.toggle("dim",!near.has(j)));E.forEach((e,j)=>el[j].classList.toggle("dim",e.a!=i&&e.b!=i));
+ const f=(t,a,c)=>a.length?`<div><b${c?` class="${c}"`:""}>${t}:</b> ${a.join(", ")}</div>`:"";
+ $("#info").innerHTML=`<div><strong style="color:${C[N[i].k]}">${N[i].t}</strong>${N[i].ph?" (filosof)":""}</div>`+f("Kritiserer",L.k)+f("Kritiseres av",L.kb)+f("Likner",L.l,"g")+f(N[i].ph?"Knyttet til idéer":"Knyttet til filosofer",L.h)}
+const cls=(id,c)=>$(id).addEventListener("change",e=>svg.classList.toggle(c,!e.target.checked));cls("#ck","nk");cls("#cl","nl");cls("#ch","nh");
+</script></body></html>
